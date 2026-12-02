@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "timezone": "America/New_York",
+  "generated_at": "2026-12-02T00:00:00Z",
+  "sections": [
+    {
+      "sport": "NFL",
+      "games": []
+    },
+    {
+      "sport": "College Football",
+      "games": []
+    }
+  ],
+  "total_games": 0
+}
