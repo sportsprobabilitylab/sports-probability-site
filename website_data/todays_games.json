@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-03T15:15:18.562040+00:00",
+  "generated_at": "2026-12-03T17:32:44.045663+00:00",
   "sections": [
     {
       "sport": "NFL",
@@ -37,9 +37,9 @@
           "away_team": "Western Illinois",
           "home_win_probability": 0.9909,
           "away_win_probability": 0.0091,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 79,
+          "projected_away_score": 66,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401920696",
@@ -50,9 +50,9 @@
           "away_team": "Princeton",
           "home_win_probability": 0.5213,
           "away_win_probability": 0.4787,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 73,
+          "projected_away_score": 70,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401922225",
@@ -63,9 +63,9 @@
           "away_team": "South Dakota",
           "home_win_probability": 0.4951,
           "away_win_probability": 0.5049,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 79,
+          "projected_away_score": 79,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401921143",
@@ -76,9 +76,9 @@
           "away_team": "James Madison",
           "home_win_probability": 0.2803,
           "away_win_probability": 0.7197,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 71,
+          "projected_away_score": 79,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401920203",
@@ -89,9 +89,9 @@
           "away_team": "Coppin State",
           "home_win_probability": 0.9933,
           "away_win_probability": 0.0067,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 74,
+          "projected_away_score": 68,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401911281",
@@ -102,9 +102,9 @@
           "away_team": "Binghamton",
           "home_win_probability": 0.5973,
           "away_win_probability": 0.4027,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 73,
+          "projected_away_score": 72,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401919206",
@@ -115,9 +115,9 @@
           "away_team": "Northern Illinois",
           "home_win_probability": 0.7071,
           "away_win_probability": 0.2929,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 75,
+          "projected_away_score": 73,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401928626",
@@ -128,9 +128,9 @@
           "away_team": "Missouri State",
           "home_win_probability": 0.7883,
           "away_win_probability": 0.2117,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 81,
+          "projected_away_score": 78,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401928391",
@@ -141,9 +141,9 @@
           "away_team": "Grambling",
           "home_win_probability": 0.8711,
           "away_win_probability": 0.1289,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 77,
+          "projected_away_score": 77,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401925068",
@@ -154,9 +154,9 @@
           "away_team": "UT Rio Grande Valley",
           "home_win_probability": 0.3702,
           "away_win_probability": 0.6298,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 71,
+          "projected_away_score": 74,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401920955",
@@ -167,9 +167,9 @@
           "away_team": "Washington State",
           "home_win_probability": 0.5828,
           "away_win_probability": 0.4172,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 78,
+          "projected_away_score": 74,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401919207",
@@ -180,9 +180,9 @@
           "away_team": "Wright State",
           "home_win_probability": 0.2243,
           "away_win_probability": 0.7757,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 73,
+          "projected_away_score": 78,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401913419",
@@ -193,9 +193,9 @@
           "away_team": "Montana",
           "home_win_probability": 0.3051,
           "away_win_probability": 0.6949,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 72,
+          "projected_away_score": 75,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401913417",
@@ -206,9 +206,9 @@
           "away_team": "Idaho",
           "home_win_probability": 0.5667,
           "away_win_probability": 0.4333,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 76,
+          "projected_away_score": 76,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401911526",
@@ -219,9 +219,9 @@
           "away_team": "UC Davis",
           "home_win_probability": 0.7382,
           "away_win_probability": 0.2618,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 73,
+          "projected_away_score": 74,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401913418",
@@ -232,9 +232,9 @@
           "away_team": "Idaho State",
           "home_win_probability": 0.5856,
           "away_win_probability": 0.4144,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 84,
+          "projected_away_score": 74,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401913420",
@@ -245,9 +245,9 @@
           "away_team": "Weber State",
           "home_win_probability": 0.7221,
           "away_win_probability": 0.2779,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 86,
+          "projected_away_score": 76,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401917378",
@@ -258,9 +258,9 @@
           "away_team": "UC Santa Barbara",
           "home_win_probability": 0.1628,
           "away_win_probability": 0.8372,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 73,
+          "projected_away_score": 78,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401917379",
@@ -271,9 +271,9 @@
           "away_team": "Cal Poly",
           "home_win_probability": 0.6458,
           "away_win_probability": 0.3542,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 85,
+          "projected_away_score": 79,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401917376",
@@ -284,9 +284,9 @@
           "away_team": "UC Riverside",
           "home_win_probability": 0.8762,
           "away_win_probability": 0.1238,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 76,
+          "projected_away_score": 72,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401917375",
@@ -297,9 +297,9 @@
           "away_team": "Utah Valley",
           "home_win_probability": 0.1365,
           "away_win_probability": 0.8635,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 75,
+          "projected_away_score": 77,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401917374",
@@ -310,9 +310,9 @@
           "away_team": "Sacramento State",
           "home_win_probability": 0.8914,
           "away_win_probability": 0.1086,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 82,
+          "projected_away_score": 73,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401913416",
@@ -323,9 +323,9 @@
           "away_team": "Eastern Washington",
           "home_win_probability": 0.7557,
           "away_win_probability": 0.2443,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 84,
+          "projected_away_score": 72,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
           "game_id": "401917377",
@@ -336,9 +336,9 @@
           "away_team": "California Baptist",
           "home_win_probability": 0.7075,
           "away_win_probability": 0.2925,
-          "projected_home_score": null,
-          "projected_away_score": null,
-          "model_version": "NCAAB Model V1 - Elo Baseline"
+          "projected_home_score": 78,
+          "projected_away_score": 74,
+          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         }
       ]
     }
