@@ -8,9 +8,7 @@
   <meta name="description" content="Data-driven sports win probabilities and projected scores for today's games.">
 
   <style>
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -51,9 +49,7 @@
       text-align: center;
     }
 
-    .sport-section {
-      margin-bottom: 32px;
-    }
+    .sport-section { margin-bottom: 32px; }
 
     .sport-heading {
       border-bottom: 2px solid #d7dee8;
@@ -87,9 +83,7 @@
       margin-bottom: 13px;
     }
 
-    .team {
-      min-width: 0;
-    }
+    .team { min-width: 0; }
 
     .team-name {
       font-size: 17px;
@@ -118,13 +112,8 @@
       margin-bottom: 13px;
     }
 
-    .home-bar {
-      background: #2878c8;
-    }
-
-    .away-bar {
-      background: #94a3b8;
-    }
+    .home-bar { background: #2878c8; }
+    .away-bar { background: #94a3b8; }
 
     .projected-score {
       color: #526176;
@@ -158,21 +147,10 @@
     }
 
     @media (max-width: 520px) {
-      header h1 {
-        font-size: 27px;
-      }
-
-      .game-card {
-        padding: 15px;
-      }
-
-      .team-name {
-        font-size: 15px;
-      }
-
-      .probability {
-        font-size: 21px;
-      }
+      header h1 { font-size: 27px; }
+      .game-card { padding: 15px; }
+      .team-name { font-size: 15px; }
+      .probability { font-size: 21px; }
     }
   </style>
 </head>
@@ -193,11 +171,11 @@
     </div>
   </main>
 
-  <footer>
-    Sports Probability
-  </footer>
+  <footer>Sports Probability</footer>
 
   <script>
+    let gameFeed = null;
+
     function formatDate(dateString) {
       const date = new Date(dateString + "T12:00:00");
       return date.toLocaleDateString("en-US", {
@@ -207,6 +185,55 @@
         year: "numeric",
         timeZone: "America/New_York"
       });
+    }
+
+    function easternNow() {
+      const parts = new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/New_York",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        hourCycle: "h23"
+      }).formatToParts(new Date());
+
+      const values = {};
+      for (const part of parts) {
+        values[part.type] = part.value;
+      }
+
+      return {
+        date: `${values.year}-${values.month}-${values.day}`,
+        minutes: Number(values.hour) * 60 + Number(values.minute)
+      };
+    }
+
+    function gameHasNotStarted(game, now) {
+      if (!game.game_date || !game.kickoff_time) {
+        return true;
+      }
+
+      const match = game.kickoff_time.match(
+        /^(\d{1,2}):(\d{2})\s*(AM|PM)\s*ET$/i
+      );
+
+      // Keep games with an unknown or unrecognized time visible.
+      if (!match) return true;
+
+      let hour = Number(match[1]);
+      const minute = Number(match[2]);
+      const period = match[3].toUpperCase();
+
+      if (period === "AM" && hour === 12) hour = 0;
+      if (period === "PM" && hour !== 12) hour += 12;
+
+      const kickoffMinutes = hour * 60 + minute;
+
+      if (game.game_date > now.date) return true;
+      if (game.game_date < now.date) return false;
+
+      return now.minutes < kickoffMinutes;
     }
 
     function createGameCard(game) {
@@ -267,19 +294,71 @@
 
       bar.append(homeBar, awayBar);
 
-      const score = document.createElement("div");
-      score.className = "projected-score";
-      score.textContent =
-        "Projected score: " + game.home_team + " " +
-        game.projected_home_score + " – " +
-        game.projected_away_score + " " + game.away_team;
+      card.append(top, teams, bar);
 
-      card.append(top, teams, bar, score);
+      if (
+        Number.isFinite(Number(game.projected_home_score)) &&
+        Number.isFinite(Number(game.projected_away_score)) &&
+        game.projected_home_score !== null &&
+        game.projected_away_score !== null
+      ) {
+        const score = document.createElement("div");
+        score.className = "projected-score";
+        score.textContent =
+          "Projected score: " + game.home_team + " " +
+          game.projected_home_score + " – " +
+          game.projected_away_score + " " + game.away_team;
+
+        card.appendChild(score);
+      }
+
       return card;
     }
 
-    async function loadGames() {
+    function displayGames() {
+      if (!gameFeed) return;
+
       const container = document.getElementById("games-container");
+      container.replaceChildren();
+
+      const now = easternNow();
+      let visibleGameCount = 0;
+
+      for (const section of gameFeed.sections) {
+        const upcomingGames = section.games.filter(game =>
+          gameHasNotStarted(game, now)
+        );
+
+        // Don't show empty sport headings.
+        if (upcomingGames.length === 0) continue;
+
+        visibleGameCount += upcomingGames.length;
+
+        const sectionElement = document.createElement("section");
+        sectionElement.className = "sport-section";
+
+        const heading = document.createElement("h2");
+        heading.className = "sport-heading";
+        heading.textContent = section.sport;
+
+        sectionElement.appendChild(heading);
+
+        for (const game of upcomingGames) {
+          sectionElement.appendChild(createGameCard(game));
+        }
+
+        container.appendChild(sectionElement);
+      }
+
+      if (visibleGameCount === 0) {
+        const empty = document.createElement("div");
+        empty.className = "empty-message";
+        empty.textContent = "No upcoming games right now. Check back tomorrow.";
+        container.appendChild(empty);
+      }
+    }
+
+    async function loadGames() {
       const dateHeading = document.getElementById("game-date");
 
       try {
@@ -291,33 +370,14 @@
           throw new Error("Could not load the games feed.");
         }
 
-        const data = await response.json();
+        gameFeed = await response.json();
+        dateHeading.textContent = formatDate(gameFeed.date);
 
-        dateHeading.textContent = formatDate(data.date);
+        displayGames();
 
-        for (const section of data.sections) {
-          const sectionElement = document.createElement("section");
-          sectionElement.className = "sport-section";
+        // Recheck the clock every minute so games disappear at tipoff.
+        setInterval(displayGames, 60000);
 
-          const heading = document.createElement("h2");
-          heading.className = "sport-heading";
-          heading.textContent = section.sport;
-
-          sectionElement.appendChild(heading);
-
-          if (section.games.length === 0) {
-            const empty = document.createElement("div");
-            empty.className = "empty-message";
-            empty.textContent = "No games scheduled today.";
-            sectionElement.appendChild(empty);
-          } else {
-            for (const game of section.games) {
-              sectionElement.appendChild(createGameCard(game));
-            }
-          }
-
-          container.appendChild(sectionElement);
-        }
       } catch (error) {
         dateHeading.textContent = "Games temporarily unavailable";
 
@@ -326,7 +386,7 @@
         message.textContent =
           "We couldn't load today's games. Please check back soon.";
 
-        container.appendChild(message);
+        document.getElementById("games-container").appendChild(message);
         console.error(error);
       }
     }
