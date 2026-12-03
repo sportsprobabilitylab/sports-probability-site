@@ -218,7 +218,6 @@
         /^(\d{1,2}):(\d{2})\s*(AM|PM)\s*ET$/i
       );
 
-      // Keep games with an unknown or unrecognized time visible.
       if (!match) return true;
 
       let hour = Number(match[1]);
@@ -322,17 +321,11 @@
       container.replaceChildren();
 
       const now = easternNow();
-      let visibleGameCount = 0;
 
       for (const section of gameFeed.sections) {
         const upcomingGames = section.games.filter(game =>
           gameHasNotStarted(game, now)
         );
-
-        // Don't show empty sport headings.
-        if (upcomingGames.length === 0) continue;
-
-        visibleGameCount += upcomingGames.length;
 
         const sectionElement = document.createElement("section");
         sectionElement.className = "sport-section";
@@ -343,18 +336,18 @@
 
         sectionElement.appendChild(heading);
 
-        for (const game of upcomingGames) {
-          sectionElement.appendChild(createGameCard(game));
+        if (upcomingGames.length === 0) {
+          const empty = document.createElement("div");
+          empty.className = "empty-message";
+          empty.textContent = "No games scheduled today.";
+          sectionElement.appendChild(empty);
+        } else {
+          for (const game of upcomingGames) {
+            sectionElement.appendChild(createGameCard(game));
+          }
         }
 
         container.appendChild(sectionElement);
-      }
-
-      if (visibleGameCount === 0) {
-        const empty = document.createElement("div");
-        empty.className = "empty-message";
-        empty.textContent = "No upcoming games right now. Check back tomorrow.";
-        container.appendChild(empty);
       }
     }
 
@@ -375,7 +368,6 @@
 
         displayGames();
 
-        // Recheck the clock every minute so games disappear at tipoff.
         setInterval(displayGames, 60000);
 
       } catch (error) {
