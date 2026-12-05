@@ -2,193 +2,194 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Today's Games | Sports Probability</title>
-  <meta name="description" content="Data-driven sports win probabilities and projected scores for today's games.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Today's Games | TheStatPage</title>
+<meta name="description" content="Data-driven sports win probabilities and projected scores for today's games.">
 
-  <style>
-    * { box-sizing: border-box; }
+<style>
+* { box-sizing: border-box; }
 
-    body {
-      margin: 0;
-      background: #f4f6f9;
-      color: #172033;
-      font-family: Arial, Helvetica, sans-serif;
-    }
+body {
+    margin: 0;
+    background: #f4f6f9;
+    color: #172033;
+    font-family: Arial, Helvetica, sans-serif;
+}
 
-    header {
-      background: #14243a;
-      color: white;
-      padding: 30px 20px;
-      text-align: center;
-    }
+header {
+    background: #14243a;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
 
-    header h1 {
-      margin: 0;
-      font-size: 32px;
-      letter-spacing: -0.5px;
-    }
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: -0.5px;
+}
 
-    header p {
-      margin: 9px 0 0;
-      color: #cbd5e1;
-      font-size: 15px;
-    }
+header p {
+    margin: 9px 0 0;
+    color: #cbd5e1;
+    font-size: 15px;
+}
 
-    main {
-      max-width: 900px;
-      margin: 28px auto;
-      padding: 0 16px 40px;
-    }
+main {
+    max-width: 900px;
+    margin: 28px auto;
+    padding: 0 16px 40px;
+}
 
-    .date-heading {
-      margin-bottom: 25px;
-      color: #526176;
-      font-size: 15px;
-      text-align: center;
-    }
+.date-heading {
+    margin-bottom: 25px;
+    color: #526176;
+    font-size: 15px;
+    text-align: center;
+}
 
-    .sport-section { margin-bottom: 32px; }
+.sport-section { margin-bottom: 32px; }
 
-    .sport-heading {
-      border-bottom: 2px solid #d7dee8;
-      padding-bottom: 10px;
-      margin-bottom: 14px;
-      font-size: 22px;
-    }
+.sport-heading {
+    border-bottom: 2px solid #d7dee8;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+    font-size: 22px;
+}
 
-    .game-card {
-      background: white;
-      border: 1px solid #e0e5ec;
-      border-radius: 10px;
-      padding: 18px;
-      margin-bottom: 13px;
-      box-shadow: 0 2px 5px rgba(20, 36, 58, 0.04);
-    }
+.game-card {
+    background: white;
+    border: 1px solid #e0e5ec;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 13px;
+    box-shadow: 0 2px 5px rgba(20, 36, 58, 0.04);
+}
 
-    .game-top {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 16px;
-      color: #64748b;
-      font-size: 13px;
-    }
+.game-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    color: #64748b;
+    font-size: 13px;
+}
 
-    .teams {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-bottom: 13px;
-    }
+.teams {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 13px;
+}
 
-    .team { min-width: 0; }
+.team { min-width: 0; }
 
-    .team-name {
-      font-size: 17px;
-      font-weight: bold;
-      margin-bottom: 5px;
-    }
+.team-name {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
 
-    .probability {
-      font-size: 23px;
-      font-weight: bold;
-      color: #172033;
-    }
+.probability {
+    font-size: 23px;
+    font-weight: bold;
+    color: #172033;
+}
 
-    .probability-label {
-      color: #64748b;
-      font-size: 12px;
-    }
+.probability-label {
+    color: #64748b;
+    font-size: 12px;
+}
 
-    .probability-bar {
-      display: flex;
-      width: 100%;
-      height: 10px;
-      overflow: hidden;
-      border-radius: 10px;
-      background: #e5eaf0;
-      margin-bottom: 13px;
-    }
+.probability-bar {
+    display: flex;
+    width: 100%;
+    height: 10px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #e5eaf0;
+    margin-bottom: 13px;
+}
 
-    .home-bar { background: #2878c8; }
-    .away-bar { background: #94a3b8; }
+.home-bar { background: #2878c8; }
+.away-bar { background: #94a3b8; }
 
-    .projected-score {
-      color: #526176;
-      font-size: 14px;
-    }
+.projected-score {
+    color: #526176;
+    font-size: 14px;
+}
 
-    .empty-message {
-      background: white;
-      border: 1px solid #e0e5ec;
-      border-radius: 10px;
-      padding: 20px;
-      color: #64748b;
-      text-align: center;
-    }
+.empty-message {
+    background: white;
+    border: 1px solid #e0e5ec;
+    border-radius: 10px;
+    padding: 20px;
+    color: #64748b;
+    text-align: center;
+}
 
-    .disclaimer {
-      margin-top: 30px;
-      padding-top: 16px;
-      border-top: 1px solid #d7dee8;
-      color: #64748b;
-      font-size: 12px;
-      line-height: 1.5;
-      text-align: center;
-    }
+.disclaimer {
+    margin-top: 30px;
+    padding-top: 16px;
+    border-top: 1px solid #d7dee8;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+}
 
-    footer {
-      padding: 18px;
-      color: #64748b;
-      font-size: 12px;
-      text-align: center;
-    }
+footer {
+    padding: 18px;
+    color: #64748b;
+    font-size: 12px;
+    text-align: center;
+}
 
-    @media (max-width: 520px) {
-      header h1 { font-size: 27px; }
-      .game-card { padding: 15px; }
-      .team-name { font-size: 15px; }
-      .probability { font-size: 21px; }
-    }
-  </style>
+@media (max-width: 520px) {
+    header h1 { font-size: 27px; }
+    .game-card { padding: 15px; }
+    .team-name { font-size: 15px; }
+    .probability { font-size: 21px; }
+}
+</style>
 </head>
 
 <body>
-  <header>
+<header>
     <h1>Today's Games</h1>
-    <p>Sports Probability | Data-driven game analysis</p>
-  </header>
+    <p>TheStatPage | Data-driven game analysis</p>
+</header>
 
-  <main>
+<main>
     <div class="date-heading" id="game-date">Loading games...</div>
     <div id="games-container"></div>
 
     <div class="disclaimer">
-      Win probabilities and projected scores are statistical model estimates,
-      not guarantees. Actual game results may differ.
+        Win probabilities and projected scores are statistical model estimates,
+        not guarantees. Actual game results may differ.
     </div>
-  </main>
+</main>
 
-  <footer>Sports Probability</footer>
+<footer>TheStatPage</footer>
 
-  <script>
-    let gameFeed = null;
+<script>
+let gameFeed = null;
 
-    function formatDate(dateString) {
-      const date = new Date(dateString + "T12:00:00");
-      return date.toLocaleDateString("en-US", {
+function formatDate(dateString) {
+    const date = new Date(dateString + "T12:00:00");
+
+    return date.toLocaleDateString("en-US", {
         weekday: "long",
         month: "long",
         day: "numeric",
         year: "numeric",
         timeZone: "America/New_York"
-      });
-    }
+    });
+}
 
-    function easternNow() {
-      const parts = new Intl.DateTimeFormat("en-US", {
+function easternNow() {
+    const parts = new Intl.DateTimeFormat("en-US", {
         timeZone: "America/New_York",
         year: "numeric",
         month: "2-digit",
@@ -196,194 +197,224 @@
         hour: "2-digit",
         minute: "2-digit",
         hourCycle: "h23"
-      }).formatToParts(new Date());
+    }).formatToParts(new Date());
 
-      const values = {};
-      for (const part of parts) {
+    const values = {};
+
+    for (const part of parts) {
         values[part.type] = part.value;
-      }
+    }
 
-      return {
+    return {
         date: `${values.year}-${values.month}-${values.day}`,
         minutes: Number(values.hour) * 60 + Number(values.minute)
-      };
-    }
+    };
+}
 
-    function gameHasNotStarted(game, now) {
-      if (!game.game_date || !game.kickoff_time) {
+function gameHasNotStarted(game, now) {
+    if (!game.game_date || !game.kickoff_time) {
         return true;
-      }
-
-      const match = game.kickoff_time.match(
-        /^(\d{1,2}):(\d{2})\s*(AM|PM)\s*ET$/i
-      );
-
-      if (!match) return true;
-
-      let hour = Number(match[1]);
-      const minute = Number(match[2]);
-      const period = match[3].toUpperCase();
-
-      if (period === "AM" && hour === 12) hour = 0;
-      if (period === "PM" && hour !== 12) hour += 12;
-
-      const kickoffMinutes = hour * 60 + minute;
-
-      if (game.game_date > now.date) return true;
-      if (game.game_date < now.date) return false;
-
-      return now.minutes < kickoffMinutes;
     }
 
-    function createGameCard(game) {
-      const homePercent = game.home_win_probability * 100;
-      const awayPercent = game.away_win_probability * 100;
+    const match = game.kickoff_time.match(
+        /^(\d{1,2}):(\d{2})\s*(AM|PM)\s*ET$/i
+    );
 
-      const card = document.createElement("article");
-      card.className = "game-card";
+    if (!match) return true;
 
-      const top = document.createElement("div");
-      top.className = "game-top";
+    let hour = Number(match[1]);
+    const minute = Number(match[2]);
+    const period = match[3].toUpperCase();
 
-      const kickoff = document.createElement("span");
-      kickoff.textContent = game.kickoff_time || "Time TBD";
+    if (period === "AM" && hour === 12) hour = 0;
+    if (period === "PM" && hour !== 12) hour += 12;
 
-      const model = document.createElement("span");
-      model.textContent = game.model_version || "";
+    const kickoffMinutes = hour * 60 + minute;
 
-      top.append(kickoff, model);
+    if (game.game_date > now.date) return true;
+    if (game.game_date < now.date) return false;
 
-      const teams = document.createElement("div");
-      teams.className = "teams";
+    return now.minutes < kickoffMinutes;
+}
 
-      const home = document.createElement("div");
-      home.className = "team";
-      home.innerHTML = `
-        <div class="team-name"></div>
-        <div class="probability"></div>
-        <div class="probability-label">Win probability</div>
-      `;
-      home.querySelector(".team-name").textContent = game.home_team;
-      home.querySelector(".probability").textContent =
-        homePercent.toFixed(1) + "%";
+function createGameCard(game) {
+    const homePercent = Number(game.home_win_probability) * 100;
+    const awayPercent = Number(game.away_win_probability) * 100;
 
-      const away = document.createElement("div");
-      away.className = "team";
-      away.innerHTML = `
-        <div class="team-name"></div>
-        <div class="probability"></div>
-        <div class="probability-label">Win probability</div>
-      `;
-      away.querySelector(".team-name").textContent = game.away_team;
-      away.querySelector(".probability").textContent =
-        awayPercent.toFixed(1) + "%";
+    const homeIsFavorite = homePercent >= awayPercent;
 
-      teams.append(home, away);
+    const firstTeam = homeIsFavorite ? game.home_team : game.away_team;
+    const secondTeam = homeIsFavorite ? game.away_team : game.home_team;
 
-      const bar = document.createElement("div");
-      bar.className = "probability-bar";
+    const firstPercent = homeIsFavorite ? homePercent : awayPercent;
+    const secondPercent = homeIsFavorite ? awayPercent : homePercent;
 
-      const homeBar = document.createElement("div");
-      homeBar.className = "home-bar";
-      homeBar.style.width = homePercent + "%";
+    const firstScore = homeIsFavorite
+        ? game.projected_home_score
+        : game.projected_away_score;
 
-      const awayBar = document.createElement("div");
-      awayBar.className = "away-bar";
-      awayBar.style.width = awayPercent + "%";
+    const secondScore = homeIsFavorite
+        ? game.projected_away_score
+        : game.projected_home_score;
 
-      bar.append(homeBar, awayBar);
+    const card = document.createElement("article");
+    card.className = "game-card";
 
-      card.append(top, teams, bar);
+    const top = document.createElement("div");
+    top.className = "game-top";
 
-      if (
-        Number.isFinite(Number(game.projected_home_score)) &&
-        Number.isFinite(Number(game.projected_away_score)) &&
-        game.projected_home_score !== null &&
-        game.projected_away_score !== null
-      ) {
+    const kickoff = document.createElement("span");
+    kickoff.textContent = game.kickoff_time || "Time TBD";
+
+    const model = document.createElement("span");
+    model.textContent = game.model_version || "";
+
+    top.append(kickoff, model);
+
+    const teams = document.createElement("div");
+    teams.className = "teams";
+
+    function makeTeam(name, probability) {
+        const team = document.createElement("div");
+        team.className = "team";
+
+        const teamName = document.createElement("div");
+        teamName.className = "team-name";
+        teamName.textContent = name || "Team TBD";
+
+        const percent = document.createElement("div");
+        percent.className = "probability";
+        percent.textContent = probability.toFixed(1) + "%";
+
+        const label = document.createElement("div");
+        label.className = "probability-label";
+        label.textContent = "Win probability";
+
+        team.append(teamName, percent, label);
+        return team;
+    }
+
+    teams.append(
+        makeTeam(firstTeam, firstPercent),
+        makeTeam(secondTeam, secondPercent)
+    );
+
+    const bar = document.createElement("div");
+    bar.className = "probability-bar";
+
+    const firstBar = document.createElement("div");
+    firstBar.className = "home-bar";
+    firstBar.style.width = firstPercent + "%";
+
+    const secondBar = document.createElement("div");
+    secondBar.className = "away-bar";
+    secondBar.style.width = secondPercent + "%";
+
+    bar.append(firstBar, secondBar);
+    card.append(top, teams, bar);
+
+    if (
+        Number.isFinite(Number(firstScore)) &&
+        Number.isFinite(Number(secondScore)) &&
+        firstScore !== null &&
+        secondScore !== null
+    ) {
         const score = document.createElement("div");
         score.className = "projected-score";
         score.textContent =
-          "Projected score: " + game.home_team + " " +
-          game.projected_home_score + " – " +
-          game.projected_away_score + " " + game.away_team;
+            "Projected score: " + firstTeam + " " +
+            firstScore + " – " + secondScore + " " + secondTeam;
 
         card.appendChild(score);
-      }
-
-      return card;
     }
 
-    function displayGames() {
-      if (!gameFeed) return;
+    return card;
+}
 
-      const container = document.getElementById("games-container");
-      container.replaceChildren();
+function displayGames() {
+    if (!gameFeed || !Array.isArray(gameFeed.sections)) return;
 
-      const now = easternNow();
+    const container = document.getElementById("games-container");
+    container.replaceChildren();
 
-      for (const section of gameFeed.sections) {
-        const upcomingGames = section.games.filter(game =>
-          gameHasNotStarted(game, now)
-        );
+    const now = easternNow();
 
+    for (const section of gameFeed.sections) {
         const sectionElement = document.createElement("section");
         sectionElement.className = "sport-section";
 
         const heading = document.createElement("h2");
         heading.className = "sport-heading";
-        heading.textContent = section.sport;
+
+        heading.textContent =
+            section.sport === "NCAAB"
+                ? "College Basketball"
+                : section.sport || "Games";
 
         sectionElement.appendChild(heading);
 
+        // Add the section immediately so one bad game cannot hide it.
+        container.appendChild(sectionElement);
+
+        const games = Array.isArray(section.games) ? section.games : [];
+
+        const upcomingGames = games.filter(game =>
+            gameHasNotStarted(game, now)
+        );
+
         if (upcomingGames.length === 0) {
-          const empty = document.createElement("div");
-          empty.className = "empty-message";
-          empty.textContent = "No games scheduled today.";
-          sectionElement.appendChild(empty);
-        } else {
-          for (const game of upcomingGames) {
-            sectionElement.appendChild(createGameCard(game));
-          }
+            const empty = document.createElement("div");
+            empty.className = "empty-message";
+            empty.textContent = "No games scheduled today.";
+            sectionElement.appendChild(empty);
+            continue;
         }
 
-        container.appendChild(sectionElement);
-      }
+        for (const game of upcomingGames) {
+            try {
+                sectionElement.appendChild(createGameCard(game));
+            } catch (error) {
+                console.error("Could not display game:", game, error);
+            }
+        }
     }
+}
 
-    async function loadGames() {
-      const dateHeading = document.getElementById("game-date");
+async function loadGames() {
+    const dateHeading = document.getElementById("game-date");
 
-      try {
+    try {
         const response = await fetch(
-          "website_data/todays_games.json?t=" + Date.now()
+            "website_data/todays_games.json?t=" + Date.now()
         );
 
         if (!response.ok) {
-          throw new Error("Could not load the games feed.");
+            throw new Error("Could not load the games feed.");
         }
 
         gameFeed = await response.json();
+
         dateHeading.textContent = formatDate(gameFeed.date);
 
         displayGames();
 
         setInterval(displayGames, 60000);
 
-      } catch (error) {
+    } catch (error) {
         dateHeading.textContent = "Games temporarily unavailable";
 
         const message = document.createElement("div");
         message.className = "empty-message";
         message.textContent =
-          "We couldn't load today's games. Please check back soon.";
+            "We couldn't load today's games. Please check back soon.";
 
         document.getElementById("games-container").appendChild(message);
-        console.error(error);
-      }
-    }
 
-    loadGames();
-  </script>
+        console.error(error);
+    }
+}
+
+loadGames();
+</script>
 </body>
 </html>
