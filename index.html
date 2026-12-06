@@ -18,6 +18,7 @@ body {
 }
 
 header {
+    position: relative;
     background: #14243a;
     color: white;
     padding: 30px 20px;
@@ -56,27 +57,31 @@ main {
     text-align: center;
 }
 
-/* Accuracy panel in the whitespace to the right of the main website */
+/* Accuracy Tracking in the far-right corner of the existing banner */
 .accuracy-panel {
     display: none;
     position: absolute;
     z-index: 5;
-    top: 0;
-    left: calc(100% + 16px + (100vw - 1220px) / 4);
+    top: 8px;
+    right: 20px;
     width: 160px;
     background: white;
+    color: #172033;
     border: 1px solid #e0e5ec;
     border-radius: 4px;
     overflow: hidden;
     font-size: 8px;
-    box-shadow: 0 1px 4px rgba(20, 36, 58, 0.08);
+    box-shadow: 0 1px 4px rgba(20, 36, 58, 0.12);
+    text-align: left;
 }
 
 .breakdown-heading {
-    padding: 4px 5px 2px;
+    padding: 5px;
     color: #172033;
     font-weight: bold;
-    font-size: 9px;
+    font-size: 10px;
+    text-align: center;
+    border-bottom: 1px solid #e0e5ec;
 }
 
 .accuracy-table {
@@ -89,12 +94,12 @@ main {
     color: #64748b;
     font-weight: normal;
     text-align: left;
-    padding: 2px 4px;
+    padding: 3px 4px;
     border-bottom: 1px solid #e0e5ec;
 }
 
 .accuracy-table td {
-    padding: 2px 4px;
+    padding: 3px 4px;
     border-bottom: 1px solid #eef1f5;
 }
 
@@ -134,6 +139,7 @@ main {
     background: #dcfce7;
     color: #166534;
     font-size: 7px;
+    text-align: center;
 }
 
 .sport-section {
@@ -242,10 +248,17 @@ footer {
     text-align: center;
 }
 
-/* On narrower screens, place the panel inside the page layout */
+/* Responsive layout for narrower screens */
 @media (max-width: 1239px) {
     header h1 {
         font-size: 27px;
+    }
+
+    .accuracy-panel {
+        position: static;
+        margin: 18px 0 0 auto;
+        width: 160px;
+        max-width: 100%;
     }
 
     .top-info-row {
@@ -258,13 +271,6 @@ footer {
     .date-heading {
         padding: 0;
         text-align: center;
-    }
-
-    .accuracy-panel {
-        position: static;
-        align-self: flex-end;
-        width: 160px;
-        max-width: 100%;
     }
 
     .game-card {
@@ -286,33 +292,33 @@ footer {
 <header>
     <h1>Today's Games</h1>
     <p>TheStatPage | Data-driven game analysis</p>
+
+    <div class="accuracy-panel" id="accuracy-panel">
+        <div class="breakdown-heading">Accuracy Tracking</div>
+
+        <table class="accuracy-table">
+            <thead>
+                <tr>
+                    <th>Sport</th>
+                    <th>Record</th>
+                    <th>Accuracy</th>
+                </tr>
+            </thead>
+            <tbody id="accuracy-sports"></tbody>
+        </table>
+
+        <div class="combined-accuracy">
+            <span class="combined-label">Combined Accuracy</span>
+            <span class="combined-value" id="combined-value"></span>
+        </div>
+
+        <div class="combined-record" id="combined-record"></div>
+    </div>
 </header>
 
 <main>
     <div class="top-info-row">
         <div class="date-heading" id="game-date">Loading games...</div>
-
-        <div class="accuracy-panel" id="accuracy-panel">
-            <div class="breakdown-heading">Accuracy by Sport</div>
-
-            <table class="accuracy-table">
-                <thead>
-                    <tr>
-                        <th>Sport</th>
-                        <th>Record</th>
-                        <th>Accuracy</th>
-                    </tr>
-                </thead>
-                <tbody id="accuracy-sports"></tbody>
-            </table>
-
-            <div class="combined-accuracy">
-                <span class="combined-label">Combined Accuracy</span>
-                <span class="combined-value" id="combined-value"></span>
-            </div>
-
-            <div class="combined-record" id="combined-record"></div>
-        </div>
     </div>
 
     <div id="games-container"></div>
