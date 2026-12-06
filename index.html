@@ -42,7 +42,6 @@ main {
     padding: 0 16px 40px;
 }
 
-/* Date and compact accuracy display */
 .top-info-row {
     position: relative;
     min-height: 30px;
@@ -51,49 +50,51 @@ main {
 
 .date-heading {
     margin: 0;
-    padding: 5px 210px 0;
+    padding: 5px 180px 0;
     color: #526176;
     font-size: 15px;
     text-align: center;
 }
 
-/* Small accuracy box positioned at the far right */
+/* Compact accuracy panel at the far-right edge of the screen */
 .accuracy-panel {
     display: none;
-    position: absolute;
-    top: 0;
-    right: -12px;
-    width: 190px;
+    position: fixed;
+    z-index: 20;
+    top: 96px;
+    right: 6px;
+    width: 160px;
     background: white;
     border: 1px solid #e0e5ec;
-    border-radius: 5px;
+    border-radius: 4px;
     overflow: hidden;
-    font-size: 10px;
+    font-size: 8px;
+    box-shadow: 0 1px 4px rgba(20, 36, 58, 0.08);
 }
 
 .breakdown-heading {
-    padding: 5px 7px 3px;
+    padding: 4px 5px 2px;
     color: #172033;
     font-weight: bold;
-    font-size: 10px;
+    font-size: 9px;
 }
 
 .accuracy-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 9px;
+    font-size: 8px;
 }
 
 .accuracy-table th {
     color: #64748b;
     font-weight: normal;
     text-align: left;
-    padding: 2px 6px;
+    padding: 2px 4px;
     border-bottom: 1px solid #e0e5ec;
 }
 
 .accuracy-table td {
-    padding: 3px 6px;
+    padding: 2px 4px;
     border-bottom: 1px solid #eef1f5;
 }
 
@@ -111,9 +112,9 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 4px;
-    padding: 5px 7px;
-    margin-top: 2px;
+    gap: 3px;
+    padding: 4px 5px;
+    margin-top: 1px;
     background: #dcfce7;
     border-top: 1px solid #86efac;
     color: #166534;
@@ -121,18 +122,18 @@ main {
 }
 
 .combined-label {
-    font-size: 9px;
+    font-size: 8px;
 }
 
 .combined-value {
-    font-size: 12px;
+    font-size: 10px;
 }
 
 .combined-record {
-    padding: 0 7px 5px;
+    padding: 0 5px 4px;
     background: #dcfce7;
     color: #166534;
-    font-size: 8px;
+    font-size: 7px;
 }
 
 .sport-section { margin-bottom: 32px; }
@@ -232,7 +233,7 @@ footer {
     text-align: center;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
     header h1 { font-size: 27px; }
 
     .top-info-row {
@@ -250,7 +251,7 @@ footer {
     .accuracy-panel {
         position: static;
         align-self: flex-end;
-        width: 190px;
+        width: 160px;
         max-width: 100%;
     }
 
@@ -307,7 +308,6 @@ footer {
 <script>
 let gameFeed = null;
 
-/* Load combined accuracy and individual sport breakdown */
 async function loadAccuracy() {
     const panel = document.getElementById("accuracy-panel");
 
@@ -583,8 +583,6 @@ function displayGames() {
                 : section.sport || "Games";
 
         sectionElement.appendChild(heading);
-
-        // Add the section immediately so one bad game cannot hide it.
         container.appendChild(sectionElement);
 
         const games = Array.isArray(section.games) ? section.games : [];
