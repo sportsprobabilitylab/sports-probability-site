@@ -50,19 +50,19 @@ main {
 
 .date-heading {
     margin: 0;
-    padding: 5px 180px 0;
+    padding: 5px 0 0;
     color: #526176;
     font-size: 15px;
     text-align: center;
 }
 
-/* Compact accuracy panel, shifted halfway toward the far-right edge */
+/* Accuracy panel in the whitespace to the right of the main website */
 .accuracy-panel {
     display: none;
     position: absolute;
     z-index: 5;
     top: 0;
-    right: calc((100vw - 100%) / 4);
+    left: calc(100% + 16px + (100vw - 1220px) / 4);
     width: 160px;
     background: white;
     border: 1px solid #e0e5ec;
@@ -136,7 +136,9 @@ main {
     font-size: 7px;
 }
 
-.sport-section { margin-bottom: 32px; }
+.sport-section {
+    margin-bottom: 32px;
+}
 
 .sport-heading {
     border-bottom: 2px solid #d7dee8;
@@ -170,7 +172,9 @@ main {
     margin-bottom: 13px;
 }
 
-.team { min-width: 0; }
+.team {
+    min-width: 0;
+}
 
 .team-name {
     font-size: 17px;
@@ -199,8 +203,13 @@ main {
     margin-bottom: 13px;
 }
 
-.home-bar { background: #2878c8; }
-.away-bar { background: #94a3b8; }
+.home-bar {
+    background: #2878c8;
+}
+
+.away-bar {
+    background: #94a3b8;
+}
 
 .projected-score {
     color: #526176;
@@ -233,8 +242,11 @@ footer {
     text-align: center;
 }
 
-@media (max-width: 700px) {
-    header h1 { font-size: 27px; }
+/* On narrower screens, place the panel inside the page layout */
+@media (max-width: 1239px) {
+    header h1 {
+        font-size: 27px;
+    }
 
     .top-info-row {
         display: flex;
@@ -255,9 +267,17 @@ footer {
         max-width: 100%;
     }
 
-    .game-card { padding: 15px; }
-    .team-name { font-size: 15px; }
-    .probability { font-size: 21px; }
+    .game-card {
+        padding: 15px;
+    }
+
+    .team-name {
+        font-size: 15px;
+    }
+
+    .probability {
+        font-size: 21px;
+    }
 }
 </style>
 </head>
