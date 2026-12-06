@@ -543,7 +543,8 @@ function gameHasNotStarted(game, now) {
     if (game.game_date > now.date) return true;
     if (game.game_date < now.date) return false;
 
-    return now.minutes < kickoffMinutes;
+    // Keep games visible until 60 minutes after their scheduled start.
+    return now.minutes < kickoffMinutes + 60;
 }
 
 function createGameCard(game) {
