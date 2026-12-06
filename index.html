@@ -42,6 +42,24 @@ main {
     padding: 0 16px 40px;
 }
 
+/* Small accuracy indicator beneath the banner */
+.accuracy-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 18px;
+}
+
+.accuracy-box {
+    display: none;
+    background: #dcfce7;
+    border: 1px solid #86efac;
+    color: #166534;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
 .date-heading {
     margin-bottom: 25px;
     color: #526176;
@@ -162,6 +180,12 @@ footer {
 </header>
 
 <main>
+    <div class="accuracy-row">
+        <div class="accuracy-box" id="accuracy-box">
+            Accuracy: <span id="accuracy-value"></span>
+        </div>
+    </div>
+
     <div class="date-heading" id="game-date">Loading games...</div>
     <div id="games-container"></div>
 
@@ -209,6 +233,46 @@ function easternNow() {
         date: `${values.year}-${values.month}-${values.day}`,
         minutes: Number(values.hour) * 60 + Number(values.minute)
     };
+}
+
+/* Load and display verified overall model accuracy */
+async function loadAccuracy() {
+    const accuracyBox = document.getElementById("accuracy-box");
+    const accuracyValue = document.getElementById("accuracy-value");
+
+    try {
+        const response = await fetch(
+            "website_data/model_performance.json?t=" + Date.now()
+        );
+
+        if (!response.ok) {
+            throw new Error("Could not load accuracy data.");
+        }
+
+        const performance = await response.json();
+        const overall = performance.overall;
+
+        if (
+            !overall ||
+            !Number.isFinite(Number(overall.accuracy)) ||
+            Number(overall.evaluated_games) <= 0
+        ) {
+            return;
+        }
+
+        const percentage = Number(overall.accuracy) * 100;
+
+        if (percentage < 0 || percentage > 100) {
+            return;
+        }
+
+        accuracyValue.textContent = percentage.toFixed(2) + "%";
+        accuracyBox.style.display = "block";
+
+    } catch (error) {
+        console.error("Could not load model accuracy:", error);
+        accuracyBox.style.display = "none";
+    }
 }
 
 function gameHasNotStarted(game, now) {
@@ -414,6 +478,7 @@ async function loadGames() {
     }
 }
 
+loadAccuracy();
 loadGames();
 </script>
 </body>
