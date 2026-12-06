@@ -57,14 +57,12 @@ main {
     text-align: center;
 }
 
-/* Accuracy Tracking panel aligned with the bottom of the banner */
+/* Accuracy Tracking panel at the bottom of the page */
 .accuracy-panel {
     display: none;
-    position: absolute;
-    z-index: 5;
-    right: 20px;
-    bottom: 0;
-    width: 160px;
+    width: 190px;
+    max-width: 100%;
+    margin: 18px auto 0;
     background: #14243a;
     color: #ffffff;
     border: 1px solid #52677f;
@@ -257,13 +255,6 @@ footer {
         font-size: 27px;
     }
 
-    .accuracy-panel {
-        position: static;
-        margin: 18px 0 0 auto;
-        width: 160px;
-        max-width: 100%;
-    }
-
     .top-info-row {
         display: flex;
         flex-direction: column;
@@ -295,6 +286,19 @@ footer {
 <header>
     <h1>Today's Games</h1>
     <p>TheStatPage | Data-driven game analysis</p>
+</header>
+
+<main>
+    <div class="top-info-row">
+        <div class="date-heading" id="game-date">Loading games...</div>
+    </div>
+
+    <div id="games-container"></div>
+
+    <div class="disclaimer">
+        Win probabilities and projected scores are statistical model estimates,
+        not guarantees. Actual game results may differ.
+    </div>
 
     <div class="accuracy-panel" id="accuracy-panel">
         <div class="breakdown-heading">Accuracy Tracking</div>
@@ -316,19 +320,6 @@ footer {
         </div>
 
         <div class="combined-record" id="combined-record"></div>
-    </div>
-</header>
-
-<main>
-    <div class="top-info-row">
-        <div class="date-heading" id="game-date">Loading games...</div>
-    </div>
-
-    <div id="games-container"></div>
-
-    <div class="disclaimer">
-        Win probabilities and projected scores are statistical model estimates,
-        not guarantees. Actual game results may differ.
     </div>
 </main>
 
