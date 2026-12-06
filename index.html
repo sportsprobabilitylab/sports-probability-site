@@ -42,88 +42,57 @@ main {
     padding: 0 16px 40px;
 }
 
-/* Accuracy display */
-.accuracy-area {
-    display: flex;
-    justify-content: flex-end;
-    margin-bottom: 20px;
+/* Date and compact accuracy display */
+.top-info-row {
+    position: relative;
+    min-height: 30px;
+    margin-bottom: 25px;
+}
+
+.date-heading {
+    margin: 0;
+    padding: 5px 250px 0;
+    color: #526176;
+    font-size: 15px;
+    text-align: center;
 }
 
 .accuracy-panel {
     display: none;
-    width: 100%;
-    max-width: 350px;
-}
-
-.combined-accuracy {
-    background: #dcfce7;
-    border: 1px solid #86efac;
-    border-radius: 6px;
-    padding: 10px 12px;
-    color: #166534;
-}
-
-.combined-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-.combined-value {
-    font-size: 21px;
-    font-weight: bold;
-}
-
-.combined-record {
-    margin-top: 4px;
-    font-size: 11px;
-    color: #166534;
-}
-
-.accuracy-breakdown {
-    margin-top: 7px;
-    padding: 10px 12px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 225px;
     background: white;
     border: 1px solid #e0e5ec;
     border-radius: 6px;
+    overflow: hidden;
+    font-size: 11px;
 }
 
 .breakdown-heading {
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 8px;
+    padding: 7px 9px 4px;
     color: #172033;
+    font-weight: bold;
 }
 
 .accuracy-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 11px;
+    font-size: 10px;
 }
 
 .accuracy-table th {
     color: #64748b;
     font-weight: normal;
     text-align: left;
-    padding: 5px 3px;
+    padding: 3px 8px;
     border-bottom: 1px solid #e0e5ec;
 }
 
 .accuracy-table td {
-    padding: 6px 3px;
+    padding: 4px 8px;
     border-bottom: 1px solid #eef1f5;
-}
-
-.accuracy-table tr:last-child td {
-    border-bottom: none;
-}
-
-.accuracy-table th:last-child,
-.accuracy-table td:last-child {
-    text-align: right;
 }
 
 .accuracy-table th:nth-child(2),
@@ -131,11 +100,37 @@ main {
     text-align: center;
 }
 
-.date-heading {
-    margin-bottom: 25px;
-    color: #526176;
-    font-size: 15px;
-    text-align: center;
+.accuracy-table th:last-child,
+.accuracy-table td:last-child {
+    text-align: right;
+}
+
+.combined-accuracy {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 9px;
+    margin-top: 3px;
+    background: #dcfce7;
+    border-top: 1px solid #86efac;
+    color: #166534;
+    font-weight: bold;
+}
+
+.combined-label {
+    font-size: 11px;
+}
+
+.combined-value {
+    font-size: 14px;
+}
+
+.combined-record {
+    padding: 0 9px 7px;
+    background: #dcfce7;
+    color: #166534;
+    font-size: 9px;
 }
 
 .sport-section { margin-bottom: 32px; }
@@ -235,12 +230,31 @@ footer {
     text-align: center;
 }
 
-@media (max-width: 520px) {
+@media (max-width: 600px) {
     header h1 { font-size: 27px; }
+
+    .top-info-row {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .date-heading {
+        padding: 0;
+        text-align: center;
+    }
+
+    .accuracy-panel {
+        position: static;
+        align-self: flex-end;
+        width: 225px;
+        max-width: 100%;
+    }
+
     .game-card { padding: 15px; }
     .team-name { font-size: 15px; }
     .probability { font-size: 21px; }
-    .accuracy-panel { max-width: 100%; }
 }
 </style>
 </head>
@@ -252,35 +266,32 @@ footer {
 </header>
 
 <main>
-    <div class="accuracy-area">
+    <div class="top-info-row">
+        <div class="date-heading" id="game-date">Loading games...</div>
+
         <div class="accuracy-panel" id="accuracy-panel">
+            <div class="breakdown-heading">Accuracy by Sport</div>
+
+            <table class="accuracy-table">
+                <thead>
+                    <tr>
+                        <th>Sport</th>
+                        <th>Record</th>
+                        <th>Accuracy</th>
+                    </tr>
+                </thead>
+                <tbody id="accuracy-sports"></tbody>
+            </table>
 
             <div class="combined-accuracy">
-                <div class="combined-heading">
-                    <span>Combined Accuracy</span>
-                    <span class="combined-value" id="combined-value"></span>
-                </div>
-                <div class="combined-record" id="combined-record"></div>
+                <span class="combined-label">Combined Accuracy</span>
+                <span class="combined-value" id="combined-value"></span>
             </div>
 
-            <div class="accuracy-breakdown">
-                <div class="breakdown-heading">Accuracy by Sport</div>
-                <table class="accuracy-table">
-                    <thead>
-                        <tr>
-                            <th>Sport</th>
-                            <th>Record</th>
-                            <th>Accuracy</th>
-                        </tr>
-                    </thead>
-                    <tbody id="accuracy-sports"></tbody>
-                </table>
-            </div>
-
+            <div class="combined-record" id="combined-record"></div>
         </div>
     </div>
 
-    <div class="date-heading" id="game-date">Loading games...</div>
     <div id="games-container"></div>
 
     <div class="disclaimer">
