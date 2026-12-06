@@ -42,22 +42,93 @@ main {
     padding: 0 16px 40px;
 }
 
-/* Small accuracy indicator beneath the banner */
-.accuracy-row {
+/* Accuracy display */
+.accuracy-area {
     display: flex;
     justify-content: flex-end;
-    margin-bottom: 18px;
+    margin-bottom: 20px;
 }
 
-.accuracy-box {
+.accuracy-panel {
     display: none;
+    width: 100%;
+    max-width: 350px;
+}
+
+.combined-accuracy {
     background: #dcfce7;
     border: 1px solid #86efac;
+    border-radius: 6px;
+    padding: 10px 12px;
     color: #166534;
-    border-radius: 5px;
-    padding: 5px 10px;
+}
+
+.combined-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.combined-value {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.combined-record {
+    margin-top: 4px;
+    font-size: 11px;
+    color: #166534;
+}
+
+.accuracy-breakdown {
+    margin-top: 7px;
+    padding: 10px 12px;
+    background: white;
+    border: 1px solid #e0e5ec;
+    border-radius: 6px;
+}
+
+.breakdown-heading {
     font-size: 12px;
     font-weight: bold;
+    margin-bottom: 8px;
+    color: #172033;
+}
+
+.accuracy-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.accuracy-table th {
+    color: #64748b;
+    font-weight: normal;
+    text-align: left;
+    padding: 5px 3px;
+    border-bottom: 1px solid #e0e5ec;
+}
+
+.accuracy-table td {
+    padding: 6px 3px;
+    border-bottom: 1px solid #eef1f5;
+}
+
+.accuracy-table tr:last-child td {
+    border-bottom: none;
+}
+
+.accuracy-table th:last-child,
+.accuracy-table td:last-child {
+    text-align: right;
+}
+
+.accuracy-table th:nth-child(2),
+.accuracy-table td:nth-child(2) {
+    text-align: center;
 }
 
 .date-heading {
@@ -169,6 +240,7 @@ footer {
     .game-card { padding: 15px; }
     .team-name { font-size: 15px; }
     .probability { font-size: 21px; }
+    .accuracy-panel { max-width: 100%; }
 }
 </style>
 </head>
@@ -180,9 +252,31 @@ footer {
 </header>
 
 <main>
-    <div class="accuracy-row">
-        <div class="accuracy-box" id="accuracy-box">
-            Accuracy: <span id="accuracy-value"></span>
+    <div class="accuracy-area">
+        <div class="accuracy-panel" id="accuracy-panel">
+
+            <div class="combined-accuracy">
+                <div class="combined-heading">
+                    <span>Combined Accuracy</span>
+                    <span class="combined-value" id="combined-value"></span>
+                </div>
+                <div class="combined-record" id="combined-record"></div>
+            </div>
+
+            <div class="accuracy-breakdown">
+                <div class="breakdown-heading">Accuracy by Sport</div>
+                <table class="accuracy-table">
+                    <thead>
+                        <tr>
+                            <th>Sport</th>
+                            <th>Record</th>
+                            <th>Accuracy</th>
+                        </tr>
+                    </thead>
+                    <tbody id="accuracy-sports"></tbody>
+                </table>
+            </div>
+
         </div>
     </div>
 
@@ -199,6 +293,106 @@ footer {
 
 <script>
 let gameFeed = null;
+
+/* Load combined accuracy and individual sport breakdown */
+async function loadAccuracy() {
+    const panel = document.getElementById("accuracy-panel");
+
+    try {
+        const response = await fetch(
+            "website_data/model_performance.json?t=" + Date.now()
+        );
+
+        if (!response.ok) {
+            throw new Error("Could not load accuracy data.");
+        }
+
+        const performance = await response.json();
+        const overall = performance.overall;
+
+        if (
+            !overall ||
+            !Number.isFinite(Number(overall.accuracy)) ||
+            Number(overall.evaluated_games) <= 0
+        ) {
+            return;
+        }
+
+        const totalGames = Number(overall.evaluated_games);
+        const correctGames = Number(overall.correct_predictions);
+        const combinedAccuracy = Number(overall.accuracy) * 100;
+
+        if (
+            !Number.isFinite(combinedAccuracy) ||
+            combinedAccuracy < 0 ||
+            combinedAccuracy > 100
+        ) {
+            return;
+        }
+
+        document.getElementById("combined-value").textContent =
+            combinedAccuracy.toFixed(2) + "%";
+
+        document.getElementById("combined-record").textContent =
+            correctGames + " correct out of " +
+            totalGames + " completed games";
+
+        const sportsBody = document.getElementById("accuracy-sports");
+        sportsBody.replaceChildren();
+
+        const sportOrder = [
+            "NFL",
+            "College Football",
+            "College Basketball"
+        ];
+
+        for (const sportName of sportOrder) {
+            const sport = performance.sports?.[sportName];
+
+            if (!sport) continue;
+
+            const evaluated = Number(sport.evaluated_games);
+            const correct = Number(sport.correct_predictions);
+
+            if (
+                !Number.isFinite(evaluated) ||
+                evaluated <= 0 ||
+                !Number.isFinite(correct)
+            ) {
+                continue;
+            }
+
+            let accuracy = Number(sport.accuracy);
+
+            if (!Number.isFinite(accuracy)) {
+                accuracy = correct / evaluated;
+            }
+
+            const row = document.createElement("tr");
+
+            const nameCell = document.createElement("td");
+            nameCell.textContent = sportName;
+
+            const recordCell = document.createElement("td");
+            recordCell.textContent = correct + " / " + evaluated;
+
+            const accuracyCell = document.createElement("td");
+            accuracyCell.textContent =
+                (accuracy * 100).toFixed(1) + "%";
+
+            row.append(nameCell, recordCell, accuracyCell);
+            sportsBody.appendChild(row);
+        }
+
+        if (sportsBody.children.length > 0) {
+            panel.style.display = "block";
+        }
+
+    } catch (error) {
+        console.error("Could not load model accuracy:", error);
+        panel.style.display = "none";
+    }
+}
 
 function formatDate(dateString) {
     const date = new Date(dateString + "T12:00:00");
@@ -233,46 +427,6 @@ function easternNow() {
         date: `${values.year}-${values.month}-${values.day}`,
         minutes: Number(values.hour) * 60 + Number(values.minute)
     };
-}
-
-/* Load and display verified overall model accuracy */
-async function loadAccuracy() {
-    const accuracyBox = document.getElementById("accuracy-box");
-    const accuracyValue = document.getElementById("accuracy-value");
-
-    try {
-        const response = await fetch(
-            "website_data/model_performance.json?t=" + Date.now()
-        );
-
-        if (!response.ok) {
-            throw new Error("Could not load accuracy data.");
-        }
-
-        const performance = await response.json();
-        const overall = performance.overall;
-
-        if (
-            !overall ||
-            !Number.isFinite(Number(overall.accuracy)) ||
-            Number(overall.evaluated_games) <= 0
-        ) {
-            return;
-        }
-
-        const percentage = Number(overall.accuracy) * 100;
-
-        if (percentage < 0 || percentage > 100) {
-            return;
-        }
-
-        accuracyValue.textContent = percentage.toFixed(2) + "%";
-        accuracyBox.style.display = "block";
-
-    } catch (error) {
-        console.error("Could not load model accuracy:", error);
-        accuracyBox.style.display = "none";
-    }
 }
 
 function gameHasNotStarted(game, now) {
