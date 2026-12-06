@@ -57,50 +57,50 @@ main {
     text-align: center;
 }
 
-/* Accuracy Tracking panel at the bottom of the page */
+/* Accuracy Tracking panel */
 .accuracy-panel {
     display: none;
-    width: 190px;
+    width: 220px;
     max-width: 100%;
     margin: 18px auto 0;
-    background: #14243a;
-    color: #ffffff;
-    border: 1px solid #52677f;
-    border-radius: 4px;
+    background: transparent;
+    color: #172033;
+    border: none;
+    border-radius: 0;
     overflow: hidden;
-    font-size: 8px;
+    font-size: 10px;
     box-shadow: none;
     text-align: left;
 }
 
 .breakdown-heading {
     padding: 5px;
-    color: #ffffff;
+    color: #172033;
     font-weight: bold;
-    font-size: 10px;
+    font-size: 12px;
     text-align: center;
-    border-bottom: 1px solid #40536b;
+    border-bottom: 1px solid #d7dee8;
 }
 
 .accuracy-table {
     width: 100%;
     border-collapse: collapse;
-    color: #ffffff;
-    font-size: 8px;
+    color: #172033;
+    font-size: 10px;
 }
 
 .accuracy-table th {
-    color: #cbd5e1;
+    color: #526176;
     font-weight: normal;
     text-align: left;
-    padding: 3px 4px;
-    border-bottom: 1px solid #40536b;
+    padding: 4px;
+    border-bottom: 1px solid #d7dee8;
 }
 
 .accuracy-table td {
-    padding: 3px 4px;
-    color: #ffffff;
-    border-bottom: 1px solid #30445d;
+    padding: 4px;
+    color: #172033;
+    border-bottom: 1px solid #e0e5ec;
 }
 
 .accuracy-table th:nth-child(2),
@@ -117,30 +117,57 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 3px;
-    padding: 4px 5px;
-    margin-top: 1px;
-    background: #14243a;
-    border-top: 1px solid #40536b;
-    color: #ffffff;
-    font-weight: normal;
+    gap: 5px;
+    padding: 6px 4px 3px;
+    margin-top: 4px;
+    background: transparent;
+    border-top: 1px solid #d7dee8;
+    color: #172033;
+    font-weight: bold;
 }
 
 .combined-label {
-    font-size: 8px;
+    font-size: 10px;
 }
 
 .combined-value {
-    font-size: 8px;
-    font-weight: normal;
+    font-size: 11px;
+    font-weight: bold;
 }
 
 .combined-record {
-    padding: 0 5px 4px;
-    background: #14243a;
-    color: #cbd5e1;
-    font-size: 8px;
+    padding: 0 4px 5px;
+    background: transparent;
+    color: #64748b;
+    font-size: 9px;
     text-align: center;
+}
+
+.category-average {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 4px;
+    border-top: 1px solid #d7dee8;
+    color: #172033;
+}
+
+.category-average-label {
+    font-size: 10px;
+    font-weight: normal;
+}
+
+.category-average-value {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.category-average-note {
+    color: #64748b;
+    font-size: 9px;
+    text-align: center;
+    padding: 0 4px 4px;
 }
 
 .sport-section {
@@ -315,11 +342,20 @@ footer {
         </table>
 
         <div class="combined-accuracy">
-            <span class="combined-label">Combined Accuracy</span>
+            <span class="combined-label">All Games Combined</span>
             <span class="combined-value" id="combined-value"></span>
         </div>
 
         <div class="combined-record" id="combined-record"></div>
+
+        <div class="category-average">
+            <span class="category-average-label">Category Average</span>
+            <span class="category-average-value" id="category-average-value"></span>
+        </div>
+
+        <div class="category-average-note">
+            Equal-weight average of sport accuracy rates
+        </div>
     </div>
 </main>
 
@@ -379,6 +415,8 @@ async function loadAccuracy() {
             "College Basketball"
         ];
 
+        const categoryAccuracyRates = [];
+
         for (const sportName of sportOrder) {
             const sport = performance.sports?.[sportName];
 
@@ -390,7 +428,8 @@ async function loadAccuracy() {
             if (
                 !Number.isFinite(evaluated) ||
                 evaluated <= 0 ||
-                !Number.isFinite(correct)
+                !Number.isFinite(correct) ||
+                correct < 0
             ) {
                 continue;
             }
@@ -400,6 +439,16 @@ async function loadAccuracy() {
             if (!Number.isFinite(accuracy)) {
                 accuracy = correct / evaluated;
             }
+
+            if (
+                !Number.isFinite(accuracy) ||
+                accuracy < 0 ||
+                accuracy > 1
+            ) {
+                continue;
+            }
+
+            categoryAccuracyRates.push(accuracy);
 
             const row = document.createElement("tr");
 
@@ -417,7 +466,16 @@ async function loadAccuracy() {
             sportsBody.appendChild(row);
         }
 
-        if (sportsBody.children.length > 0) {
+        if (categoryAccuracyRates.length > 0) {
+            const categoryAverage =
+                categoryAccuracyRates.reduce(
+                    (sum, rate) => sum + rate,
+                    0
+                ) / categoryAccuracyRates.length;
+
+            document.getElementById("category-average-value").textContent =
+                (categoryAverage * 100).toFixed(2) + "%";
+
             panel.style.display = "block";
         }
 
