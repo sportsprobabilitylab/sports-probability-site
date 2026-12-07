@@ -7,6 +7,16 @@
 <title>Today's Games | TheStatsPage</title>
 <meta name="description" content="TheStatsPage provides data-driven sports win probabilities and projected scores for today's games.">
 
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V5KG9PCLTS"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-V5KG9PCLTS');
+</script>
+<!-- End Google Analytics -->
+
 <style>
 * { box-sizing: border-box; }
 
@@ -541,7 +551,6 @@ async function loadAccuracy() {
     } catch (error) {
         console.error("Could not load model accuracy:", error);
 
-        // Keep the last successfully loaded accuracy data visible.
         if (!document.getElementById("combined-value").textContent) {
             panel.style.display = "none";
         }
@@ -571,7 +580,6 @@ function gameHasNotStarted(game, now) {
     if (game.game_date > now.date) return true;
     if (game.game_date < now.date) return false;
 
-    // Keep games visible until 60 minutes after scheduled start.
     return now.minutes < kickoffMinutes + 60;
 }
 
@@ -694,7 +702,6 @@ function displayGames() {
 
         const games = Array.isArray(section.games) ? section.games : [];
 
-        // No games were scheduled for this sport on this date.
         if (games.length === 0) {
             const empty = document.createElement("div");
             empty.className = "empty-message";
@@ -711,7 +718,6 @@ function displayGames() {
             gameHasNotStarted(game, now)
         );
 
-        // Games were scheduled, but none remain upcoming.
         if (upcomingGames.length === 0) {
             const empty = document.createElement("div");
             empty.className = "empty-message";
@@ -737,13 +743,10 @@ function displayGames() {
 async function loadGames() {
     const dateHeading = document.getElementById("game-date");
 
-    // Always calculate the current date using Eastern Time.
     const now = easternNow();
 
-    // Update the date immediately, independently of the feed date.
     dateHeading.textContent = formatDate(now.date);
 
-    // Midnight through 5:59 AM: clear yesterday's games.
     if (now.minutes < DAILY_POSTING_HOUR * 60) {
         showMessage(
             "Today's games will be posted at 6:00 AM ET. Please check back soon."
@@ -763,7 +766,6 @@ async function loadGames() {
 
         const data = await response.json();
 
-        // Never display yesterday's feed as today's games.
         if (data.date !== now.date) {
             showMessage(
                 "Today's games are being posted. Please check back soon."
@@ -785,15 +787,10 @@ async function loadGames() {
     }
 }
 
-// Load accuracy immediately and refresh it every five minutes.
 loadAccuracy();
 setInterval(loadAccuracy, ACCURACY_REFRESH_INTERVAL);
 
-// Load today's games immediately.
 loadGames();
-
-// Recheck the Eastern date and feed every 60 seconds.
-// This handles midnight rollover and the 6:00 AM publishing time.
 setInterval(loadGames, REFRESH_INTERVAL);
 </script>
 </body>
