@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-07T02:56:03.010284+00:00",
+  "generated_at": "2026-12-07T03:09:16.328341+00:00",
   "sections": [
     {
       "sport": "NFL",
@@ -182,7 +182,7 @@
           "away_win_probability": 0.014,
           "projected_home_score": 89,
           "projected_away_score": 61,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401921881",
@@ -195,7 +195,7 @@
           "away_win_probability": 0.1402,
           "projected_home_score": 82,
           "projected_away_score": 71,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401921822",
@@ -208,7 +208,7 @@
           "away_win_probability": 0.2033,
           "projected_home_score": 79,
           "projected_away_score": 71,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401924766",
@@ -221,7 +221,7 @@
           "away_win_probability": 0.3602,
           "projected_home_score": 68,
           "projected_away_score": 64,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401923396",
@@ -234,7 +234,7 @@
           "away_win_probability": 0.1039,
           "projected_home_score": 80,
           "projected_away_score": 65,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401921194",
@@ -247,7 +247,7 @@
           "away_win_probability": 0.4391,
           "projected_home_score": 67,
           "projected_away_score": 66,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401920749",
@@ -260,7 +260,7 @@
           "away_win_probability": 0.2823,
           "projected_home_score": 77,
           "projected_away_score": 71,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401920282",
@@ -273,7 +273,7 @@
           "away_win_probability": 0.391,
           "projected_home_score": 72,
           "projected_away_score": 69,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401918078",
@@ -286,7 +286,7 @@
           "away_win_probability": 0.0384,
           "projected_home_score": 83,
           "projected_away_score": 62,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401912217",
@@ -299,7 +299,7 @@
           "away_win_probability": 0.0794,
           "projected_home_score": 83,
           "projected_away_score": 67,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401909732",
@@ -312,7 +312,7 @@
           "away_win_probability": 0.2686,
           "projected_home_score": 76,
           "projected_away_score": 70,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401925823",
@@ -325,7 +325,7 @@
           "away_win_probability": 0.1076,
           "projected_home_score": 79,
           "projected_away_score": 65,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401925776",
@@ -338,7 +338,7 @@
           "away_win_probability": 0.4657,
           "projected_home_score": 74,
           "projected_away_score": 74,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401924878",
@@ -351,7 +351,7 @@
           "away_win_probability": 0.4961,
           "projected_home_score": 69,
           "projected_away_score": 69,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401924860",
@@ -364,7 +364,7 @@
           "away_win_probability": 0.3718,
           "projected_home_score": 79,
           "projected_away_score": 76,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401924846",
@@ -377,7 +377,7 @@
           "away_win_probability": 0.3852,
           "projected_home_score": 73,
           "projected_away_score": 70,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401919009",
@@ -390,7 +390,7 @@
           "away_win_probability": 0.1909,
           "projected_home_score": 75,
           "projected_away_score": 65,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401911340",
@@ -403,7 +403,7 @@
           "away_win_probability": 0.2568,
           "projected_home_score": 77,
           "projected_away_score": 71,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401911257",
@@ -416,7 +416,7 @@
           "away_win_probability": 0.0754,
           "projected_home_score": 89,
           "projected_away_score": 73,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401929382",
@@ -429,7 +429,7 @@
           "away_win_probability": 0.0901,
           "projected_home_score": 89,
           "projected_away_score": 74,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401902284",
@@ -442,7 +442,7 @@
           "away_win_probability": 0.1661,
           "projected_home_score": 83,
           "projected_away_score": 72,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401911315",
@@ -455,7 +455,7 @@
           "away_win_probability": 0.2802,
           "projected_home_score": 73,
           "projected_away_score": 67,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401929364",
@@ -468,7 +468,7 @@
           "away_win_probability": 0.4408,
           "projected_home_score": 78,
           "projected_away_score": 76,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401926785",
@@ -481,7 +481,7 @@
           "away_win_probability": 0.4815,
           "projected_home_score": 71,
           "projected_away_score": 70,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401925833",
@@ -494,7 +494,7 @@
           "away_win_probability": 0.0036,
           "projected_home_score": 89,
           "projected_away_score": 59,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401922050",
@@ -507,7 +507,7 @@
           "away_win_probability": 0.2115,
           "projected_home_score": 82,
           "projected_away_score": 73,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401920812",
@@ -520,7 +520,7 @@
           "away_win_probability": 0.0083,
           "projected_home_score": 95,
           "projected_away_score": 66,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401920800",
@@ -533,7 +533,7 @@
           "away_win_probability": 0.0246,
           "projected_home_score": 89,
           "projected_away_score": 66,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401920311",
@@ -546,7 +546,7 @@
           "away_win_probability": 0.3145,
           "projected_home_score": 82,
           "projected_away_score": 77,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401917561",
@@ -559,7 +559,7 @@
           "away_win_probability": 0.2267,
           "projected_home_score": 74,
           "projected_away_score": 66,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401909791",
@@ -572,7 +572,7 @@
           "away_win_probability": 0.24,
           "projected_home_score": 79,
           "projected_away_score": 72,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401906855",
@@ -585,7 +585,7 @@
           "away_win_probability": 0.1079,
           "projected_home_score": 79,
           "projected_away_score": 66,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401925868",
@@ -598,7 +598,7 @@
           "away_win_probability": 0.2344,
           "projected_home_score": 78,
           "projected_away_score": 70,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
           "game_id": "401918059",
@@ -611,7 +611,7 @@
           "away_win_probability": 0.1712,
           "projected_home_score": 81,
           "projected_away_score": 70,
-          "model_version": "NCAAB Model V1 - Elo + Scoring V1"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         }
       ]
     }
