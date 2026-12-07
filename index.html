@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -257,6 +257,14 @@ main {
     padding: 20px;
     color: #64748b;
     text-align: center;
+    line-height: 1.6;
+}
+
+.empty-message strong {
+    display: block;
+    color: #172033;
+    font-size: 16px;
+    margin-bottom: 5px;
 }
 
 .disclaimer {
@@ -673,7 +681,16 @@ function displayGames() {
         if (upcomingGames.length === 0) {
             const empty = document.createElement("div");
             empty.className = "empty-message";
-            empty.textContent = "No games scheduled today.";
+
+            const title = document.createElement("strong");
+            title.textContent = "That's all for today's games.";
+
+            const message = document.createElement("span");
+            message.textContent =
+                "Check back tomorrow morning for the latest games, " +
+                "win probabilities, and projected scores.";
+
+            empty.append(title, message);
             sectionElement.appendChild(empty);
             continue;
         }
@@ -727,3 +744,4 @@ loadGames();
 </script>
 </body>
 </html>
+```
