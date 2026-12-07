@@ -47,6 +47,13 @@ header p {
     font-size: 15px;
 }
 
+.header-tagline {
+    margin: 5px 0 0;
+    color: #aebdce;
+    font-size: 12px;
+    font-weight: normal;
+}
+
 main {
     max-width: 900px;
     margin: 28px auto;
@@ -293,6 +300,22 @@ footer {
     text-align: center;
 }
 
+.support-link {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 11px;
+}
+
+.support-link a {
+    color: #64748b;
+    text-decoration: none;
+}
+
+.support-link a:hover {
+    color: #334155;
+    text-decoration: underline;
+}
+
 @media (max-width: 1239px) {
     header h1 {
         font-size: 27px;
@@ -329,6 +352,7 @@ footer {
 <header>
     <h1>Today's Games</h1>
     <p>TheStatsPage | Data-driven game analysis</p>
+    <p class="header-tagline">Raw Data, Statistics, Probabilities, No Opinions</p>
 </header>
 
 <main>
@@ -372,6 +396,10 @@ footer {
         <div class="category-average-note">
             Equal-weight average of sport accuracy rates
         </div>
+    </div>
+
+    <div class="support-link">
+        <a href="https://www.paypal.com/ncp/payment/ZENY256YQBB7C" target="_blank" rel="noopener noreferrer">Support TheStatsPage</a>
     </div>
 </main>
 
