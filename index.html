@@ -372,6 +372,7 @@ let gameFeed = null;
 
 const DAILY_POSTING_HOUR = 6;
 const REFRESH_INTERVAL = 60000;
+const ACCURACY_REFRESH_INTERVAL = 300000;
 
 function easternNow() {
     const parts = new Intl.DateTimeFormat("en-US", {
@@ -426,7 +427,8 @@ async function loadAccuracy() {
 
     try {
         const response = await fetch(
-            "website_data/model_performance.json?t=" + Date.now()
+            "website_data/model_performance.json?t=" + Date.now(),
+            { cache: "no-store" }
         );
 
         if (!response.ok) {
@@ -538,7 +540,11 @@ async function loadAccuracy() {
 
     } catch (error) {
         console.error("Could not load model accuracy:", error);
-        panel.style.display = "none";
+
+        // Keep the last successfully loaded accuracy data visible.
+        if (!document.getElementById("combined-value").textContent) {
+            panel.style.display = "none";
+        }
     }
 }
 
@@ -688,10 +694,24 @@ function displayGames() {
 
         const games = Array.isArray(section.games) ? section.games : [];
 
+        // No games were scheduled for this sport on this date.
+        if (games.length === 0) {
+            const empty = document.createElement("div");
+            empty.className = "empty-message";
+
+            const title = document.createElement("strong");
+            title.textContent = "No games scheduled today.";
+
+            empty.appendChild(title);
+            sectionElement.appendChild(empty);
+            continue;
+        }
+
         const upcomingGames = games.filter(game =>
             gameHasNotStarted(game, now)
         );
 
+        // Games were scheduled, but none remain upcoming.
         if (upcomingGames.length === 0) {
             const empty = document.createElement("div");
             empty.className = "empty-message";
@@ -716,7 +736,6 @@ function displayGames() {
 
 async function loadGames() {
     const dateHeading = document.getElementById("game-date");
-    const container = document.getElementById("games-container");
 
     // Always calculate the current date using Eastern Time.
     const now = easternNow();
@@ -766,8 +785,9 @@ async function loadGames() {
     }
 }
 
-// Load accuracy once.
+// Load accuracy immediately and refresh it every five minutes.
 loadAccuracy();
+setInterval(loadAccuracy, ACCURACY_REFRESH_INTERVAL);
 
 // Load today's games immediately.
 loadGames();
