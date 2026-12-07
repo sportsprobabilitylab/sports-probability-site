@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-06T14:11:19.781770+00:00",
+  "generated_at": "2026-12-07T02:56:03.010284+00:00",
   "sections": [
     {
       "sport": "NFL",
@@ -180,8 +180,8 @@
           "away_team": "Vermont Catamounts",
           "home_win_probability": 0.986,
           "away_win_probability": 0.014,
-          "projected_home_score": 78,
-          "projected_away_score": 71,
+          "projected_home_score": 89,
+          "projected_away_score": 61,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -193,8 +193,8 @@
           "away_team": "Maryland Terrapins",
           "home_win_probability": 0.8598,
           "away_win_probability": 0.1402,
-          "projected_home_score": 79,
-          "projected_away_score": 74,
+          "projected_home_score": 82,
+          "projected_away_score": 71,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -206,8 +206,8 @@
           "away_team": "UT Martin Skyhawks",
           "home_win_probability": 0.7967,
           "away_win_probability": 0.2033,
-          "projected_home_score": 74,
-          "projected_away_score": 76,
+          "projected_home_score": 79,
+          "projected_away_score": 71,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -219,8 +219,8 @@
           "away_team": "Fairfield Stags",
           "home_win_probability": 0.6398,
           "away_win_probability": 0.3602,
-          "projected_home_score": 66,
-          "projected_away_score": 66,
+          "projected_home_score": 68,
+          "projected_away_score": 64,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -232,8 +232,8 @@
           "away_team": "Southern Indiana Screaming Eagles",
           "home_win_probability": 0.8961,
           "away_win_probability": 0.1039,
-          "projected_home_score": 77,
-          "projected_away_score": 68,
+          "projected_home_score": 80,
+          "projected_away_score": 65,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -245,8 +245,8 @@
           "away_team": "Marist Red Foxes",
           "home_win_probability": 0.5609,
           "away_win_probability": 0.4391,
-          "projected_home_score": 68,
-          "projected_away_score": 65,
+          "projected_home_score": 67,
+          "projected_away_score": 66,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -258,8 +258,8 @@
           "away_team": "Northeastern Huskies",
           "home_win_probability": 0.7177,
           "away_win_probability": 0.2823,
-          "projected_home_score": 75,
-          "projected_away_score": 73,
+          "projected_home_score": 77,
+          "projected_away_score": 71,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -271,8 +271,8 @@
           "away_team": "Canisius Golden Griffins",
           "home_win_probability": 0.609,
           "away_win_probability": 0.391,
-          "projected_home_score": 69,
-          "projected_away_score": 73,
+          "projected_home_score": 72,
+          "projected_away_score": 69,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -284,8 +284,8 @@
           "away_team": "Le Moyne Dolphins",
           "home_win_probability": 0.9616,
           "away_win_probability": 0.0384,
-          "projected_home_score": 74,
-          "projected_away_score": 71,
+          "projected_home_score": 83,
+          "projected_away_score": 62,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -297,8 +297,8 @@
           "away_team": "American University Eagles",
           "home_win_probability": 0.9206,
           "away_win_probability": 0.0794,
-          "projected_home_score": 77,
-          "projected_away_score": 73,
+          "projected_home_score": 83,
+          "projected_away_score": 67,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -310,8 +310,8 @@
           "away_team": "Massachusetts Minutemen",
           "home_win_probability": 0.7314,
           "away_win_probability": 0.2686,
-          "projected_home_score": 73,
-          "projected_away_score": 74,
+          "projected_home_score": 76,
+          "projected_away_score": 70,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -323,8 +323,8 @@
           "away_team": "North Alabama Lions",
           "home_win_probability": 0.8924,
           "away_win_probability": 0.1076,
-          "projected_home_score": 76,
-          "projected_away_score": 69,
+          "projected_home_score": 79,
+          "projected_away_score": 65,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -336,8 +336,8 @@
           "away_team": "Charleston Cougars",
           "home_win_probability": 0.5343,
           "away_win_probability": 0.4657,
-          "projected_home_score": 72,
-          "projected_away_score": 75,
+          "projected_home_score": 74,
+          "projected_away_score": 74,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -349,8 +349,8 @@
           "away_team": "Saint Peter's Peacocks",
           "home_win_probability": 0.5039,
           "away_win_probability": 0.4961,
-          "projected_home_score": 71,
-          "projected_away_score": 67,
+          "projected_home_score": 69,
+          "projected_away_score": 69,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -362,8 +362,8 @@
           "away_team": "Quinnipiac Bobcats",
           "home_win_probability": 0.6282,
           "away_win_probability": 0.3718,
-          "projected_home_score": 76,
-          "projected_away_score": 79,
+          "projected_home_score": 79,
+          "projected_away_score": 76,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -375,8 +375,8 @@
           "away_team": "Rider Broncs",
           "home_win_probability": 0.6148,
           "away_win_probability": 0.3852,
-          "projected_home_score": 74,
-          "projected_away_score": 69,
+          "projected_home_score": 73,
+          "projected_away_score": 70,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -388,8 +388,8 @@
           "away_team": "Louisiana Ragin' Cajuns",
           "home_win_probability": 0.8091,
           "away_win_probability": 0.1909,
-          "projected_home_score": 71,
-          "projected_away_score": 69,
+          "projected_home_score": 75,
+          "projected_away_score": 65,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -401,8 +401,8 @@
           "away_team": "Air Force Falcons",
           "home_win_probability": 0.7432,
           "away_win_probability": 0.2568,
-          "projected_home_score": 75,
-          "projected_away_score": 73,
+          "projected_home_score": 77,
+          "projected_away_score": 71,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -414,8 +414,8 @@
           "away_team": "Southeast Missouri State Redhawks",
           "home_win_probability": 0.9246,
           "away_win_probability": 0.0754,
-          "projected_home_score": 84,
-          "projected_away_score": 78,
+          "projected_home_score": 89,
+          "projected_away_score": 73,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -427,8 +427,8 @@
           "away_team": "Little Rock Trojans",
           "home_win_probability": 0.9099,
           "away_win_probability": 0.0901,
-          "projected_home_score": 86,
-          "projected_away_score": 78,
+          "projected_home_score": 89,
+          "projected_away_score": 74,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -440,8 +440,8 @@
           "away_team": "Butler Bulldogs",
           "home_win_probability": 0.8339,
           "away_win_probability": 0.1661,
-          "projected_home_score": 79,
-          "projected_away_score": 76,
+          "projected_home_score": 83,
+          "projected_away_score": 72,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -453,8 +453,8 @@
           "away_team": "Brown Bears",
           "home_win_probability": 0.7198,
           "away_win_probability": 0.2802,
-          "projected_home_score": 71,
-          "projected_away_score": 69,
+          "projected_home_score": 73,
+          "projected_away_score": 67,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -466,8 +466,8 @@
           "away_team": "North Dakota State Bison",
           "home_win_probability": 0.5592,
           "away_win_probability": 0.4408,
-          "projected_home_score": 80,
-          "projected_away_score": 74,
+          "projected_home_score": 78,
+          "projected_away_score": 76,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -479,8 +479,8 @@
           "away_team": "Louisiana Tech Bulldogs",
           "home_win_probability": 0.5185,
           "away_win_probability": 0.4815,
-          "projected_home_score": 72,
-          "projected_away_score": 69,
+          "projected_home_score": 71,
+          "projected_away_score": 70,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -492,8 +492,8 @@
           "away_team": "Mississippi Valley State Delta Devils",
           "home_win_probability": 0.9964,
           "away_win_probability": 0.0036,
-          "projected_home_score": 83,
-          "projected_away_score": 64,
+          "projected_home_score": 89,
+          "projected_away_score": 59,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -505,8 +505,8 @@
           "away_team": "Longwood Lancers",
           "home_win_probability": 0.7885,
           "away_win_probability": 0.2115,
-          "projected_home_score": 80,
-          "projected_away_score": 75,
+          "projected_home_score": 82,
+          "projected_away_score": 73,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -518,8 +518,8 @@
           "away_team": "Arkansas-Pine Bluff Golden Lions",
           "home_win_probability": 0.9917,
           "away_win_probability": 0.0083,
-          "projected_home_score": 96,
-          "projected_away_score": 65,
+          "projected_home_score": 95,
+          "projected_away_score": 66,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -531,8 +531,8 @@
           "away_team": "Eastern Kentucky Colonels",
           "home_win_probability": 0.9754,
           "away_win_probability": 0.0246,
-          "projected_home_score": 79,
-          "projected_away_score": 75,
+          "projected_home_score": 89,
+          "projected_away_score": 66,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -544,8 +544,8 @@
           "away_team": "Georgia Tech Yellow Jackets",
           "home_win_probability": 0.6855,
           "away_win_probability": 0.3145,
-          "projected_home_score": 81,
-          "projected_away_score": 78,
+          "projected_home_score": 82,
+          "projected_away_score": 77,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -557,8 +557,8 @@
           "away_team": "Pacific Tigers",
           "home_win_probability": 0.7733,
           "away_win_probability": 0.2267,
-          "projected_home_score": 69,
-          "projected_away_score": 70,
+          "projected_home_score": 74,
+          "projected_away_score": 66,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -570,8 +570,8 @@
           "away_team": "Missouri Tigers",
           "home_win_probability": 0.76,
           "away_win_probability": 0.24,
-          "projected_home_score": 73,
-          "projected_away_score": 78,
+          "projected_home_score": 79,
+          "projected_away_score": 72,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -583,8 +583,8 @@
           "away_team": "NC State Wolfpack",
           "home_win_probability": 0.8921,
           "away_win_probability": 0.1079,
-          "projected_home_score": 73,
-          "projected_away_score": 73,
+          "projected_home_score": 79,
+          "projected_away_score": 66,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -596,8 +596,8 @@
           "away_team": "Missouri State Bears",
           "home_win_probability": 0.7656,
           "away_win_probability": 0.2344,
-          "projected_home_score": 76,
-          "projected_away_score": 72,
+          "projected_home_score": 78,
+          "projected_away_score": 70,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         },
         {
@@ -609,8 +609,8 @@
           "away_team": "California Golden Bears",
           "home_win_probability": 0.8288,
           "away_win_probability": 0.1712,
-          "projected_home_score": 78,
-          "projected_away_score": 74,
+          "projected_home_score": 81,
+          "projected_away_score": 70,
           "model_version": "NCAAB Model V1 - Elo + Scoring V1"
         }
       ]
