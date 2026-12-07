@@ -1,11 +1,11 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Today's Games | TheStatPage</title>
-<meta name="description" content="Data-driven sports win probabilities and projected scores for today's games.">
+<title>Today's Games | TheStatsPage</title>
+<meta name="description" content="TheStatsPage provides data-driven sports win probabilities and projected scores for today's games.">
 
 <style>
 * { box-sizing: border-box; }
@@ -57,7 +57,6 @@ main {
     text-align: center;
 }
 
-/* Accuracy Tracking panel */
 .accuracy-panel {
     display: none;
     width: 220px;
@@ -284,7 +283,6 @@ footer {
     text-align: center;
 }
 
-/* Responsive layout for narrower screens */
 @media (max-width: 1239px) {
     header h1 {
         font-size: 27px;
@@ -320,7 +318,7 @@ footer {
 <body>
 <header>
     <h1>Today's Games</h1>
-    <p>TheStatPage | Data-driven game analysis</p>
+    <p>TheStatsPage | Data-driven game analysis</p>
 </header>
 
 <main>
@@ -367,7 +365,7 @@ footer {
     </div>
 </main>
 
-<footer>TheStatPage</footer>
+<footer>TheStatsPage</footer>
 
 <script>
 let gameFeed = null;
@@ -551,7 +549,6 @@ function gameHasNotStarted(game, now) {
     if (game.game_date > now.date) return true;
     if (game.game_date < now.date) return false;
 
-    // Keep games visible until 60 minutes after their scheduled start.
     return now.minutes < kickoffMinutes + 60;
 }
 
@@ -744,4 +741,3 @@ loadGames();
 </script>
 </body>
 </html>
-```
