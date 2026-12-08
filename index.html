@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -45,6 +44,13 @@ header p {
     margin: 9px 0 0;
     color: #cbd5e1;
     font-size: 15px;
+}
+
+.header-tagline {
+    margin: 5px 0 0;
+    color: #aebdce;
+    font-size: 12px;
+    font-weight: normal;
 }
 
 main {
@@ -286,44 +292,37 @@ main {
     text-align: center;
 }
 
-.brand-tagline {
-    margin: 10px 0 0;
-    color: #64748b;
-    font-size: 12px;
-    font-weight: normal;
-    line-height: 1.5;
-    text-align: center;
-}
-
-.support-link {
-    margin: 24px auto 0;
-    text-align: center;
-}
-
-.support-link a {
-    display: inline-block;
-    padding: 9px 16px;
-    background: #f0f8f1;
-    border: 1px solid #b7d8bd;
-    border-radius: 7px;
-    color: #28643a;
-    font-size: 13px;
-    font-weight: 600;
-    text-decoration: none;
-    transition: background 0.2s ease, border-color 0.2s ease;
-}
-
-.support-link a:hover {
-    background: #e4f2e6;
-    border-color: #8fbd99;
-    text-decoration: none;
-}
-
 footer {
     padding: 18px;
     color: #64748b;
     font-size: 12px;
     text-align: center;
+}
+
+footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #334155;
+    text-decoration: underline;
+}
+
+.support-link {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 11px;
+}
+
+.support-link a {
+    color: #64748b;
+    text-decoration: none;
+}
+
+.support-link a:hover {
+    color: #334155;
+    text-decoration: underline;
 }
 
 @media (max-width: 1239px) {
@@ -362,6 +361,7 @@ footer {
 <header>
     <h1>Today's Games</h1>
     <p>TheStatsPage | Data-driven game analysis</p>
+    <p class="header-tagline">Raw Data, Statistics, Probabilities, No Opinions</p>
 </header>
 
 <main>
@@ -374,10 +374,6 @@ footer {
     <div class="disclaimer">
         Win probabilities and projected scores are statistical model estimates,
         not guarantees. Actual game results may differ.
-    </div>
-
-    <div class="brand-tagline">
-        Raw Data, Statistics, Probabilities, No Opinions
     </div>
 
     <div class="accuracy-panel" id="accuracy-panel">
@@ -412,11 +408,11 @@ footer {
     </div>
 
     <div class="support-link">
-        <a href="https://www.paypal.com/ncp/payment/ZENY256YQBB7C" target="_blank" rel="noopener noreferrer">🏈 Support TheStatsPage</a>
+        <a href="https://www.paypal.com/ncp/payment/ZENY256YQBB7C" target="_blank" rel="noopener noreferrer">Support TheStatsPage</a>
     </div>
 </main>
 
-<footer>TheStatsPage</footer>
+<footer><a href="mailto:thestatspage.contact@gmail.com">Contact TheStatsPage</a></footer>
 
 <script>
 let gameFeed = null;
