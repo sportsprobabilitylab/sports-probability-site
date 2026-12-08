@@ -624,6 +624,15 @@ function gameHasNotStarted(game, now) {
     return now.minutes < kickoffMinutes + 60;
 }
 
+function formatWinProbability(probability) {
+    if (probability.toFixed(1) === "100.0" ||
+        probability.toFixed(1) === "0.0") {
+        return probability.toFixed(2) + "%";
+    }
+
+    return probability.toFixed(1) + "%";
+}
+
 function createGameCard(game) {
     const homePercent = Number(game.home_win_probability) * 100;
     const awayPercent = Number(game.away_win_probability) * 100;
@@ -671,7 +680,7 @@ function createGameCard(game) {
 
         const percent = document.createElement("div");
         percent.className = "probability";
-        percent.textContent = probability.toFixed(1) + "%";
+        percent.textContent = formatWinProbability(probability);
 
         const label = document.createElement("div");
         label.className = "probability-label";
