@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -292,6 +293,13 @@ main {
     text-align: center;
 }
 
+.bottom-tagline {
+    margin-top: 12px;
+    color: #64748b;
+    font-size: 12px;
+    text-align: center;
+}
+
 footer {
     padding: 18px;
     color: #64748b;
@@ -312,17 +320,25 @@ footer a:hover {
 .support-link {
     margin-top: 24px;
     text-align: center;
-    font-size: 11px;
+    font-size: 14px;
 }
 
 .support-link a {
-    color: #64748b;
+    display: inline-block;
+    padding: 11px 20px;
+    color: #176b2c;
+    background: #e8f5e9;
+    border: 1px solid #86c98a;
+    border-radius: 7px;
+    font-weight: bold;
     text-decoration: none;
+    transition: background 0.2s ease;
 }
 
 .support-link a:hover {
-    color: #334155;
-    text-decoration: underline;
+    background: #d5edd8;
+    color: #125522;
+    text-decoration: none;
 }
 
 @media (max-width: 1239px) {
@@ -361,7 +377,6 @@ footer a:hover {
 <header>
     <h1>Today's Games</h1>
     <p>TheStatsPage | Data-driven game analysis</p>
-    <p class="header-tagline">Raw Data, Statistics, Probabilities, No Opinions</p>
 </header>
 
 <main>
@@ -374,6 +389,10 @@ footer a:hover {
     <div class="disclaimer">
         Win probabilities and projected scores are statistical model estimates,
         not guarantees. Actual game results may differ.
+    </div>
+
+    <div class="bottom-tagline">
+        Raw Data, Statistics, Probabilities, No Opinions
     </div>
 
     <div class="accuracy-panel" id="accuracy-panel">
@@ -408,7 +427,7 @@ footer a:hover {
     </div>
 
     <div class="support-link">
-        <a href="https://www.paypal.com/ncp/payment/ZENY256YQBB7C" target="_blank" rel="noopener noreferrer">Support TheStatsPage</a>
+        <a href="https://www.paypal.com/ncp/payment/ZENY256YQBB7C" target="_blank" rel="noopener noreferrer">🏈 Support TheStatsPage</a>
     </div>
 </main>
 
