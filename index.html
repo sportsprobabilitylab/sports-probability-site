@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -52,40 +53,35 @@ main {
     padding: 0 16px 40px;
 }
 
-.top-info-row {
-    position: relative;
-    min-height: 30px;
-    margin-bottom: 25px;
-}
-
-.date-heading {
-    margin: 0;
-    padding: 5px 0 0;
-    color: #526176;
-    font-size: 15px;
+.brand-tagline {
+    margin: 0 0 20px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: normal;
+    line-height: 1.5;
     text-align: center;
 }
 
 .accuracy-panel {
     display: none;
-    width: 220px;
-    max-width: 100%;
-    margin: 18px auto 0;
-    background: transparent;
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto 20px;
+    padding: 16px;
+    background: white;
     color: #172033;
-    border: none;
-    border-radius: 0;
+    border: 1px solid #e0e5ec;
+    border-radius: 10px;
     overflow: hidden;
-    font-size: 10px;
-    box-shadow: none;
-    text-align: left;
+    font-size: 14px;
+    box-shadow: 0 2px 5px rgba(20, 36, 58, 0.04);
 }
 
 .breakdown-heading {
-    padding: 5px;
+    padding: 3px 5px 12px;
     color: #172033;
     font-weight: bold;
-    font-size: 12px;
+    font-size: 19px;
     text-align: center;
     border-bottom: 1px solid #d7dee8;
 }
@@ -94,19 +90,19 @@ main {
     width: 100%;
     border-collapse: collapse;
     color: #172033;
-    font-size: 10px;
+    font-size: 13px;
 }
 
 .accuracy-table th {
     color: #526176;
     font-weight: normal;
     text-align: left;
-    padding: 4px;
+    padding: 10px 7px;
     border-bottom: 1px solid #d7dee8;
 }
 
 .accuracy-table td {
-    padding: 4px;
+    padding: 10px 7px;
     color: #172033;
     border-bottom: 1px solid #e0e5ec;
 }
@@ -125,9 +121,9 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 5px;
-    padding: 6px 4px 3px;
-    margin-top: 4px;
+    gap: 8px;
+    padding: 12px 7px 5px;
+    margin-top: 5px;
     background: transparent;
     border-top: 1px solid #d7dee8;
     color: #172033;
@@ -135,19 +131,19 @@ main {
 }
 
 .combined-label {
-    font-size: 10px;
+    font-size: 13px;
 }
 
 .combined-value {
-    font-size: 11px;
+    font-size: 17px;
     font-weight: bold;
 }
 
 .combined-record {
-    padding: 0 4px 5px;
+    padding: 2px 7px 10px;
     background: transparent;
     color: #64748b;
-    font-size: 9px;
+    font-size: 12px;
     text-align: center;
 }
 
@@ -155,27 +151,52 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 5px;
-    padding: 6px 4px;
+    gap: 8px;
+    padding: 10px 7px;
     border-top: 1px solid #d7dee8;
     color: #172033;
 }
 
 .category-average-label {
-    font-size: 10px;
+    font-size: 13px;
     font-weight: normal;
 }
 
 .category-average-value {
-    font-size: 11px;
+    font-size: 15px;
     font-weight: bold;
 }
 
 .category-average-note {
     color: #64748b;
-    font-size: 9px;
+    font-size: 11px;
     text-align: center;
-    padding: 0 4px 4px;
+    padding: 0 7px 3px;
+}
+
+.disclaimer {
+    max-width: 760px;
+    margin: 0 auto 30px;
+    padding: 12px 10px 18px;
+    border-bottom: 1px solid #d7dee8;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.top-info-row {
+    position: relative;
+    min-height: 30px;
+    margin-bottom: 20px;
+}
+
+.date-heading {
+    margin: 0;
+    padding: 5px 0 0;
+    color: #526176;
+    font-size: 15px;
+    text-align: center;
 }
 
 .sport-section {
@@ -301,25 +322,6 @@ main {
     font-size: 14px;
 }
 
-.disclaimer {
-    margin-top: 30px;
-    padding-top: 16px;
-    border-top: 1px solid #d7dee8;
-    color: #64748b;
-    font-size: 12px;
-    line-height: 1.5;
-    text-align: center;
-}
-
-.brand-tagline {
-    margin: 10px 0 0;
-    color: #64748b;
-    font-size: 12px;
-    font-weight: normal;
-    line-height: 1.5;
-    text-align: center;
-}
-
 .support-link {
     margin: 24px auto 0;
     text-align: center;
@@ -380,16 +382,78 @@ footer {
         font-size: 21px;
     }
 }
+
+@media (max-width: 480px) {
+    .accuracy-panel {
+        padding: 12px;
+    }
+
+    .accuracy-table {
+        font-size: 12px;
+    }
+
+    .accuracy-table th,
+    .accuracy-table td {
+        padding: 9px 5px;
+    }
+
+    .breakdown-heading {
+        font-size: 18px;
+    }
+}
 </style>
 </head>
 
 <body>
 <header>
-    <h1>Today's Games</h1>
-    <p>TheStatsPage | Data-driven game analysis</p>
+    <h1>TheStatsPage</h1>
+    <p>Data-driven game analysis</p>
 </header>
 
 <main>
+    <div class="brand-tagline">
+        Raw Data, Statistics, Probabilities, No Opinions
+    </div>
+
+    <!-- Model Accuracy -->
+    <div class="accuracy-panel" id="accuracy-panel">
+        <div class="breakdown-heading">Model Accuracy</div>
+
+        <table class="accuracy-table">
+            <thead>
+                <tr>
+                    <th>Sport</th>
+                    <th>Record</th>
+                    <th>Accuracy</th>
+                </tr>
+            </thead>
+            <tbody id="accuracy-sports"></tbody>
+        </table>
+
+        <div class="combined-accuracy">
+            <span class="combined-label">All Games Combined</span>
+            <span class="combined-value" id="combined-value"></span>
+        </div>
+
+        <div class="combined-record" id="combined-record"></div>
+
+        <div class="category-average">
+            <span class="category-average-label">Category Average</span>
+            <span class="category-average-value" id="category-average-value"></span>
+        </div>
+
+        <div class="category-average-note">
+            Equal-weight average of sport accuracy rates
+        </div>
+    </div>
+
+    <div class="disclaimer">
+        Win probabilities and projected scores are statistical model estimates,
+        not guarantees. Actual game results may differ.
+    </div>
+
+    <h2 class="sport-heading">Today's Games</h2>
+
     <div class="top-info-row">
         <div class="date-heading" id="game-date">Loading games...</div>
     </div>
@@ -440,46 +504,6 @@ footer {
             <p>Chess statistics and game probabilities are coming to TheStatsPage.</p>
         </div>
     </section>
-
-    <div class="disclaimer">
-        Win probabilities and projected scores are statistical model estimates,
-        not guarantees. Actual game results may differ.
-    </div>
-
-    <div class="brand-tagline">
-        Raw Data, Statistics, Probabilities, No Opinions
-    </div>
-
-    <div class="accuracy-panel" id="accuracy-panel">
-        <div class="breakdown-heading">Accuracy Tracking</div>
-
-        <table class="accuracy-table">
-            <thead>
-                <tr>
-                    <th>Sport</th>
-                    <th>Record</th>
-                    <th>Accuracy</th>
-                </tr>
-            </thead>
-            <tbody id="accuracy-sports"></tbody>
-        </table>
-
-        <div class="combined-accuracy">
-            <span class="combined-label">All Games Combined</span>
-            <span class="combined-value" id="combined-value"></span>
-        </div>
-
-        <div class="combined-record" id="combined-record"></div>
-
-        <div class="category-average">
-            <span class="category-average-label">Category Average</span>
-            <span class="category-average-value" id="category-average-value"></span>
-        </div>
-
-        <div class="category-average-note">
-            Equal-weight average of sport accuracy rates
-        </div>
-    </div>
 
     <div class="support-link">
         <a href="https://www.paypal.com/ncp/payment/ZENY256YQBB7C" target="_blank" rel="noopener noreferrer">🏈 Support TheStatsPage</a>
