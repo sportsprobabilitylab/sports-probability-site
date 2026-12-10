@@ -28,11 +28,23 @@ body {
 }
 
 header {
-    position: relative;
     background: #14243a;
     color: white;
-    padding: 38px 20px;
-    text-align: center;
+    padding: 30px 30px;
+}
+
+.header-inner {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.header-brand {
+    grid-column: 1;
+    text-align: left;
 }
 
 header h1 {
@@ -47,6 +59,21 @@ header .brand-description {
     margin: 8px 0 0;
     color: #cbd5e1;
     font-size: 15px;
+}
+
+.header-games-title {
+    grid-column: 2;
+    margin: 0;
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.header-spacer {
+    grid-column: 3;
 }
 
 main {
@@ -92,14 +119,6 @@ main {
     text-align: center;
 }
 
-.games-page-heading {
-    margin: 0 0 12px;
-    color: #243f63;
-    font-size: 34px;
-    font-weight: 700;
-    letter-spacing: 0;
-    text-align: center;
-}
 .top-info-row {
     position: relative;
     min-height: 30px;
@@ -385,8 +404,8 @@ footer {
         font-size: 34px;
     }
 
-    .games-page-heading {
-        font-size: 27px;
+    .header-games-title {
+        font-size: 30px;
     }
 
     .top-info-row {
@@ -413,13 +432,54 @@ footer {
         font-size: 21px;
     }
 }
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 16px;
+    }
+
+    .header-inner {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .header-brand {
+        grid-column: 1;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header .brand-description {
+        font-size: 13px;
+    }
+
+    .header-games-title {
+        grid-column: 1;
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .header-spacer {
+        display: none;
+    }
+}
 </style>
 </head>
 
 <body>
 <header>
-    <h1>TheStatsPage</h1>
-    <p class="brand-description">Data-driven game analysis</p>
+    <div class="header-inner">
+        <div class="header-brand">
+            <h1>TheStatsPage</h1>
+            <p class="brand-description">Data-driven game analysis</p>
+        </div>
+
+        <h2 class="header-games-title">Today's Games</h2>
+
+        <div class="header-spacer"></div>
+    </div>
 </header>
 
 <main>
@@ -437,8 +497,6 @@ footer {
          Win probabilities and projected scores are updated daily using backtested proprietary statistical models. These projections are not guarantees, and actual game results may differ.
         </div>
     </div>
-
-    <h2 class="games-page-heading">Today's Games</h2>
 
     <div class="top-info-row">
         <div class="date-heading" id="game-date">Loading games...</div>
