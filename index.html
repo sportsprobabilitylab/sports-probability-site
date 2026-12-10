@@ -41,10 +41,18 @@ header h1 {
     letter-spacing: -0.5px;
 }
 
-header p {
-    margin: 9px 0 0;
+header .brand-name {
+    margin: 8px 0 0;
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+header .brand-description {
+    margin: 4px 0 0;
     color: #cbd5e1;
-    font-size: 15px;
+    font-size: 13px;
 }
 
 main {
@@ -76,7 +84,7 @@ main {
     font-weight: bold;
     line-height: 1.5;
 }
-    
+
 #top-summary .model-performance-value {
     color: #248044 !important;
     font-weight: bold;
@@ -405,7 +413,8 @@ footer {
 <body>
 <header>
     <h1>Today's Games</h1>
-    <p>TheStatsPage | Data-driven game analysis</p>
+    <div class="brand-name">TheStatsPage</div>
+    <p class="brand-description">Data-driven game analysis</p>
 </header>
 
 <main>
