@@ -53,40 +53,42 @@ main {
     padding: 0 16px 40px;
 }
 
-.top-summary {
+/* Top summary */
+#top-summary {
     margin: 0 0 25px;
     text-align: center;
 }
 
-.brand-tagline {
+#top-summary .brand-tagline {
     margin: 0 0 10px;
-    color: #263449 !important;
+    color: #111111 !important;
     font-size: 14px;
     font-weight: normal;
     line-height: 1.5;
     text-align: center;
 }
 
-.model-performance-line {
+#top-summary .model-performance-line {
     display: none;
     margin: 0 0 8px;
-    color: #263449;
+    color: #111111 !important;
     font-size: 14px;
     line-height: 1.5;
 }
 
-.model-performance-value {
-    color: #248044;
+#top-summary .model-performance-value {
+    color: #248044 !important;
     font-weight: bold;
 }
 
-.top-disclaimer {
+#top-summary .top-disclaimer {
     margin: 0;
-    color: #526176;
+    color: #111111 !important;
     font-size: 12px;
     line-height: 1.5;
     text-align: center;
 }
+
 .top-info-row {
     position: relative;
     min-height: 30px;
@@ -406,7 +408,7 @@ footer {
 </header>
 
 <main>
-    <div class="top-summary">
+    <div id="top-summary">
         <div class="brand-tagline">
             Raw Data, Statistics, Probabilities, No Opinions
         </div>
@@ -416,9 +418,9 @@ footer {
             <span class="model-performance-value" id="overall-performance"></span>
         </div>
 
-       <div class="top-disclaimer">
-    Win probabilities and projected scores are statistical model estimates, not guarantees. Future game results may differ.
-    </div>
+        <div class="top-disclaimer">
+            Win probabilities and projected scores are statistical model estimates, not guarantees. Future game results may differ.
+        </div>
     </div>
 
     <div class="top-info-row">
