@@ -492,12 +492,12 @@ footer {
         text-align: center;
     }
 
-  #top-summary .brand-tagline {
-    white-space: nowrap;
-    font-size: 16px;
-    letter-spacing: -0.5px;
-}
-    
+    #top-summary .brand-tagline {
+        white-space: nowrap;
+        font-size: 16px;
+        letter-spacing: -0.5px;
+    }
+
     .desktop-disclaimer {
         display: none;
     }
@@ -545,7 +545,7 @@ footer {
         </div>
 
         <div class="top-disclaimer mobile-disclaimer">
-           Win probabilities and projected scores are updated daily using backtested proprietary statistical models. Actual results may differ from these projections. 
+           Win probabilities and projected scores are updated daily using backtested proprietary statistical models. Actual results may differ from these projections.
         </div>
     </div>
 
@@ -954,7 +954,8 @@ function createGameCard(game) {
         score.className = "projected-score";
         score.textContent =
             "Projected score: " + firstTeam + " " +
-            firstScore + " – " + secondScore + " " + secondTeam;
+            Number(firstScore).toFixed(1) + " – " +
+            Number(secondScore).toFixed(1) + " " + secondTeam;
 
         card.appendChild(score);
     }
