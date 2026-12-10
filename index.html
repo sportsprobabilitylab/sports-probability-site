@@ -119,6 +119,10 @@ main {
     text-align: center;
 }
 
+.mobile-disclaimer {
+    display: none;
+}
+
 .top-info-row {
     position: relative;
     min-height: 30px;
@@ -444,40 +448,55 @@ footer {
     }
 
     .header-inner {
-        grid-template-columns: auto minmax(0, 1fr);
-        gap: 10px;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        gap: 4px;
         align-items: center;
     }
 
     .header-brand {
         grid-column: 1;
         min-width: 0;
+        text-align: left;
     }
 
     header h1 {
-        font-size: 18px;
+        font-size: clamp(12px, 3.8vw, 15px);
+        letter-spacing: -0.6px;
         white-space: nowrap;
     }
 
     header .brand-description {
-        margin-top: 5px;
-        font-size: 10px;
+        display: none;
     }
 
     .header-games-title {
         grid-column: 2;
-        font-size: 19px;
-        text-align: right;
+        font-size: clamp(16px, 5vw, 19px);
+        text-align: center;
         white-space: nowrap;
     }
 
     .header-spacer {
-        display: none;
+        grid-column: 3;
+        display: block;
     }
 
     #top-summary .brand-tagline {
         white-space: nowrap;
+        font-size: clamp(11px, 3.5vw, 13px);
+        letter-spacing: -0.2px;
+    }
+
+    .desktop-disclaimer {
+        display: none;
+    }
+
+    .mobile-disclaimer {
+        display: block;
+        max-width: 340px;
+        margin: 0 auto;
         font-size: 11px;
+        line-height: 1.4;
     }
 }
 </style>
@@ -508,8 +527,12 @@ footer {
             <span class="model-performance-value" id="overall-performance"></span>
         </div>
 
-        <div class="top-disclaimer">
-         Win probabilities and projected scores are updated daily using backtested proprietary statistical models. These projections are not guarantees, and actual game results may differ.
+        <div class="top-disclaimer desktop-disclaimer">
+            Win probabilities and projected scores are updated daily using backtested proprietary statistical models. These projections are not guarantees, and actual game results may differ.
+        </div>
+
+        <div class="top-disclaimer mobile-disclaimer">
+            Daily game probabilities and projected scores are based on backtested statistical models. Results may differ.
         </div>
     </div>
 
