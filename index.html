@@ -41,16 +41,8 @@ header h1 {
     letter-spacing: -0.5px;
 }
 
-header .brand-name {
-    margin: 8px 0 0;
-    color: #ffffff;
-    font-size: 19px;
-    font-weight: bold;
-    letter-spacing: 0.3px;
-}
-
 header .brand-description {
-    margin: 4px 0 0;
+    margin: 8px 0 0;
     color: #cbd5e1;
     font-size: 13px;
 }
@@ -95,6 +87,14 @@ main {
     color: #111111 !important;
     font-size: 12px;
     line-height: 1.5;
+    text-align: center;
+}
+
+.games-page-heading {
+    margin: 0 0 12px;
+    color: #172033;
+    font-size: 32px;
+    letter-spacing: -0.5px;
     text-align: center;
 }
 
@@ -383,6 +383,10 @@ footer {
         font-size: 27px;
     }
 
+    .games-page-heading {
+        font-size: 27px;
+    }
+
     .top-info-row {
         display: flex;
         flex-direction: column;
@@ -413,7 +417,6 @@ footer {
 <body>
 <header>
     <h1>TheStatsPage</h1>
-    <div class="brand-name">Today's Games</div>
     <p class="brand-description">Data-driven game analysis</p>
 </header>
 
@@ -432,6 +435,8 @@ footer {
          Win probabilities and projected scores are updated daily using extensively backtested proprietary statistical models. These estimates are not guarantees, and actual game results may differ.
         </div>
     </div>
+
+    <h2 class="games-page-heading">Today's Games</h2>
 
     <div class="top-info-row">
         <div class="date-heading" id="game-date">Loading games...</div>
