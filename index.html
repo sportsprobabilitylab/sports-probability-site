@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -50,6 +51,41 @@ main {
     max-width: 900px;
     margin: 28px auto;
     padding: 0 16px 40px;
+}
+
+.top-summary {
+    margin: 0 0 25px;
+    text-align: center;
+}
+
+.brand-tagline {
+    margin: 0 0 8px;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: normal;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.model-performance-line {
+    display: none;
+    margin: 0 0 6px;
+    color: #526176;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.model-performance-value {
+    color: #248044;
+    font-weight: bold;
+}
+
+.top-disclaimer {
+    margin: 0;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: center;
 }
 
 .top-info-row {
@@ -301,25 +337,6 @@ main {
     font-size: 14px;
 }
 
-.disclaimer {
-    margin-top: 30px;
-    padding-top: 16px;
-    border-top: 1px solid #d7dee8;
-    color: #64748b;
-    font-size: 12px;
-    line-height: 1.5;
-    text-align: center;
-}
-
-.brand-tagline {
-    margin: 10px 0 0;
-    color: #64748b;
-    font-size: 12px;
-    font-weight: normal;
-    line-height: 1.5;
-    text-align: center;
-}
-
 .support-link {
     margin: 24px auto 0;
     text-align: center;
@@ -390,6 +407,21 @@ footer {
 </header>
 
 <main>
+    <div class="top-summary">
+        <div class="brand-tagline">
+            Raw Data, Statistics, Probabilities, No Opinions
+        </div>
+
+        <div class="model-performance-line" id="model-performance-line">
+            Model Performance:
+            <span class="model-performance-value" id="overall-performance"></span>
+        </div>
+
+        <div class="top-disclaimer">
+            Win probabilities and projected scores are statistical model estimates, not guarantees. Actual game results may differ.
+        </div>
+    </div>
+
     <div class="top-info-row">
         <div class="date-heading" id="game-date">Loading games...</div>
     </div>
@@ -440,15 +472,6 @@ footer {
             <p>Chess statistics and game probabilities are coming to TheStatsPage.</p>
         </div>
     </section>
-
-    <div class="disclaimer">
-        Win probabilities and projected scores are statistical model estimates,
-        not guarantees. Actual game results may differ.
-    </div>
-
-    <div class="brand-tagline">
-        Raw Data, Statistics, Probabilities, No Opinions
-    </div>
 
     <div class="accuracy-panel" id="accuracy-panel">
         <div class="breakdown-heading">Accuracy Tracking</div>
@@ -588,6 +611,12 @@ async function loadAccuracy() {
 
         document.getElementById("combined-value").textContent =
             combinedAccuracy.toFixed(2) + "%";
+
+        document.getElementById("overall-performance").textContent =
+            combinedAccuracy.toFixed(2) + "%";
+
+        document.getElementById("model-performance-line").style.display =
+            "block";
 
         document.getElementById("combined-record").textContent =
             correctGames + " correct out of " +
