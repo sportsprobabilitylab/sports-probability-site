@@ -34,7 +34,12 @@ header {
 }
 
 .header-inner {
-    grid-template-columns: 1fr;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px;
+    max-width: 1400px;
+    margin: 0 auto;
 }
 
 .header-brand {
@@ -435,30 +440,35 @@ footer {
 
 @media (max-width: 600px) {
     header {
-        padding: 20px 16px;
+        padding: 16px 12px;
     }
 
     .header-inner {
-        grid-template-columns: 1fr;
-        gap: 14px;
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 10px;
+        align-items: center;
     }
 
     .header-brand {
         grid-column: 1;
+        min-width: 0;
     }
 
     header h1 {
-        font-size: 26px;
+        font-size: 18px;
+        white-space: nowrap;
     }
 
     header .brand-description {
-        font-size: 13px;
+        margin-top: 5px;
+        font-size: 10px;
     }
 
     .header-games-title {
-        grid-column: 1;
-        font-size: 30px;
-        text-align: center;
+        grid-column: 2;
+        font-size: 19px;
+        text-align: right;
+        white-space: nowrap;
     }
 
     .header-spacer {
