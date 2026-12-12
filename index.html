@@ -1196,12 +1196,27 @@ function createGameCard(game) {
         firstScore !== null &&
         secondScore !== null
     ) {
+        const firstScoreNumber = Number(firstScore);
+        const secondScoreNumber = Number(secondScore);
+
+        /*
+         * Normally display one decimal place.
+         * If both scores round to the same one-decimal value,
+         * display two decimal places so a small difference
+         * is not hidden by formatting.
+         */
+        const scoresMatchAtOneDecimal =
+            firstScoreNumber.toFixed(1) ===
+            secondScoreNumber.toFixed(1);
+
+        const scoreDecimals = scoresMatchAtOneDecimal ? 2 : 1;
+
         const score = document.createElement("div");
         score.className = "projected-score";
         score.textContent =
             "Projected score: " + firstTeam + " " +
-            Number(firstScore).toFixed(1) + " – " +
-            Number(secondScore).toFixed(1) + " " + secondTeam;
+            firstScoreNumber.toFixed(scoreDecimals) + " – " +
+            secondScoreNumber.toFixed(scoreDecimals) + " " + secondTeam;
 
         card.appendChild(score);
     }
