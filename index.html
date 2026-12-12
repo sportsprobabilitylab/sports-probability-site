@@ -1221,6 +1221,23 @@ function displayGames() {
 
 /* Darts predictions */
 
+function ukTodayDate() {
+    const parts = new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Europe/London",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit"
+    }).formatToParts(new Date());
+
+    const values = {};
+
+    for (const part of parts) {
+        values[part.type] = part.value;
+    }
+
+    return `${values.year}-${values.month}-${values.day}`;
+}
+
 function formatDartsDate(dateString) {
     if (!dateString) return "Date not available";
 
@@ -1388,6 +1405,22 @@ function createDartsMatchCard(match) {
 async function loadDartsPredictions() {
     const container = document.getElementById("darts-container");
 
+    // Keep all Darts match probabilities hidden until 3:00 AM Eastern.
+    const now = easternNow();
+
+    if (now.minutes < 180) {
+        const status = document.createElement("div");
+        status.className = "darts-status";
+        status.textContent =
+            "New darts predictions will be available after 3:00 AM ET. Please check back soon.";
+
+        container.replaceChildren(status);
+        return;
+    }
+
+    // Use the UK calendar date to remove yesterday's matches at UK midnight.
+    const todayInUK = ukTodayDate();
+
     try {
         const response = await fetch(
             "website_data/pdc_predictions.json?t=" + Date.now(),
@@ -1408,9 +1441,16 @@ async function loadDartsPredictions() {
                     ? data.matches
                     : [];
 
+        // Only display matches dated today or later in the UK.
+        const currentAndFutureMatches = matches.filter(match =>
+            typeof match.match_date === "string" &&
+            /^\d{4}-\d{2}-\d{2}$/.test(match.match_date) &&
+            match.match_date >= todayInUK
+        );
+
         container.replaceChildren();
 
-        if (matches.length === 0) {
+        if (currentAndFutureMatches.length === 0) {
             const empty = document.createElement("div");
             empty.className = "darts-status";
             empty.textContent =
@@ -1422,7 +1462,7 @@ async function loadDartsPredictions() {
 
         let displayedMatches = 0;
 
-        for (const match of matches) {
+        for (const match of currentAndFutureMatches) {
             try {
                 container.appendChild(createDartsMatchCard(match));
                 displayedMatches++;
