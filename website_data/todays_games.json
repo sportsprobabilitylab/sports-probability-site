@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-12T15:02:03.892387+00:00",
+  "generated_at": "2026-12-12T16:15:09.761901+00:00",
   "sections": [
     {
       "sport": "NFL",
@@ -19,8 +19,8 @@
           "away_team": "Navy",
           "home_win_probability": 0.5359,
           "away_win_probability": 0.4641,
-          "projected_home_score": 27.0,
-          "projected_away_score": 27.0,
+          "projected_home_score": 27.237467756262745,
+          "projected_away_score": 27.444913473524565,
           "model_version": "CFB V1"
         }
       ]
