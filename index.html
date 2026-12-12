@@ -268,6 +268,30 @@ main {
     font-size: 22px;
 }
 
+/* Darts heading and accuracy tracker */
+.darts-heading-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 2px solid #d7dee8;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+}
+
+.darts-heading-row .sport-heading {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.darts-record-tracker {
+    color: #248044;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
 .game-card {
     background: white;
     border: 1px solid #e0e5ec;
@@ -625,6 +649,10 @@ footer {
     .darts-player-probability {
         font-size: 21px;
     }
+
+    .darts-record-tracker {
+        font-size: 12px;
+    }
 }
 </style>
 </head>
@@ -702,7 +730,10 @@ footer {
 
     <!-- Live Darts Predictions -->
     <section class="sport-section" id="darts-section">
-        <h2 class="sport-heading">Darts</h2>
+        <div class="darts-heading-row">
+            <h2 class="sport-heading">Darts</h2>
+            <span class="darts-record-tracker" id="darts-record-tracker"></span>
+        </div>
         <div id="darts-container">
             <div class="darts-status">Loading darts predictions...</div>
         </div>
@@ -946,6 +977,52 @@ async function loadAccuracy() {
         if (!document.getElementById("combined-value").textContent) {
             panel.style.display = "none";
         }
+    }
+}
+
+/* Darts win-loss and accuracy tracker */
+
+async function loadDartsAccuracy() {
+    const tracker = document.getElementById("darts-record-tracker");
+
+    try {
+        const response = await fetch(
+            "website_data/pdc_accuracy.json?t=" + Date.now(),
+            { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+            throw new Error("Could not load Darts accuracy data.");
+        }
+
+        const accuracy = await response.json();
+
+        const wins = Number(accuracy.wins);
+        const losses = Number(accuracy.losses);
+        const accuracyPct = Number(accuracy.accuracy_pct);
+        const totalGraded = Number(accuracy.total_graded);
+
+        if (
+            !Number.isFinite(wins) ||
+            !Number.isFinite(losses) ||
+            !Number.isFinite(accuracyPct) ||
+            !Number.isFinite(totalGraded) ||
+            wins < 0 ||
+            losses < 0 ||
+            totalGraded <= 0 ||
+            wins + losses !== totalGraded ||
+            accuracyPct < 0 ||
+            accuracyPct > 100
+        ) {
+            throw new Error("Darts accuracy data is invalid.");
+        }
+
+        tracker.textContent =
+            wins + "–" + losses + " · " + accuracyPct.toFixed(1) + "%";
+
+    } catch (error) {
+        console.error("Could not load Darts accuracy:", error);
+        tracker.textContent = "";
     }
 }
 
@@ -1428,6 +1505,7 @@ setInterval(loadAccuracy, ACCURACY_REFRESH_INTERVAL);
 loadGames();
 setInterval(loadGames, REFRESH_INTERVAL);
 
+loadDartsAccuracy();
 loadDartsPredictions();
 setInterval(loadDartsPredictions, DARTS_REFRESH_INTERVAL);
 </script>
