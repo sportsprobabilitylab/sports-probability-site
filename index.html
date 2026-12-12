@@ -849,6 +849,37 @@ function showMessage(message) {
     container.appendChild(empty);
 }
 
+/* Show the covered sports overnight without displaying old probabilities. */
+function showDailySportPlaceholders() {
+    gameFeed = null;
+
+    const container = document.getElementById("games-container");
+    container.replaceChildren();
+
+    const sports = [
+        "NFL",
+        "College Football",
+        "College Basketball"
+    ];
+
+    for (const sportName of sports) {
+        const section = document.createElement("section");
+        section.className = "sport-section";
+
+        const heading = document.createElement("h2");
+        heading.className = "sport-heading";
+        heading.textContent = sportName;
+
+        const message = document.createElement("div");
+        message.className = "empty-message";
+        message.textContent =
+            "Today's game probabilities will be available after 6:00 AM ET.";
+
+        section.append(heading, message);
+        container.appendChild(section);
+    }
+}
+
 async function loadAccuracy() {
     const panel = document.getElementById("accuracy-panel");
 
@@ -1500,9 +1531,7 @@ async function loadGames() {
     dateHeading.textContent = formatDate(now.date);
 
     if (now.minutes < DAILY_POSTING_HOUR * 60) {
-        showMessage(
-            "Today's games are updated daily beginning at 6:00 AM ET."
-        );
+        showDailySportPlaceholders();
         return;
     }
 
