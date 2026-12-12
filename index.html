@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -366,9 +366,7 @@ main {
     border: 1px solid #e0e5ec;
     border-radius: 10px;
     padding: 20px;
-    color: #64748b;
     text-align: center;
-    line-height: 1.6;
 }
 
 .empty-message strong {
@@ -379,7 +377,6 @@ main {
 }
 
 #games-container > .empty-message {
-    color: #222222;
     font-weight: bold;
 }
 
@@ -389,9 +386,7 @@ main {
     border: 1px solid #e0e5ec;
     border-radius: 10px;
     padding: 20px;
-    color: #64748b;
     text-align: center;
-    line-height: 1.6;
 }
 
 .coming-soon-label {
@@ -406,7 +401,6 @@ main {
 
 .coming-soon-message p {
     margin: 0;
-    font-size: 14px;
 }
 
 /* Darts match cards */
@@ -508,8 +502,36 @@ main {
     border: 1px solid #e0e5ec;
     border-radius: 10px;
     padding: 16px;
-    color: #172033;
     text-align: center;
+}
+
+/* Unified styling for all availability and Coming Soon messages */
+.empty-message,
+.coming-soon-message,
+.darts-status {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.empty-message strong {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    color: #64748b;
+}
+
+#games-container > .empty-message {
+    font-weight: normal;
+}
+
+.coming-soon-message p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    color: #64748b;
     line-height: 1.6;
 }
 
@@ -1580,3 +1602,4 @@ setInterval(loadDartsPredictions, DARTS_REFRESH_INTERVAL);
 </script>
 </body>
 </html>
+```
