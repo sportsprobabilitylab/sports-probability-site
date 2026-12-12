@@ -385,6 +385,110 @@ main {
     font-size: 14px;
 }
 
+/* Darts match cards */
+.darts-match-card {
+    background: white;
+    border: 1px solid #e0e5ec;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 13px;
+    box-shadow: 0 2px 5px rgba(20, 36, 58, 0.04);
+}
+
+.darts-match-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    margin-bottom: 15px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.darts-tournament {
+    font-weight: bold;
+    color: #526176;
+}
+
+.darts-format {
+    color: #64748b;
+}
+
+.darts-players {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 13px;
+}
+
+.darts-player {
+    min-width: 0;
+}
+
+.darts-player-name {
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.darts-player-probability {
+    font-size: 23px;
+    font-weight: bold;
+    color: #172033;
+}
+
+.darts-player-label {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.darts-probability-bar {
+    display: flex;
+    width: 100%;
+    height: 10px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #e5eaf0;
+    margin-bottom: 13px;
+}
+
+.darts-first-bar {
+    background: #2878c8;
+}
+
+.darts-second-bar {
+    background: #94a3b8;
+}
+
+.darts-match-details {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    color: #526176;
+    font-size: 13px;
+}
+
+.darts-projected-score {
+    font-weight: bold;
+    color: #172033;
+}
+
+.darts-averages {
+    color: #64748b;
+}
+
+.darts-status {
+    background: white;
+    border: 1px solid #e0e5ec;
+    border-radius: 10px;
+    padding: 18px;
+    color: #64748b;
+    text-align: center;
+    line-height: 1.6;
+}
+
 .support-link {
     margin: 24px auto 0;
     text-align: center;
@@ -509,6 +613,18 @@ footer {
         font-size: 11px;
         line-height: 1.4;
     }
+
+    .darts-match-card {
+        padding: 15px;
+    }
+
+    .darts-player-name {
+        font-size: 14px;
+    }
+
+    .darts-player-probability {
+        font-size: 21px;
+    }
 }
 </style>
 </head>
@@ -584,12 +700,11 @@ footer {
         </div>
     </section>
 
-    <!-- Darts Coming Soon -->
-    <section class="sport-section">
+    <!-- Live Darts Predictions -->
+    <section class="sport-section" id="darts-section">
         <h2 class="sport-heading">Darts</h2>
-        <div class="coming-soon-message">
-            <span class="coming-soon-label">Coming Soon</span>
-            <p>Darts statistics and match probabilities are coming to TheStatsPage.</p>
+        <div id="darts-container">
+            <div class="darts-status">Loading darts predictions...</div>
         </div>
     </section>
 
@@ -653,6 +768,7 @@ let gameFeed = null;
 const DAILY_POSTING_HOUR = 6;
 const REFRESH_INTERVAL = 60000;
 const ACCURACY_REFRESH_INTERVAL = 300000;
+const DARTS_REFRESH_INTERVAL = 300000;
 
 function easternNow() {
     const parts = new Intl.DateTimeFormat("en-US", {
@@ -1026,6 +1142,208 @@ function displayGames() {
     }
 }
 
+/* Darts predictions */
+
+function formatDartsDate(dateString) {
+    if (!dateString) return "Date not available";
+
+    const date = new Date(dateString + "T12:00:00");
+
+    if (Number.isNaN(date.getTime())) {
+        return dateString;
+    }
+
+    return date.toLocaleDateString("en-US", {
+        weekday: "short",
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+        timeZone: "America/New_York"
+    });
+}
+
+function createDartsMatchCard(match) {
+    const p1Probability = Number(match.p1_win_prob);
+    const p2Probability = Number(match.p2_win_prob);
+
+    if (
+        !match.player_1 ||
+        !match.player_2 ||
+        !Number.isFinite(p1Probability) ||
+        !Number.isFinite(p2Probability) ||
+        p1Probability < 0 ||
+        p2Probability < 0 ||
+        p1Probability > 100 ||
+        p2Probability > 100
+    ) {
+        throw new Error("Invalid PDC match data.");
+    }
+
+    const card = document.createElement("article");
+    card.className = "darts-match-card";
+
+    const top = document.createElement("div");
+    top.className = "darts-match-top";
+
+    const tournament = document.createElement("span");
+    tournament.className = "darts-tournament";
+    tournament.textContent =
+        match.tournament || "PDC Darts";
+
+    const details = document.createElement("span");
+    details.className = "darts-format";
+    details.textContent =
+        formatDartsDate(match.match_date) +
+        (match.format ? " · " + match.format : "");
+
+    top.append(tournament, details);
+
+    const players = document.createElement("div");
+    players.className = "darts-players";
+
+    function makePlayer(name, probability) {
+        const player = document.createElement("div");
+        player.className = "darts-player";
+
+        const playerName = document.createElement("div");
+        playerName.className = "darts-player-name";
+        playerName.textContent = name;
+
+        const percent = document.createElement("div");
+        percent.className = "darts-player-probability";
+        percent.textContent = formatWinProbability(probability);
+
+        const label = document.createElement("div");
+        label.className = "darts-player-label";
+        label.textContent = "Win probability";
+
+        player.append(playerName, percent, label);
+        return player;
+    }
+
+    players.append(
+        makePlayer(match.player_1, p1Probability),
+        makePlayer(match.player_2, p2Probability)
+    );
+
+    const bar = document.createElement("div");
+    bar.className = "darts-probability-bar";
+
+    const firstBar = document.createElement("div");
+    firstBar.className = "darts-first-bar";
+    firstBar.style.width = p1Probability + "%";
+
+    const secondBar = document.createElement("div");
+    secondBar.className = "darts-second-bar";
+    secondBar.style.width = p2Probability + "%";
+
+    bar.append(firstBar, secondBar);
+
+    const matchDetails = document.createElement("div");
+    matchDetails.className = "darts-match-details";
+
+    const projectedScore = document.createElement("span");
+    projectedScore.className = "darts-projected-score";
+    projectedScore.textContent =
+        match.projected_score
+            ? "Projected sets: " + match.projected_score
+            : "Projected sets: Not available";
+
+    const averages = document.createElement("span");
+    averages.className = "darts-averages";
+
+    const p1Average = Number(match.p1_3da);
+    const p2Average = Number(match.p2_3da);
+
+    const averageParts = [];
+
+    if (Number.isFinite(p1Average)) {
+        averageParts.push(match.player_1 + ": " + p1Average.toFixed(1));
+    }
+
+    if (Number.isFinite(p2Average)) {
+        averageParts.push(match.player_2 + ": " + p2Average.toFixed(1));
+    }
+
+    averages.textContent =
+        averageParts.length > 0
+            ? "3-dart average: " + averageParts.join(" · ")
+            : "3-dart averages unavailable";
+
+    matchDetails.append(projectedScore, averages);
+
+    card.append(top, players, bar, matchDetails);
+
+    return card;
+}
+
+async function loadDartsPredictions() {
+    const container = document.getElementById("darts-container");
+
+    try {
+        const response = await fetch(
+            "website_data/pdc_predictions.json?t=" + Date.now(),
+            { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+            throw new Error("Could not load PDC predictions.");
+        }
+
+        const data = await response.json();
+
+        const matches = Array.isArray(data)
+            ? data
+            : Array.isArray(data.predictions)
+                ? data.predictions
+                : Array.isArray(data.matches)
+                    ? data.matches
+                    : [];
+
+        container.replaceChildren();
+
+        if (matches.length === 0) {
+            const empty = document.createElement("div");
+            empty.className = "darts-status";
+            empty.textContent =
+                "No upcoming darts matches are currently available.";
+
+            container.appendChild(empty);
+            return;
+        }
+
+        let displayedMatches = 0;
+
+        for (const match of matches) {
+            try {
+                container.appendChild(createDartsMatchCard(match));
+                displayedMatches++;
+            } catch (error) {
+                console.error("Could not display darts match:", match, error);
+            }
+        }
+
+        if (displayedMatches === 0) {
+            const empty = document.createElement("div");
+            empty.className = "darts-status";
+            empty.textContent =
+                "Darts predictions are temporarily unavailable.";
+
+            container.appendChild(empty);
+        }
+
+    } catch (error) {
+        console.error("Could not load darts predictions:", error);
+
+        const unavailable = document.createElement("div");
+        unavailable.className = "darts-status";
+        unavailable.textContent =
+            "Darts predictions are temporarily unavailable. Please check back soon.";
+
+        container.replaceChildren(unavailable);
+    }
+}
+
 async function loadGames() {
     const dateHeading = document.getElementById("game-date");
 
@@ -1078,6 +1396,9 @@ setInterval(loadAccuracy, ACCURACY_REFRESH_INTERVAL);
 
 loadGames();
 setInterval(loadGames, REFRESH_INTERVAL);
+
+loadDartsPredictions();
+setInterval(loadDartsPredictions, DARTS_REFRESH_INTERVAL);
 </script>
 </body>
 </html>
