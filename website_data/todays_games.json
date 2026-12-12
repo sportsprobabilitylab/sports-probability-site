@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-12T05:27:35.247887+00:00",
+  "generated_at": "2026-12-12T11:00:26.743067+00:00",
   "sections": [
     {
       "sport": "NFL",
@@ -230,10 +230,10 @@
           "kickoff_time": "2:00 PM ET",
           "home_team": "Michigan State Spartans",
           "away_team": "Merrimack Warriors",
-          "home_win_probability": 0.9652,
-          "away_win_probability": 0.0348,
-          "projected_home_score": 79.82392679716172,
-          "projected_away_score": 58.22607320283829,
+          "home_win_probability": 0.9712,
+          "away_win_probability": 0.0288,
+          "projected_home_score": 81.61400223447043,
+          "projected_away_score": 58.73599776552957,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -553,12 +553,12 @@
           "sport": "NCAAB",
           "game_date": "2026-12-12",
           "kickoff_time": "3:00 PM ET",
-          "home_team": "Arkansas State Red Wolves",
-          "away_team": "St. Thomas Tommies",
-          "home_win_probability": 0.502,
-          "away_win_probability": 0.498,
-          "projected_home_score": 84.55095052424988,
-          "projected_away_score": 84.49904947575013,
+          "home_team": "St. Thomas Tommies",
+          "away_team": "Arkansas State Red Wolves",
+          "home_win_probability": 0.5112,
+          "away_win_probability": 0.4888,
+          "projected_home_score": 83.57000509248255,
+          "projected_away_score": 83.27999490751748,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -581,10 +581,10 @@
           "kickoff_time": "3:00 PM ET",
           "home_team": "California Golden Bears",
           "away_team": "UC Riverside Highlanders",
-          "home_win_probability": 0.9128,
-          "away_win_probability": 0.0872,
-          "projected_home_score": 82.73368122105701,
-          "projected_away_score": 67.46631877894298,
+          "home_win_probability": 0.9147,
+          "away_win_probability": 0.0853,
+          "projected_home_score": 81.25871538247391,
+          "projected_away_score": 65.84128461752611,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -724,10 +724,10 @@
           "kickoff_time": "4:30 PM ET",
           "home_team": "BYU Cougars",
           "away_team": "Cal State Fullerton Titans",
-          "home_win_probability": 0.9253,
-          "away_win_probability": 0.0747,
-          "projected_home_score": 90.82793304380661,
-          "projected_away_score": 74.4720669561934,
+          "home_win_probability": 0.9153,
+          "away_win_probability": 0.0847,
+          "projected_home_score": 89.88386041764183,
+          "projected_away_score": 74.41613958235816,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -1101,10 +1101,10 @@
           "kickoff_time": "8:00 PM ET",
           "home_team": "Loyola Chicago Ramblers",
           "away_team": "IU Indianapolis Jaguars",
-          "home_win_probability": 0.8402,
-          "away_win_probability": 0.1598,
-          "projected_home_score": 79.31975038156315,
-          "projected_away_score": 68.53024961843684,
+          "home_win_probability": 0.8624,
+          "away_win_probability": 0.1376,
+          "projected_home_score": 80.11576553120547,
+          "projected_away_score": 68.18423446879451,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -1205,10 +1205,10 @@
           "kickoff_time": "11:59 PM ET",
           "home_team": "Hawai'i Rainbow Warriors",
           "away_team": "SE Louisiana Lions",
-          "home_win_probability": 0.8432,
-          "away_win_probability": 0.1568,
-          "projected_home_score": 79.51762011799435,
-          "projected_away_score": 68.58237988200567,
+          "home_win_probability": 0.8462,
+          "away_win_probability": 0.1538,
+          "projected_home_score": 79.29265427941121,
+          "projected_away_score": 68.20734572058879,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         }
       ]
