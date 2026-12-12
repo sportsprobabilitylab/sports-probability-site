@@ -461,7 +461,6 @@ main {
     background: #94a3b8;
 }
 
-/* Keep projected sets and averages on separate lines */
 .darts-match-details {
     display: flex;
     flex-direction: column;
@@ -1180,6 +1179,33 @@ function createDartsMatchCard(match) {
         throw new Error("Invalid PDC match data.");
     }
 
+    // Put the player with the higher win probability first.
+    const firstPlayerIsFavorite = p1Probability >= p2Probability;
+
+    const firstPlayer = firstPlayerIsFavorite
+        ? match.player_1
+        : match.player_2;
+
+    const secondPlayer = firstPlayerIsFavorite
+        ? match.player_2
+        : match.player_1;
+
+    const firstProbability = firstPlayerIsFavorite
+        ? p1Probability
+        : p2Probability;
+
+    const secondProbability = firstPlayerIsFavorite
+        ? p2Probability
+        : p1Probability;
+
+    const firstAverage = firstPlayerIsFavorite
+        ? match.p1_3da
+        : match.p2_3da;
+
+    const secondAverage = firstPlayerIsFavorite
+        ? match.p2_3da
+        : match.p1_3da;
+
     const card = document.createElement("article");
     card.className = "darts-match-card";
 
@@ -1223,8 +1249,8 @@ function createDartsMatchCard(match) {
     }
 
     players.append(
-        makePlayer(match.player_1, p1Probability),
-        makePlayer(match.player_2, p2Probability)
+        makePlayer(firstPlayer, firstProbability),
+        makePlayer(secondPlayer, secondProbability)
     );
 
     const bar = document.createElement("div");
@@ -1232,11 +1258,11 @@ function createDartsMatchCard(match) {
 
     const firstBar = document.createElement("div");
     firstBar.className = "darts-first-bar";
-    firstBar.style.width = p1Probability + "%";
+    firstBar.style.width = firstProbability + "%";
 
     const secondBar = document.createElement("div");
     secondBar.className = "darts-second-bar";
-    secondBar.style.width = p2Probability + "%";
+    secondBar.style.width = secondProbability + "%";
 
     bar.append(firstBar, secondBar);
 
@@ -1253,17 +1279,21 @@ function createDartsMatchCard(match) {
     const averages = document.createElement("span");
     averages.className = "darts-averages";
 
-    const p1Average = Number(match.p1_3da);
-    const p2Average = Number(match.p2_3da);
+    const firstPlayerAverage = Number(firstAverage);
+    const secondPlayerAverage = Number(secondAverage);
 
     const averageParts = [];
 
-    if (Number.isFinite(p1Average)) {
-        averageParts.push(match.player_1 + ": " + p1Average.toFixed(1));
+    if (Number.isFinite(firstPlayerAverage)) {
+        averageParts.push(
+            firstPlayer + ": " + firstPlayerAverage.toFixed(1)
+        );
     }
 
-    if (Number.isFinite(p2Average)) {
-        averageParts.push(match.player_2 + ": " + p2Average.toFixed(1));
+    if (Number.isFinite(secondPlayerAverage)) {
+        averageParts.push(
+            secondPlayer + ": " + secondPlayerAverage.toFixed(1)
+        );
     }
 
     averages.textContent =
