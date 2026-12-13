@@ -1,8 +1,8 @@
 {
-  "total_graded": 5,
-  "wins": 3,
-  "losses": 2,
-  "pending": 127,
-  "accuracy_pct": 60.0,
-  "last_updated": "2026-12-13 08:52 UTC"
+  "total_graded": 15,
+  "wins": 7,
+  "losses": 8,
+  "pending": 130,
+  "accuracy_pct": 46.7,
+  "last_updated": "2026-12-13 13:56 UTC"
 }
