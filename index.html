@@ -145,6 +145,36 @@ main {
     text-align: center;
 }
 
+/* Compact jump navigation */
+.jump-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 7px 13px;
+    margin: 0 0 26px;
+    padding: 10px 12px;
+    background: #ffffff;
+    border: 1px solid #e0e5ec;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.jump-navigation-label {
+    color: #526176;
+    font-weight: bold;
+}
+
+.jump-navigation a {
+    color: #28643a;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.jump-navigation a:hover {
+    text-decoration: underline;
+}
+
 .accuracy-panel {
     display: none;
     width: 220px;
@@ -374,10 +404,6 @@ main {
     color: #172033;
     font-size: 16px;
     margin-bottom: 5px;
-}
-
-#games-container > .empty-message {
-    font-weight: bold;
 }
 
 /* Coming Soon sections */
@@ -721,10 +747,22 @@ footer {
         <div class="date-heading" id="game-date">Loading games...</div>
     </div>
 
+    <nav class="jump-navigation" aria-label="Jump to sport">
+        <span class="jump-navigation-label">Jump to:</span>
+        <a href="#nfl-section">NFL</a>
+        <a href="#college-football-section">College Football</a>
+        <a href="#college-basketball-section">College Basketball</a>
+        <a href="#nba-section">NBA</a>
+        <a href="#nhl-section">NHL</a>
+        <a href="#premier-league-section">Premier League</a>
+        <a href="#darts-section">Darts</a>
+        <a href="#chess-section">Chess</a>
+    </nav>
+
     <div id="games-container"></div>
 
     <!-- NBA Coming Soon -->
-    <section class="sport-section">
+    <section class="sport-section" id="nba-section">
         <h2 class="sport-heading">NBA</h2>
         <div class="coming-soon-message">
             <span class="coming-soon-label">Coming Soon</span>
@@ -733,7 +771,7 @@ footer {
     </section>
 
     <!-- NHL Coming Soon -->
-    <section class="sport-section">
+    <section class="sport-section" id="nhl-section">
         <h2 class="sport-heading">NHL</h2>
         <div class="coming-soon-message">
             <span class="coming-soon-label">Coming Soon</span>
@@ -742,7 +780,7 @@ footer {
     </section>
 
     <!-- Premier League Coming Soon -->
-    <section class="sport-section">
+    <section class="sport-section" id="premier-league-section">
         <h2 class="sport-heading">Premier League</h2>
         <div class="coming-soon-message">
             <span class="coming-soon-label">Coming Soon</span>
@@ -761,12 +799,11 @@ footer {
         </div>
     </section>
 
-    <!-- Chess Coming Soon -->
-    <section class="sport-section">
+    <!-- Chess -->
+    <section class="sport-section" id="chess-section">
         <h2 class="sport-heading">Chess</h2>
-        <div class="coming-soon-message">
-            <span class="coming-soon-label">Coming Soon</span>
-            <p>Chess statistics and game probabilities are coming to TheStatsPage.</p>
+        <div class="empty-message">
+            No games scheduled today.
         </div>
     </section>
 
@@ -887,6 +924,11 @@ function showDailySportPlaceholders() {
     for (const sportName of sports) {
         const section = document.createElement("section");
         section.className = "sport-section";
+        section.id = {
+            "NFL": "nfl-section",
+            "College Football": "college-football-section",
+            "College Basketball": "college-basketball-section"
+        }[sportName] || "";
 
         const heading = document.createElement("h2");
         heading.className = "sport-heading";
@@ -1235,6 +1277,12 @@ function displayGames() {
     for (const section of gameFeed.sections) {
         const sectionElement = document.createElement("section");
         sectionElement.className = "sport-section";
+        sectionElement.id = {
+            "NFL": "nfl-section",
+            "College Football": "college-football-section",
+            "NCAAB": "college-basketball-section",
+            "College Basketball": "college-basketball-section"
+        }[section.sport] || "";
 
         const heading = document.createElement("h2");
         heading.className = "sport-heading";
