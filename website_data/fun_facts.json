@@ -1,7 +1,70 @@
+
 {
   "version": 1,
   "timezone": "America/New_York",
   "weeks": [
+    {
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "status": "active",
+      "days": [
+        {
+          "date": "2026-12-14",
+          "default": null,
+          "selected": {
+            "date": "December 14, 1960",
+            "fact": "Australia and the West Indies made cricket history with the first tied Test match.",
+            "comment": "Five days of cricket, and nobody won. That's one way to avoid an argument.",
+            "sourceLabel": "Cricket Australia",
+            "sourceUrl": "https://www.cricket.com.au/150th-anniversary-test/history",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Woolloongabba_Cricket_Ground%2C_Brisbane%2C_1906_%286753294307%29.jpg",
+            "imageAlt": "Woolloongabba Cricket Ground, Brisbane, in 1906.",
+            "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Woolloongabba_Cricket_Ground,_Brisbane,_1906_(6753294307).jpg",
+            "imageCredit": "State Library of Queensland; no known copyright restrictions; attribution requested. This image shows the venue in 1906, not the 1960 match."
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "default": null,
+          "selected": {
+            "date": "December 15, 1925",
+            "fact": "The New York Americans played the first NHL game at the new Madison Square Garden. The Montreal Canadiens won 3–1.",
+            "comment": "The Garden opened with a loss. At least the building had a good first night.",
+            "sourceLabel": "NHL.com",
+            "sourceUrl": "https://www.nhl.com/news/this-date-in-nhl-history-december-15-284581616",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/1925_26_NYAmericans_NHL.jpg",
+            "imageAlt": "The 1925–26 New York Americans hockey team.",
+            "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1925_26_NYAmericans_NHL.jpg",
+            "imageCredit": "Author unknown; public domain in the United States because published before January 1, 1930. This is a team photo, not game action."
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "default": null,
+          "selected": null
+        },
+        {
+          "date": "2026-12-17",
+          "default": null,
+          "selected": null
+        },
+        {
+          "date": "2026-12-18",
+          "default": null,
+          "selected": null
+        },
+        {
+          "date": "2026-12-19",
+          "default": null,
+          "selected": null
+        },
+        {
+          "date": "2026-12-20",
+          "default": null,
+          "selected": null
+        }
+      ]
+    },
     {
       "week_start": "2026-12-21",
       "week_end": "2026-12-27",
