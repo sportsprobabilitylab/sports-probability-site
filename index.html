@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -585,24 +584,35 @@ footer {
     text-align: center;
 }
 
-/* TheStatsPage: Fun Fact — compact thumbnail layout */
+/* TheStatsPage: Fun Fact — left-aligned box with larger image below */
 .fun-fact {
     display: none;
-    max-width: 760px;
+    width: 100%;
+    max-width: 900px;
     margin: 12px auto 30px;
-    padding: 22px 20px 0;
-    text-align: center;
+    padding: 22px 16px 0;
+    text-align: left;
 }
 
 .fun-fact-divider {
     width: 54px;
     height: 1px;
-    margin: 0 auto 18px;
+    margin: 0 0 18px;
     background: #cbd5e1;
 }
 
+.fun-fact-box {
+    width: 100%;
+    max-width: 560px;
+    padding: 16px 18px;
+    background: #ffffff;
+    border: 1px solid #e0e5ec;
+    border-radius: 9px;
+    box-shadow: 0 2px 5px rgba(20, 36, 58, 0.04);
+}
+
 .fun-fact h2 {
-    margin: 0 0 13px;
+    margin: 0 0 12px;
     color: #526176;
     font-size: 13px;
     font-weight: bold;
@@ -610,61 +620,58 @@ footer {
 }
 
 .fun-fact-content {
-    display: flex;
-    align-items: flex-start;
-    justify-content: center;
-    gap: 12px;
-    max-width: 640px;
-    margin: 0 auto 10px;
+    margin: 0;
     text-align: left;
 }
 
-.fun-fact-image-link {
-    display: block;
-    flex: 0 0 65px;
-    width: 65px;
-}
-
-.fun-fact-image {
-    display: block;
-    width: 65px;
-    height: 45px;
-    object-fit: cover;
-    border-radius: 4px;
-    border: 1px solid #e0e5ec;
-}
-
 .fun-fact-copy {
-    flex: 1;
     min-width: 0;
 }
 
 .fun-fact-text {
-    margin: 0 auto 5px;
+    margin: 0 0 7px;
     color: #172033;
     font-size: 14px;
-    line-height: 1.5;
+    line-height: 1.6;
 }
 
 .fun-fact-comment {
-    margin: 0 auto 5px;
+    margin: 0;
     color: #526176;
     font-size: 12px;
     font-style: italic;
     line-height: 1.5;
 }
 
+.fun-fact-image-link {
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    margin: 14px 0 7px;
+}
+
+.fun-fact-image {
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #e0e5ec;
+}
+
 .fun-fact-image-credit {
-    margin: 0 auto 7px;
+    margin: 0 0 7px;
     color: #64748b;
     font-size: 10px;
     line-height: 1.4;
-    text-align: center;
+    text-align: left;
 }
 
 .fun-fact-source {
     margin: 0;
     font-size: 11px;
+    text-align: left;
 }
 
 .fun-fact-source a {
@@ -788,28 +795,24 @@ footer {
 
     .fun-fact {
         margin-top: 8px;
-        padding: 20px 18px 0;
+        padding: 20px 16px 0;
     }
 
-    .fun-fact-content {
-        flex-direction: row;
-        align-items: flex-start;
-        gap: 10px;
-        text-align: left;
+    .fun-fact-box {
+        max-width: 100%;
+        padding: 14px;
     }
 
     .fun-fact-image-link {
-        flex: 0 0 65px;
-        width: 65px;
+        width: 100%;
+        max-width: 280px;
+        margin-top: 12px;
     }
 
     .fun-fact-image {
-        width: 65px;
-        height: 45px;
-    }
-
-    .fun-fact-copy {
-        text-align: left;
+        width: 100%;
+        max-width: 280px;
+        height: 180px;
     }
 
     .fun-fact-text {
@@ -970,32 +973,35 @@ footer {
     </div>
 </footer>
 
-<!-- TheStatsPage: Fun Fact — post-credits feature -->
+<!-- TheStatsPage: Fun Fact — left-aligned box with image underneath -->
 <section class="fun-fact" id="fun-fact" aria-label="TheStatsPage Fun Fact">
     <div class="fun-fact-divider"></div>
-    <h2>TheStatsPage: Fun Fact</h2>
 
-    <div class="fun-fact-content">
-        <a
-            class="fun-fact-image-link"
-            id="fun-fact-image-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="View the original photograph and its source"
-        >
-            <img
-                class="fun-fact-image"
-                id="fun-fact-image"
-                alt=""
-                loading="lazy"
-            >
-        </a>
+    <div class="fun-fact-box">
+        <h2>TheStatsPage: Fun Fact</h2>
 
-        <div class="fun-fact-copy">
-            <p class="fun-fact-text" id="fun-fact-text"></p>
-            <p class="fun-fact-comment" id="fun-fact-comment"></p>
+        <div class="fun-fact-content">
+            <div class="fun-fact-copy">
+                <p class="fun-fact-text" id="fun-fact-text"></p>
+                <p class="fun-fact-comment" id="fun-fact-comment"></p>
+            </div>
         </div>
     </div>
+
+    <a
+        class="fun-fact-image-link"
+        id="fun-fact-image-link"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="View the original photograph and its source"
+    >
+        <img
+            class="fun-fact-image"
+            id="fun-fact-image"
+            alt=""
+            loading="lazy"
+        >
+    </a>
 
     <p class="fun-fact-image-credit" id="fun-fact-image-credit"></p>
     <p class="fun-fact-source" id="fun-fact-source"></p>
