@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "timezone": "America/New_York",
+  "weeks": [
+    {
+      "week_start": "2026-12-21",
+      "week_end": "2026-12-27",
+      "status": "provisional",
+      "days": []
+    }
+  ]
+}
