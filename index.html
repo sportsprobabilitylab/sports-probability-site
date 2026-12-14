@@ -639,12 +639,6 @@ footer {
     min-width: 0;
 }
 
-.fun-fact-date {
-    margin: 0 0 8px;
-    color: #64748b;
-    font-size: 11px;
-}
-
 .fun-fact-text {
     margin: 0 auto 10px;
     color: #172033;
@@ -997,7 +991,6 @@ footer {
         </a>
 
         <div class="fun-fact-copy">
-            <p class="fun-fact-date" id="fun-fact-date"></p>
             <p class="fun-fact-text" id="fun-fact-text"></p>
             <p class="fun-fact-comment" id="fun-fact-comment"></p>
         </div>
@@ -1083,9 +1076,6 @@ async function loadFunFact() {
             section.style.display = "none";
             return;
         }
-
-        document.getElementById("fun-fact-date").textContent =
-            fact.date || day.date;
 
         document.getElementById("fun-fact-text").textContent =
             fact.fact;
