@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1015,88 +1016,128 @@ const ACCURACY_REFRESH_INTERVAL = 300000;
 const DARTS_REFRESH_INTERVAL = 300000;
 
 /*
- * Fun Fact entries are keyed by month and day.
- * Add a new entry only when a genuinely interesting,
- * verifiable fact is available for that date.
- * If there is no entry for today, the feature stays hidden.
+ * Fun Fact data is loaded separately from:
+ * website_data/fun_facts.json
  *
- * Image credits and source pages are included with each entry.
+ * For each date:
+ * - Use "selected" when a user-approved fact exists.
+ * - Otherwise use "default".
+ * - If neither exists, keep the Fun Fact section hidden.
+ *
+ * The rest of the website does not depend on this file.
  */
-const FUN_FACTS = {
-    "12-14": {
-        date: "December 14, 1960",
-        fact: "Australia and the West Indies made cricket history with the first tied Test match.",
-        comment: "Five days of cricket, and nobody won. That's one way to avoid an argument.",
-        sourceLabel: "Source: Cricket Australia",
-        sourceUrl: "https://www.cricket.com.au/150th-anniversary-test/history",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/85/Woolloongabba_Cricket_Ground%2C_Brisbane%2C_1906_%286753294307%29.jpg",
-        imageAlt: "Historic photograph of The Gabba cricket ground in Brisbane, taken in 1906.",
-        imagePageUrl: "https://commons.wikimedia.org/wiki/File:Woolloongabba_Cricket_Ground,_Brisbane,_1906_(6753294307).jpg",
-        imageCredit: "Photo: State Library of Queensland, 1906. Historic venue photograph; no known copyright restrictions."
-    },
-
-    "12-15": {
-        date: "December 15, 1925",
-        fact: "The New York Americans played the first NHL game at the new Madison Square Garden. The Montreal Canadiens won 3–1.",
-        comment: "The Garden opened with a loss. At least the building had a good first night.",
-        sourceLabel: "Source: NHL",
-        sourceUrl: "https://www.nhl.com/news/this-date-in-nhl-history-december-15-284581616",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/06/1925_26_NYAmericans_NHL.jpg",
-        imageAlt: "The 1925–26 New York Americans hockey team.",
-        imagePageUrl: "https://commons.wikimedia.org/wiki/File:1925_26_NYAmericans_NHL.jpg",
-        imageCredit: "Photo: Unknown author, circa 1925. New York Americans team photograph; public domain in the United States."
-    }
-};
-
-function loadFunFact() {
-    const now = easternNow();
-    const monthDay = now.date.slice(5);
-    const fact = FUN_FACTS[monthDay];
-
+async function loadFunFact() {
     const section = document.getElementById("fun-fact");
 
-    if (!fact) {
+    try {
+        const now = easternNow();
+
+        const response = await fetch(
+            "website_data/fun_facts.json?t=" + Date.now(),
+            { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+            throw new Error("Could not load Fun Fact data.");
+        }
+
+        const data = await response.json();
+
+        if (
+            !data ||
+            !Array.isArray(data.weeks)
+        ) {
+            throw new Error("Fun Fact data has an invalid structure.");
+        }
+
+        const week = data.weeks.find(item =>
+            item &&
+            typeof item.week_start === "string" &&
+            typeof item.week_end === "string" &&
+            now.date >= item.week_start &&
+            now.date <= item.week_end
+        );
+
+        if (!week || !Array.isArray(week.days)) {
+            section.style.display = "none";
+            return;
+        }
+
+        const day = week.days.find(item =>
+            item && item.date === now.date
+        );
+
+        if (!day) {
+            section.style.display = "none";
+            return;
+        }
+
+        // A user-approved selection takes precedence over the default.
+        const fact = day.selected || day.default;
+
+        if (
+            !fact ||
+            typeof fact.fact !== "string" ||
+            !fact.fact.trim()
+        ) {
+            section.style.display = "none";
+            return;
+        }
+
+        document.getElementById("fun-fact-date").textContent =
+            fact.date || day.date;
+
+        document.getElementById("fun-fact-text").textContent =
+            fact.fact;
+
+        document.getElementById("fun-fact-comment").textContent =
+            fact.comment || "";
+
+        const imageLink = document.getElementById("fun-fact-image-link");
+        const image = document.getElementById("fun-fact-image");
+        const imageCredit = document.getElementById("fun-fact-image-credit");
+
+        if (fact.imageUrl && fact.imagePageUrl) {
+            image.src = fact.imageUrl;
+            image.alt = fact.imageAlt || "";
+            imageLink.href = fact.imagePageUrl;
+            imageLink.style.display = "block";
+
+            imageCredit.textContent = fact.imageCredit || "";
+            imageCredit.style.display =
+                fact.imageCredit ? "block" : "none";
+        } else {
+            image.removeAttribute("src");
+            image.alt = "";
+            imageLink.removeAttribute("href");
+            imageLink.style.display = "none";
+
+            imageCredit.textContent = "";
+            imageCredit.style.display = "none";
+        }
+
+        const source = document.getElementById("fun-fact-source");
+        source.replaceChildren();
+
+        if (fact.sourceUrl) {
+            const link = document.createElement("a");
+            link.href = fact.sourceUrl;
+            link.textContent = fact.sourceLabel || "Source";
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+
+            source.appendChild(link);
+            source.style.display = "block";
+        } else {
+            source.style.display = "none";
+        }
+
+        section.style.display = "block";
+
+    } catch (error) {
+        console.error("Could not load Fun Fact:", error);
         section.style.display = "none";
-        return;
     }
-
-    document.getElementById("fun-fact-date").textContent = fact.date;
-    document.getElementById("fun-fact-text").textContent = fact.fact;
-    document.getElementById("fun-fact-comment").textContent = fact.comment;
-
-    const imageLink = document.getElementById("fun-fact-image-link");
-    const image = document.getElementById("fun-fact-image");
-    const imageCredit = document.getElementById("fun-fact-image-credit");
-
-    if (fact.imageUrl && fact.imagePageUrl) {
-        image.src = fact.imageUrl;
-        image.alt = fact.imageAlt || "";
-        imageLink.href = fact.imagePageUrl;
-        imageLink.style.display = "block";
-
-        imageCredit.textContent = fact.imageCredit || "";
-        imageCredit.style.display = fact.imageCredit ? "block" : "none";
-    } else {
-        image.removeAttribute("src");
-        image.alt = "";
-        imageLink.removeAttribute("href");
-        imageLink.style.display = "none";
-
-        imageCredit.textContent = "";
-        imageCredit.style.display = "none";
-    }
-
-    const source = document.getElementById("fun-fact-source");
-    source.replaceChildren();
-
-    const link = document.createElement("a");
-    link.href = fact.sourceUrl;
-    link.textContent = fact.sourceLabel;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-
-    source.appendChild(link);
-    section.style.display = "block";
 }
 
 function easternNow() {
