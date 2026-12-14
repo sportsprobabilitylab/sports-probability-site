@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -584,6 +585,65 @@ footer {
     text-align: center;
 }
 
+/* TheStatsPage: Fun Fact — post-credits feature */
+.fun-fact {
+    display: none;
+    max-width: 760px;
+    margin: 12px auto 30px;
+    padding: 22px 20px 0;
+    text-align: center;
+}
+
+.fun-fact-divider {
+    width: 54px;
+    height: 1px;
+    margin: 0 auto 18px;
+    background: #cbd5e1;
+}
+
+.fun-fact h2 {
+    margin: 0 0 13px;
+    color: #526176;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+}
+
+.fun-fact-date {
+    margin: 0 0 8px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.fun-fact-text {
+    margin: 0 auto 10px;
+    color: #172033;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.fun-fact-comment {
+    margin: 0 auto 10px;
+    color: #526176;
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.fun-fact-source {
+    margin: 0;
+    font-size: 11px;
+}
+
+.fun-fact-source a {
+    color: #64748b;
+    text-decoration: underline;
+}
+
+.fun-fact-source a:hover {
+    color: #28643a;
+}
+
 @media (max-width: 1239px) {
     header h1 {
         font-size: 30px;
@@ -693,6 +753,15 @@ footer {
     .darts-record-tracker {
         font-size: 12px;
     }
+
+    .fun-fact {
+        margin-top: 8px;
+        padding: 20px 18px 0;
+    }
+
+    .fun-fact-text {
+        font-size: 14px;
+    }
 }
 </style>
 </head>
@@ -727,12 +796,13 @@ footer {
         <div class="top-disclaimer desktop-disclaimer">
             Win probabilities and projected scores are updated daily using backtested proprietary statistical models. Actual results may differ from these projections.
         </div>
-<div class="top-disclaimer">
-    Darts model under development — not included in Model Performance.
-</div>
-      
+
+        <div class="top-disclaimer">
+            Darts model under development — not included in Model Performance.
+        </div>
+
         <div class="top-disclaimer mobile-disclaimer">
-           Win probabilities and projected scores are updated daily using backtested proprietary statistical models. Actual results may differ from these projections.
+            Win probabilities and projected scores are updated daily using backtested proprietary statistical models. Actual results may differ from these projections.
         </div>
     </div>
 
@@ -847,6 +917,16 @@ footer {
     </div>
 </footer>
 
+<!-- TheStatsPage: Fun Fact — post-credits feature -->
+<section class="fun-fact" id="fun-fact" aria-label="TheStatsPage Fun Fact">
+    <div class="fun-fact-divider"></div>
+    <h2>TheStatsPage: Fun Fact</h2>
+    <p class="fun-fact-date" id="fun-fact-date"></p>
+    <p class="fun-fact-text" id="fun-fact-text"></p>
+    <p class="fun-fact-comment" id="fun-fact-comment"></p>
+    <p class="fun-fact-source" id="fun-fact-source"></p>
+</section>
+
 <script>
 let gameFeed = null;
 
@@ -854,6 +934,51 @@ const DAILY_POSTING_HOUR = 6;
 const REFRESH_INTERVAL = 60000;
 const ACCURACY_REFRESH_INTERVAL = 300000;
 const DARTS_REFRESH_INTERVAL = 300000;
+
+/*
+ * Fun Fact entries are keyed by month and day.
+ * Add a new entry only when a genuinely interesting,
+ * verifiable fact is available for that date.
+ * If there is no entry for today, the feature stays hidden.
+ */
+const FUN_FACTS = {
+    "12-14": {
+        date: "December 14, 1960",
+        fact: "Australia and the West Indies made cricket history with the first tied Test match.",
+        comment: "Five days of cricket, and nobody won. That's one way to avoid an argument.",
+        sourceLabel: "Source: Cricket Australia",
+        sourceUrl: "https://www.cricket.com.au/150th-anniversary-test/history"
+    }
+};
+
+function loadFunFact() {
+    const now = easternNow();
+    const monthDay = now.date.slice(5);
+    const fact = FUN_FACTS[monthDay];
+
+    const section = document.getElementById("fun-fact");
+
+    if (!fact) {
+        section.style.display = "none";
+        return;
+    }
+
+    document.getElementById("fun-fact-date").textContent = fact.date;
+    document.getElementById("fun-fact-text").textContent = fact.fact;
+    document.getElementById("fun-fact-comment").textContent = fact.comment;
+
+    const source = document.getElementById("fun-fact-source");
+    source.replaceChildren();
+
+    const link = document.createElement("a");
+    link.href = fact.sourceUrl;
+    link.textContent = fact.sourceLabel;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+
+    source.appendChild(link);
+    section.style.display = "block";
+}
 
 function easternNow() {
     const parts = new Intl.DateTimeFormat("en-US", {
@@ -1626,6 +1751,8 @@ async function loadGames() {
         }
     }
 }
+
+loadFunFact();
 
 loadAccuracy();
 setInterval(loadAccuracy, ACCURACY_REFRESH_INTERVAL);
