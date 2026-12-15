@@ -989,36 +989,20 @@ const ACCURACY_REFRESH_INTERVAL = 300000;
 const DARTS_REFRESH_INTERVAL = 300000;
 const DARTS_CUTOFF_MINUTES = 22 * 60;
 
-/* Friendly welcome message above the Support button. */
+/* Display a randomly selected friendly greeting without tracking visitors. */
 function loadSupportGreeting() {
     const greeting = document.getElementById("support-greeting");
 
-    const firstVisitMessage = "Hey! Glad you stopped by.";
-    const returningMessages = [
-        "Welcome back! Good to see you again.",
-        "Hope you find something interesting in the numbers today.",
-        "Thanks for stopping by TheStatsPage again.",
-        "Glad to have you back. Enjoy the stats!",
-        "If you enjoy TheStatsPage, your support helps keep it going."
+    const messages = [
+        "Glad you stopped by!",
+        "Enjoying the numbers? Thanks for visiting!",
+        "Every bit of support helps keep the stats coming.",
+        "Thanks for being part of TheStatsPage!",
+        "Like what you see? You can help support the project."
     ];
 
-    try {
-        const visitKey = "thestatspage_visited";
-
-        if (localStorage.getItem(visitKey) === "yes") {
-            const randomIndex = Math.floor(
-                Math.random() * returningMessages.length
-            );
-
-            greeting.textContent = returningMessages[randomIndex];
-        } else {
-            greeting.textContent = firstVisitMessage;
-            localStorage.setItem(visitKey, "yes");
-        }
-    } catch (error) {
-        // Still show a welcome message if browser storage is unavailable.
-        greeting.textContent = firstVisitMessage;
-    }
+    const randomIndex = Math.floor(Math.random() * messages.length);
+    greeting.textContent = messages[randomIndex];
 }
 
 /*
