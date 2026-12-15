@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-15T11:00:27.377515+00:00",
+  "generated_at": "2026-12-15T14:00:30.577780+00:00",
   "sections": [
     {
       "sport": "NFL",
@@ -48,10 +48,10 @@
           "kickoff_time": "5:00 PM ET",
           "home_team": "Siena Saints",
           "away_team": "Monmouth Hawks",
-          "home_win_probability": 0.6756,
-          "away_win_probability": 0.3244,
-          "projected_home_score": 81.45912695081012,
-          "projected_away_score": 76.69087304918989,
+          "home_win_probability": 0.7122,
+          "away_win_probability": 0.2878,
+          "projected_home_score": 82.47017274161773,
+          "projected_away_score": 76.57982725838228,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -126,10 +126,10 @@
           "kickoff_time": "7:00 PM ET",
           "home_team": "Pittsburgh Panthers",
           "away_team": "Drexel Dragons",
-          "home_win_probability": 0.896,
-          "away_win_probability": 0.104,
-          "projected_home_score": 77.69805284450707,
-          "projected_away_score": 63.7019471554929,
+          "home_win_probability": 0.8873,
+          "away_win_probability": 0.1127,
+          "projected_home_score": 77.15601985921316,
+          "projected_away_score": 63.74398014078682,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -139,10 +139,10 @@
           "kickoff_time": "7:00 PM ET",
           "home_team": "East Tennessee State Buccaneers",
           "away_team": "Northern Kentucky Norse",
-          "home_win_probability": 0.646,
-          "away_win_probability": 0.354,
-          "projected_home_score": 76.2293680928714,
-          "projected_away_score": 72.32063190712861,
+          "home_win_probability": 0.6265,
+          "away_win_probability": 0.3735,
+          "projected_home_score": 76.13107783019844,
+          "projected_away_score": 72.76892216980154,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -191,10 +191,10 @@
           "kickoff_time": "7:00 PM ET",
           "home_team": "Seton Hall Pirates",
           "away_team": "UNC Greensboro Spartans",
-          "home_win_probability": 0.9548,
-          "away_win_probability": 0.0452,
-          "projected_home_score": 81.4161869626291,
-          "projected_away_score": 61.5838130373709,
+          "home_win_probability": 0.9574,
+          "away_win_probability": 0.0426,
+          "projected_home_score": 82.19029400693243,
+          "projected_away_score": 61.959705993067544,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -206,8 +206,8 @@
           "away_team": "North Carolina Central Eagles",
           "home_win_probability": 0.9881,
           "away_win_probability": 0.0119,
-          "projected_home_score": 87.85990529769823,
-          "projected_away_score": 59.14009470230177,
+          "projected_home_score": 88.34077651193974,
+          "projected_away_score": 59.60922348806028,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -217,10 +217,10 @@
           "kickoff_time": "7:00 PM ET",
           "home_team": "VCU Rams",
           "away_team": "Central Connecticut Blue Devils",
-          "home_win_probability": 0.9612,
-          "away_win_probability": 0.0388,
-          "projected_home_score": 83.18582765511294,
-          "projected_away_score": 62.31417234488705,
+          "home_win_probability": 0.968,
+          "away_win_probability": 0.032,
+          "projected_home_score": 83.78456806222327,
+          "projected_away_score": 61.61543193777673,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -256,10 +256,10 @@
           "kickoff_time": "7:30 PM ET",
           "home_team": "Texas Tech Red Raiders",
           "away_team": "Incarnate Word Cardinals",
-          "home_win_probability": 0.9914,
-          "away_win_probability": 0.0086,
-          "projected_home_score": 85.35913951293742,
-          "projected_away_score": 55.490860487062584,
+          "home_win_probability": 0.9899,
+          "away_win_probability": 0.0101,
+          "projected_home_score": 84.7380638718674,
+          "projected_away_score": 54.961936128132585,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -269,10 +269,10 @@
           "kickoff_time": "7:30 PM ET",
           "home_team": "Central Arkansas Bears",
           "away_team": "East Texas A&M Lions",
-          "home_win_probability": 0.9115,
-          "away_win_probability": 0.0885,
-          "projected_home_score": 84.15425579565293,
-          "projected_away_score": 68.99574420434705,
+          "home_win_probability": 0.9186,
+          "away_win_probability": 0.0814,
+          "projected_home_score": 84.50254983118796,
+          "projected_away_score": 68.74745016881204,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -282,10 +282,10 @@
           "kickoff_time": "7:30 PM ET",
           "home_team": "Mississippi State Bulldogs",
           "away_team": "Mississippi Valley State Delta Devils",
-          "home_win_probability": 0.9958,
-          "away_win_probability": 0.0042,
-          "projected_home_score": 89.35913951293742,
-          "projected_away_score": 59.4908604870626,
+          "home_win_probability": 0.9955,
+          "away_win_probability": 0.0045,
+          "projected_home_score": 87.8091395129374,
+          "projected_away_score": 57.94086048706259,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -295,10 +295,10 @@
           "kickoff_time": "8:00 PM ET",
           "home_team": "Little Rock Trojans",
           "away_team": "Milwaukee Panthers",
-          "home_win_probability": 0.5328,
-          "away_win_probability": 0.4672,
-          "projected_home_score": 76.57645550770533,
-          "projected_away_score": 75.72354449229468,
+          "home_win_probability": 0.5211,
+          "away_win_probability": 0.4789,
+          "projected_home_score": 77.37397054901797,
+          "projected_away_score": 76.82602945098205,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -321,10 +321,10 @@
           "kickoff_time": "8:00 PM ET",
           "home_team": "Tulsa Golden Hurricane",
           "away_team": "Jackson State Tigers",
-          "home_win_probability": 0.9604,
-          "away_win_probability": 0.0396,
-          "projected_home_score": 83.56681666591662,
-          "projected_away_score": 62.83318333408339,
+          "home_win_probability": 0.9607,
+          "away_win_probability": 0.0393,
+          "projected_home_score": 83.61607450942307,
+          "projected_away_score": 62.83392549057692,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -334,10 +334,10 @@
           "kickoff_time": "8:00 PM ET",
           "home_team": "Auburn Tigers",
           "away_team": "Middle Tennessee Blue Raiders",
-          "home_win_probability": 0.9118,
-          "away_win_probability": 0.0882,
-          "projected_home_score": 82.31717330786155,
-          "projected_away_score": 67.13282669213844,
+          "home_win_probability": 0.9122,
+          "away_win_probability": 0.0878,
+          "projected_home_score": 81.18161419456762,
+          "projected_away_score": 65.96838580543239,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -347,10 +347,10 @@
           "kickoff_time": "8:00 PM ET",
           "home_team": "St. Thomas Tommies",
           "away_team": "UC San Diego Tritons",
-          "home_win_probability": 0.6256,
-          "away_win_probability": 0.3744,
-          "projected_home_score": 81.14297167224183,
-          "projected_away_score": 77.80702832775819,
+          "home_win_probability": 0.65,
+          "away_win_probability": 0.35,
+          "projected_home_score": 82.03652298879621,
+          "projected_away_score": 78.0134770112038,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -373,10 +373,10 @@
           "kickoff_time": "8:00 PM ET",
           "home_team": "Saint Louis Billikens",
           "away_team": "Florida A&M Rattlers",
-          "home_win_probability": 0.9828,
-          "away_win_probability": 0.0172,
-          "projected_home_score": 90.8244300230894,
-          "projected_away_score": 64.52556997691059,
+          "home_win_probability": 0.9829,
+          "away_win_probability": 0.0171,
+          "projected_home_score": 90.02368786659585,
+          "projected_away_score": 63.67631213340414,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
@@ -464,10 +464,10 @@
           "kickoff_time": "9:00 PM ET",
           "home_team": "Colorado Buffaloes",
           "away_team": "Cal Poly Mustangs",
-          "home_win_probability": 0.8657,
-          "away_win_probability": 0.1343,
-          "projected_home_score": 82.78010336126354,
-          "projected_away_score": 70.66989663873645,
+          "home_win_probability": 0.8546,
+          "away_win_probability": 0.1454,
+          "projected_home_score": 81.63180932572854,
+          "projected_away_score": 70.11819067427146,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
         },
         {
