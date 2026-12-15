@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -515,17 +516,9 @@ main {
     line-height: 1.6;
 }
 
-/* Support link and friendly greeter */
+/* Support link */
 .support-link {
     margin: 24px auto 0;
-    text-align: center;
-}
-
-.support-greeting {
-    margin: 0 0 10px;
-    color: #64748b;
-    font-size: 13px;
-    line-height: 1.5;
     text-align: center;
 }
 
@@ -771,11 +764,11 @@ footer {
         line-height: 1.55;
     }
 
-   .fun-fact-comment {
-    font-size: 19px;
-    font-weight: 700;
-    line-height: 1.5;
-    color: #334155;
+    .fun-fact-comment {
+        font-size: 19px;
+        font-weight: 700;
+        line-height: 1.5;
+        color: #334155;
     }
 
     .fun-fact-source-inline {
@@ -966,7 +959,6 @@ footer {
     </section>
 
     <div class="support-link">
-        <p class="support-greeting" id="support-greeting"></p>
         <a href="https://www.paypal.com/ncp/payment/ZENY256YQBB7C" target="_blank" rel="noopener noreferrer">🏈 Support TheStatsPage</a>
     </div>
 </main>
@@ -988,22 +980,6 @@ const REFRESH_INTERVAL = 60000;
 const ACCURACY_REFRESH_INTERVAL = 300000;
 const DARTS_REFRESH_INTERVAL = 300000;
 const DARTS_CUTOFF_MINUTES = 22 * 60;
-
-/* Display a randomly selected friendly greeting without tracking visitors. */
-function loadSupportGreeting() {
-    const greeting = document.getElementById("support-greeting");
-
-    const messages = [
-        "Glad you stopped by!",
-        "Enjoying the numbers? Thanks for visiting!",
-        "Every bit of support helps keep the stats coming.",
-        "Thanks for being part of TheStatsPage!",
-        "Like what you see? You can help support the project."
-    ];
-
-    const randomIndex = Math.floor(Math.random() * messages.length);
-    greeting.textContent = messages[randomIndex];
-}
 
 /*
  * Fun Fact data is loaded separately from:
@@ -1938,7 +1914,6 @@ async function loadGames() {
     }
 }
 
-loadSupportGreeting();
 loadFunFact();
 
 loadAccuracy();
