@@ -43,7 +43,18 @@
         {
           "date": "2026-12-16",
           "default": null,
-          "selected": null
+          "selected": {
+            "date": "2026-12-16",
+            "fact": "On December 16, 1905, Wales defeated New Zealand 3–0 in Cardiff, ending the All Blacks' unbeaten run of 27 matches during their famous 1905 tour.",
+            "comment": "Twenty-seven straight wins, followed by one very inconvenient afternoon in Wales.",
+            "sourceLabel": "Welsh Rugby Union",
+            "sourceUrl": "https://www.wru.wales/2020/12/dai-tarw-jones-the-rock-on-which-1905-was-built/",
+            "articleUrl": "https://historyofwales.cymru/en/events/wales-beat-the-all-blacks",
+            "imageUrl": "",
+            "imageAlt": "",
+            "imageCredit": "",
+            "imageSourceUrl": ""
+          }
         },
         {
           "date": "2026-12-17",
