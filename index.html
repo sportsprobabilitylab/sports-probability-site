@@ -515,9 +515,17 @@ main {
     line-height: 1.6;
 }
 
-/* Support link */
+/* Support link and friendly greeter */
 .support-link {
     margin: 24px auto 0;
+    text-align: center;
+}
+
+.support-greeting {
+    margin: 0 0 10px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.5;
     text-align: center;
 }
 
@@ -958,6 +966,7 @@ footer {
     </section>
 
     <div class="support-link">
+        <p class="support-greeting" id="support-greeting"></p>
         <a href="https://www.paypal.com/ncp/payment/ZENY256YQBB7C" target="_blank" rel="noopener noreferrer">🏈 Support TheStatsPage</a>
     </div>
 </main>
@@ -978,6 +987,39 @@ const DAILY_POSTING_HOUR = 6;
 const REFRESH_INTERVAL = 60000;
 const ACCURACY_REFRESH_INTERVAL = 300000;
 const DARTS_REFRESH_INTERVAL = 300000;
+const DARTS_CUTOFF_MINUTES = 22 * 60;
+
+/* Friendly welcome message above the Support button. */
+function loadSupportGreeting() {
+    const greeting = document.getElementById("support-greeting");
+
+    const firstVisitMessage = "Hey! Glad you stopped by.";
+    const returningMessages = [
+        "Welcome back! Good to see you again.",
+        "Hope you find something interesting in the numbers today.",
+        "Thanks for stopping by TheStatsPage again.",
+        "Glad to have you back. Enjoy the stats!",
+        "If you enjoy TheStatsPage, your support helps keep it going."
+    ];
+
+    try {
+        const visitKey = "thestatspage_visited";
+
+        if (localStorage.getItem(visitKey) === "yes") {
+            const randomIndex = Math.floor(
+                Math.random() * returningMessages.length
+            );
+
+            greeting.textContent = returningMessages[randomIndex];
+        } else {
+            greeting.textContent = firstVisitMessage;
+            localStorage.setItem(visitKey, "yes");
+        }
+    } catch (error) {
+        // Still show a welcome message if browser storage is unavailable.
+        greeting.textContent = firstVisitMessage;
+    }
+}
 
 /*
  * Fun Fact data is loaded separately from:
@@ -1772,10 +1814,20 @@ function createDartsMatchCard(match) {
 
 async function loadDartsPredictions() {
     const container = document.getElementById("darts-container");
-
-    // Keep all Darts match probabilities hidden until 3:00 AM Eastern.
     const now = easternNow();
 
+    // Remove today's Darts match cards at 10:00 PM Eastern.
+    if (now.minutes >= DARTS_CUTOFF_MINUTES) {
+        const status = document.createElement("div");
+        status.className = "darts-status";
+        status.textContent =
+            "Today's darts predictions have ended. Please check back tomorrow.";
+
+        container.replaceChildren(status);
+        return;
+    }
+
+    // Keep all Darts match probabilities hidden until 3:00 AM Eastern.
     if (now.minutes < 180) {
         const status = document.createElement("div");
         status.className = "darts-status";
@@ -1901,6 +1953,7 @@ async function loadGames() {
     }
 }
 
+loadSupportGreeting();
 loadFunFact();
 
 loadAccuracy();
