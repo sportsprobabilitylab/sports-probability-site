@@ -59,12 +59,34 @@
         {
           "date": "2026-12-17",
           "default": null,
-          "selected": null
+          "selected": {
+            "date": "2026-12-17",
+            "fact": "On December 17, 1933, the Chicago Bears defeated the New York Giants 23–21 in the first official NFL Championship Game.",
+            "comment": "The NFL's first championship game. Apparently, they decided a close finish was a good way to start a tradition.",
+            "sourceLabel": "Pro Football Hall of Fame",
+            "sourceUrl": "https://www.profootballhof.com/news/1933-nfl-championship-game",
+            "articleUrl": "https://www.pro-football-reference.com/boxscores/193312170chi.htm",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/RedGrangeGoudeycard.jpg",
+            "imageAlt": "A 1933 Goudey Sport Kings football card featuring Chicago Bears halfback Red Grange.",
+            "imageCredit": "Goudey Gum Company, 1933; public domain in the United States because the copyright was not renewed.",
+            "imagePageUrl": "https://commons.wikimedia.org/wiki/File:RedGrangeGoudeycard.jpg"
+          }
         },
         {
           "date": "2026-12-18",
           "default": null,
-          "selected": null
+          "selected": {
+            "date": "2026-12-18",
+            "fact": "On December 18, 2022, Argentina defeated France in the World Cup final, winning 4–2 on penalties after a dramatic 3–3 draw.",
+            "comment": "A 3–3 final, a penalty shootout, and a world championship. Apparently, 90 minutes wasn't enough drama.",
+            "sourceLabel": "FIFA",
+            "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/qatar2022/articles/france-argentina-lionel-messi-kylian-mbappe-fifa-world-cup-qatar-2022",
+            "articleUrl": "https://www.skysports.com/football/argentina-vs-france/463028",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n.jpg",
+            "imageAlt": "Argentina celebrates winning the 2022 FIFA World Cup after defeating France on penalties.",
+            "imageCredit": "Sebas; Creative Commons Attribution 3.0 Unported (CC BY 3.0).",
+            "imagePageUrl": "https://commons.wikimedia.org/wiki/File:Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n.jpg"
+          }
         },
         {
           "date": "2026-12-19",
