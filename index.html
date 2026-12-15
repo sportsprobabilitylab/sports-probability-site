@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -547,91 +546,94 @@ footer {
     text-align: center;
 }
 
-/* Fun Fact: small, quiet feature well below the footer */
+/* Fun Fact: centered image and text, well below the footer */
 .fun-fact {
     display: none;
     width: 100%;
-    max-width: 380px;
-    margin: 100px auto 35px;
+    max-width: 500px;
+    margin: 180px auto 45px;
     padding: 0 16px;
-    text-align: left;
+    text-align: center;
 }
 
 .fun-fact-divider {
     width: 30px;
     height: 1px;
-    margin: 0 0 12px;
+    margin: 0 auto 16px;
     background: #cbd5e1;
+}
+
+/* Centered photograph above the Fun Fact */
+.fun-fact-image-link {
+    display: block;
+    width: 200px;
+    max-width: 100%;
+    margin: 0 auto 10px;
+}
+
+.fun-fact-image {
+    display: block;
+    width: 200px;
+    max-width: 100%;
+    height: 130px;
+    margin: 0 auto;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #e0e5ec;
+}
+
+.fun-fact-image-credit {
+    margin: 0 0 10px;
+    color: #94a3b8;
+    font-size: 10px;
+    line-height: 1.4;
+    text-align: center;
 }
 
 .fun-fact-box {
     width: 100%;
-    padding: 10px 12px;
+    padding: 14px 16px;
     background: #ffffff;
     border: 1px solid #e0e5ec;
     border-radius: 7px;
     box-shadow: 0 1px 3px rgba(20, 36, 58, 0.03);
+    text-align: center;
 }
 
 .fun-fact h2 {
-    margin: 0 0 7px;
+    margin: 0 0 9px;
     color: #64748b;
-    font-size: 10px;
+    font-size: 12px;
     font-weight: bold;
     letter-spacing: 0.8px;
 }
 
 .fun-fact-content {
     margin: 0;
-    text-align: left;
+    text-align: center;
 }
 
 .fun-fact-copy { min-width: 0; }
 
 .fun-fact-text {
-    margin: 0 0 5px;
+    margin: 0 0 7px;
     color: #526176;
-    font-size: 11px;
-    line-height: 1.45;
+    font-size: 16px;
+    line-height: 1.55;
 }
 
 .fun-fact-comment {
     margin: 0;
     color: #64748b;
-    font-size: 10px;
+    font-size: 13px;
     font-style: italic;
-    line-height: 1.4;
-}
-
-.fun-fact-image-link {
-    display: block;
-    width: 140px;
-    max-width: 100%;
-    margin: 9px 0 4px;
-}
-
-.fun-fact-image {
-    display: block;
-    width: 140px;
-    max-width: 100%;
-    height: 90px;
-    object-fit: cover;
-    border-radius: 4px;
-    border: 1px solid #e0e5ec;
-}
-
-.fun-fact-image-credit {
-    margin: 0 0 4px;
-    color: #94a3b8;
-    font-size: 9px;
-    line-height: 1.3;
-    text-align: left;
+    line-height: 1.45;
 }
 
 .fun-fact-source {
-    margin: 0;
-    font-size: 9px;
-    text-align: left;
+    margin: 8px 0 0;
+    font-size: 10px;
+    text-align: center;
 }
 
 .fun-fact-source a {
@@ -722,24 +724,25 @@ footer {
     .darts-record-tracker { font-size: 12px; }
 
     .fun-fact {
-        max-width: 380px;
-        margin-top: 100px;
+        max-width: 500px;
+        margin: 150px auto 35px;
         padding: 0 16px;
     }
 
-    .fun-fact-box { padding: 10px 12px; }
-
     .fun-fact-image-link {
-        width: 140px;
-        margin-top: 9px;
+        width: 180px;
+        margin: 0 auto 10px;
     }
 
     .fun-fact-image {
-        width: 140px;
-        height: 90px;
+        width: 180px;
+        height: 117px;
     }
 
-    .fun-fact-text { font-size: 11px; }
+    .fun-fact-box { padding: 13px 14px; }
+
+    .fun-fact-text { font-size: 15px; }
+    .fun-fact-comment { font-size: 12px; }
 }
 </style>
 </head>
@@ -893,21 +896,11 @@ footer {
     </div>
 </footer>
 
-<!-- TheStatsPage: Small Fun Fact below the footer -->
+<!-- TheStatsPage: Fun Fact below the footer -->
 <section class="fun-fact" id="fun-fact" aria-label="TheStatsPage Fun Fact">
     <div class="fun-fact-divider"></div>
 
-    <div class="fun-fact-box">
-        <h2>TheStatsPage: Fun Fact</h2>
-
-        <div class="fun-fact-content">
-            <div class="fun-fact-copy">
-                <p class="fun-fact-text" id="fun-fact-text"></p>
-                <p class="fun-fact-comment" id="fun-fact-comment"></p>
-            </div>
-        </div>
-    </div>
-
+    <!-- Photograph centered above the Fun Fact -->
     <a
         class="fun-fact-image-link"
         id="fun-fact-image-link"
@@ -924,6 +917,18 @@ footer {
     </a>
 
     <p class="fun-fact-image-credit" id="fun-fact-image-credit"></p>
+
+    <div class="fun-fact-box">
+        <h2>TheStatsPage: Fun Fact</h2>
+
+        <div class="fun-fact-content">
+            <div class="fun-fact-copy">
+                <p class="fun-fact-text" id="fun-fact-text"></p>
+                <p class="fun-fact-comment" id="fun-fact-comment"></p>
+            </div>
+        </div>
+    </div>
+
     <p class="fun-fact-source" id="fun-fact-source"></p>
 </section>
 
