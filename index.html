@@ -635,20 +635,22 @@ footer {
     text-align: center;
 }
 
-.fun-fact-source {
-    width: 100%;
-    max-width: 760px;
-    margin: 12px auto 0;
+/* Small source credit displayed inline at the end of the caption */
+.fun-fact-source-inline {
+    display: inline;
+    margin-left: 5px;
     font-size: 10px;
-    text-align: left;
+    font-weight: normal;
+    font-style: normal;
+    white-space: normal;
 }
 
-.fun-fact-source a {
+.fun-fact-source-inline a {
     color: #64748b;
     text-decoration: underline;
 }
 
-.fun-fact-source a:hover { color: #28643a; }
+.fun-fact-source-inline a:hover { color: #28643a; }
 
 @media (max-width: 1239px) {
     header h1 { font-size: 30px; }
@@ -775,9 +777,8 @@ footer {
         line-height: 1.5;
     }
 
-    .fun-fact-source {
-        padding: 0 2px;
-        margin-top: 10px;
+    .fun-fact-source-inline {
+        font-size: 10px;
     }
 }
 
@@ -961,8 +962,6 @@ footer {
             <p class="fun-fact-text" id="fun-fact-text"></p>
             <p class="fun-fact-comment" id="fun-fact-comment"></p>
         </div>
-
-        <p class="fun-fact-source" id="fun-fact-source"></p>
     </section>
 
     <div class="support-link">
@@ -1071,11 +1070,33 @@ async function loadFunFact() {
             return;
         }
 
-        document.getElementById("fun-fact-text").textContent =
-            fact.fact;
+        const factText = document.getElementById("fun-fact-text");
+        const factComment = document.getElementById("fun-fact-comment");
 
-        document.getElementById("fun-fact-comment").textContent =
-            fact.comment || "";
+        // Reset both caption elements before loading the current entry.
+        factText.textContent = fact.fact;
+        factComment.textContent = fact.comment || "";
+
+        // Add the source link inline at the end of the caption.
+        if (fact.sourceUrl) {
+            const sourceContainer =
+                fact.comment && fact.comment.trim()
+                    ? factComment
+                    : factText;
+
+            const sourceCredit = document.createElement("span");
+            sourceCredit.className = "fun-fact-source-inline";
+
+            const sourceLink = document.createElement("a");
+            sourceLink.href = fact.sourceUrl;
+            sourceLink.textContent = fact.sourceLabel || "Source";
+            sourceLink.target = "_blank";
+            sourceLink.rel = "noopener noreferrer";
+
+            sourceCredit.appendChild(document.createTextNode(" "));
+            sourceCredit.appendChild(sourceLink);
+            sourceContainer.appendChild(sourceCredit);
+        }
 
         const imageLink = document.getElementById("fun-fact-image-link");
         const image = document.getElementById("fun-fact-image");
@@ -1130,22 +1151,6 @@ async function loadFunFact() {
             imageLink.style.display = "none";
             imageCredit.replaceChildren();
             imageCredit.style.display = "none";
-        }
-
-        const source = document.getElementById("fun-fact-source");
-        source.replaceChildren();
-
-        if (fact.sourceUrl) {
-            const link = document.createElement("a");
-            link.href = fact.sourceUrl;
-            link.textContent = fact.sourceLabel || "Source";
-            link.target = "_blank";
-            link.rel = "noopener noreferrer";
-
-            source.appendChild(link);
-            source.style.display = "block";
-        } else {
-            source.style.display = "none";
         }
 
         section.style.display = "block";
