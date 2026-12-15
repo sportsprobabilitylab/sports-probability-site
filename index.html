@@ -635,7 +635,7 @@ footer {
     text-align: center;
 }
 
-/* Small source credit displayed inline at the end of the caption */
+/* Small source credit displayed inline at the end of the fact */
 .fun-fact-source-inline {
     display: inline;
     margin-left: 5px;
@@ -1077,13 +1077,8 @@ async function loadFunFact() {
         factText.textContent = fact.fact;
         factComment.textContent = fact.comment || "";
 
-        // Add the source link inline at the end of the caption.
+        // Always place the source link immediately after the factual statement.
         if (fact.sourceUrl) {
-            const sourceContainer =
-                fact.comment && fact.comment.trim()
-                    ? factComment
-                    : factText;
-
             const sourceCredit = document.createElement("span");
             sourceCredit.className = "fun-fact-source-inline";
 
@@ -1093,9 +1088,9 @@ async function loadFunFact() {
             sourceLink.target = "_blank";
             sourceLink.rel = "noopener noreferrer";
 
-            sourceCredit.appendChild(document.createTextNode(" "));
             sourceCredit.appendChild(sourceLink);
-            sourceContainer.appendChild(sourceCredit);
+            factText.appendChild(document.createTextNode(" "));
+            factText.appendChild(sourceCredit);
         }
 
         const imageLink = document.getElementById("fun-fact-image-link");
