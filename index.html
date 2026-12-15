@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,7 +30,7 @@ body {
 header {
     background: #14243a;
     color: white;
-    padding: 30px 30px;
+    padding: 30px;
 }
 
 .header-inner {
@@ -71,17 +72,9 @@ header .brand-description {
     white-space: nowrap;
 }
 
-.header-games-description {
-    display: none;
-}
-
-.header-spacer {
-    grid-column: 3;
-}
-
-.mobile-games-heading {
-    display: none;
-}
+.header-games-description { display: none; }
+.header-spacer { grid-column: 3; }
+.mobile-games-heading { display: none; }
 
 main {
     max-width: 900px;
@@ -126,9 +119,7 @@ main {
     text-align: center;
 }
 
-.mobile-disclaimer {
-    display: none;
-}
+.mobile-disclaimer { display: none; }
 
 .top-info-row {
     position: relative;
@@ -170,9 +161,7 @@ main {
     font-weight: 600;
 }
 
-.jump-navigation a:hover {
-    text-decoration: underline;
-}
+.jump-navigation a:hover { text-decoration: underline; }
 
 .accuracy-panel {
     display: none;
@@ -242,9 +231,7 @@ main {
     font-weight: bold;
 }
 
-.combined-label {
-    font-size: 10px;
-}
+.combined-label { font-size: 10px; }
 
 .combined-value {
     font-size: 11px;
@@ -286,9 +273,7 @@ main {
     padding: 0 4px 4px;
 }
 
-.sport-section {
-    margin-bottom: 32px;
-}
+.sport-section { margin-bottom: 32px; }
 
 .sport-heading {
     border-bottom: 2px solid #d7dee8;
@@ -346,9 +331,7 @@ main {
     margin-bottom: 13px;
 }
 
-.team {
-    min-width: 0;
-}
+.team { min-width: 0; }
 
 .team-name {
     font-size: 17px;
@@ -377,13 +360,8 @@ main {
     margin-bottom: 13px;
 }
 
-.home-bar {
-    background: #2878c8;
-}
-
-.away-bar {
-    background: #94a3b8;
-}
+.home-bar { background: #2878c8; }
+.away-bar { background: #94a3b8; }
 
 .projected-score {
     color: #526176;
@@ -417,9 +395,7 @@ main {
     text-transform: uppercase;
 }
 
-.coming-soon-message p {
-    margin: 0;
-}
+.coming-soon-message p { margin: 0; }
 
 /* Darts match cards */
 .darts-match-card {
@@ -446,9 +422,7 @@ main {
     color: #526176;
 }
 
-.darts-format {
-    color: #64748b;
-}
+.darts-format { color: #64748b; }
 
 .darts-players {
     display: grid;
@@ -457,9 +431,7 @@ main {
     margin-bottom: 13px;
 }
 
-.darts-player {
-    min-width: 0;
-}
+.darts-player { min-width: 0; }
 
 .darts-player-name {
     margin-bottom: 5px;
@@ -489,13 +461,8 @@ main {
     margin-bottom: 13px;
 }
 
-.darts-first-bar {
-    background: #2878c8;
-}
-
-.darts-second-bar {
-    background: #94a3b8;
-}
+.darts-first-bar { background: #2878c8; }
+.darts-second-bar { background: #94a3b8; }
 
 .darts-match-details {
     display: flex;
@@ -511,9 +478,7 @@ main {
     color: #172033;
 }
 
-.darts-averages {
-    color: #64748b;
-}
+.darts-averages { color: #64748b; }
 
 .darts-status {
     background: white;
@@ -523,7 +488,7 @@ main {
     text-align: center;
 }
 
-/* Unified styling for all availability and Coming Soon messages */
+/* Unified availability messages */
 .empty-message,
 .coming-soon-message,
 .darts-status {
@@ -541,9 +506,7 @@ main {
     color: #64748b;
 }
 
-#games-container > .empty-message {
-    font-weight: normal;
-}
+#games-container > .empty-message { font-weight: normal; }
 
 .coming-soon-message p {
     font-family: Arial, Helvetica, sans-serif;
@@ -584,39 +547,38 @@ footer {
     text-align: center;
 }
 
-/* TheStatsPage: Fun Fact — left-aligned box with larger image below */
+/* Fun Fact: small, quiet feature well below the footer */
 .fun-fact {
     display: none;
     width: 100%;
-    max-width: 900px;
-    margin: 12px auto 30px;
-    padding: 22px 16px 0;
+    max-width: 380px;
+    margin: 100px auto 35px;
+    padding: 0 16px;
     text-align: left;
 }
 
 .fun-fact-divider {
-    width: 54px;
+    width: 30px;
     height: 1px;
-    margin: 0 0 18px;
+    margin: 0 0 12px;
     background: #cbd5e1;
 }
 
 .fun-fact-box {
     width: 100%;
-    max-width: 560px;
-    padding: 16px 18px;
+    padding: 10px 12px;
     background: #ffffff;
     border: 1px solid #e0e5ec;
-    border-radius: 9px;
-    box-shadow: 0 2px 5px rgba(20, 36, 58, 0.04);
+    border-radius: 7px;
+    box-shadow: 0 1px 3px rgba(20, 36, 58, 0.03);
 }
 
 .fun-fact h2 {
-    margin: 0 0 12px;
-    color: #526176;
-    font-size: 13px;
+    margin: 0 0 7px;
+    color: #64748b;
+    font-size: 10px;
     font-weight: bold;
-    letter-spacing: 1.2px;
+    letter-spacing: 0.8px;
 }
 
 .fun-fact-content {
@@ -624,53 +586,51 @@ footer {
     text-align: left;
 }
 
-.fun-fact-copy {
-    min-width: 0;
-}
+.fun-fact-copy { min-width: 0; }
 
 .fun-fact-text {
-    margin: 0 0 7px;
-    color: #172033;
-    font-size: 14px;
-    line-height: 1.6;
+    margin: 0 0 5px;
+    color: #526176;
+    font-size: 11px;
+    line-height: 1.45;
 }
 
 .fun-fact-comment {
     margin: 0;
-    color: #526176;
-    font-size: 12px;
+    color: #64748b;
+    font-size: 10px;
     font-style: italic;
-    line-height: 1.5;
+    line-height: 1.4;
 }
 
 .fun-fact-image-link {
     display: block;
-    width: 280px;
+    width: 140px;
     max-width: 100%;
-    margin: 14px 0 7px;
+    margin: 9px 0 4px;
 }
 
 .fun-fact-image {
     display: block;
-    width: 280px;
+    width: 140px;
     max-width: 100%;
-    height: 180px;
+    height: 90px;
     object-fit: cover;
-    border-radius: 6px;
+    border-radius: 4px;
     border: 1px solid #e0e5ec;
 }
 
 .fun-fact-image-credit {
-    margin: 0 0 7px;
-    color: #64748b;
-    font-size: 10px;
-    line-height: 1.4;
+    margin: 0 0 4px;
+    color: #94a3b8;
+    font-size: 9px;
+    line-height: 1.3;
     text-align: left;
 }
 
 .fun-fact-source {
     margin: 0;
-    font-size: 11px;
+    font-size: 9px;
     text-align: left;
 }
 
@@ -679,18 +639,11 @@ footer {
     text-decoration: underline;
 }
 
-.fun-fact-source a:hover {
-    color: #28643a;
-}
+.fun-fact-source a:hover { color: #28643a; }
 
 @media (max-width: 1239px) {
-    header h1 {
-        font-size: 30px;
-    }
-
-    .header-games-title {
-        font-size: 38px;
-    }
+    header h1 { font-size: 30px; }
+    .header-games-title { font-size: 38px; }
 
     .top-info-row {
         display: flex;
@@ -704,32 +657,20 @@ footer {
         text-align: center;
     }
 
-    .game-card {
-        padding: 15px;
-    }
-
-    .team-name {
-        font-size: 15px;
-    }
-
-    .probability {
-        font-size: 21px;
-    }
+    .game-card { padding: 15px; }
+    .team-name { font-size: 15px; }
+    .probability { font-size: 21px; }
 }
 
 @media (max-width: 600px) {
-    header {
-        padding: 24px 12px;
-    }
+    header { padding: 24px 12px; }
 
     .header-inner {
         display: block;
         text-align: center;
     }
 
-    .header-brand {
-        text-align: center;
-    }
+    .header-brand { text-align: center; }
 
     header h1 {
         font-size: 27px;
@@ -765,9 +706,7 @@ footer {
         letter-spacing: -0.5px;
     }
 
-    .desktop-disclaimer {
-        display: none;
-    }
+    .desktop-disclaimer { display: none; }
 
     .mobile-disclaimer {
         display: block;
@@ -777,47 +716,30 @@ footer {
         line-height: 1.4;
     }
 
-    .darts-match-card {
-        padding: 15px;
-    }
-
-    .darts-player-name {
-        font-size: 14px;
-    }
-
-    .darts-player-probability {
-        font-size: 21px;
-    }
-
-    .darts-record-tracker {
-        font-size: 12px;
-    }
+    .darts-match-card { padding: 15px; }
+    .darts-player-name { font-size: 14px; }
+    .darts-player-probability { font-size: 21px; }
+    .darts-record-tracker { font-size: 12px; }
 
     .fun-fact {
-        margin-top: 8px;
-        padding: 20px 16px 0;
+        max-width: 380px;
+        margin-top: 100px;
+        padding: 0 16px;
     }
 
-    .fun-fact-box {
-        max-width: 100%;
-        padding: 14px;
-    }
+    .fun-fact-box { padding: 10px 12px; }
 
     .fun-fact-image-link {
-        width: 100%;
-        max-width: 280px;
-        margin-top: 12px;
+        width: 140px;
+        margin-top: 9px;
     }
 
     .fun-fact-image {
-        width: 100%;
-        max-width: 280px;
-        height: 180px;
+        width: 140px;
+        height: 90px;
     }
 
-    .fun-fact-text {
-        font-size: 13px;
-    }
+    .fun-fact-text { font-size: 11px; }
 }
 </style>
 </head>
@@ -831,9 +753,7 @@ footer {
         </div>
 
         <h2 class="header-games-title">Today's Games</h2>
-
         <p class="header-games-description">Data-driven game analysis</p>
-
         <div class="header-spacer"></div>
     </div>
 </header>
@@ -965,7 +885,7 @@ footer {
 </main>
 
 <footer>
-<strong>thestatspage.contact@gmail.com</strong>
+    <strong>thestatspage.contact@gmail.com</strong>
     <div style="margin-top: 10px; font-size: 12px; color: #64748b;">
         TheStatsPage℠
         <br>
@@ -973,7 +893,7 @@ footer {
     </div>
 </footer>
 
-<!-- TheStatsPage: Fun Fact — left-aligned box with image underneath -->
+<!-- TheStatsPage: Small Fun Fact below the footer -->
 <section class="fun-fact" id="fun-fact" aria-label="TheStatsPage Fun Fact">
     <div class="fun-fact-divider"></div>
 
@@ -1043,10 +963,7 @@ async function loadFunFact() {
 
         const data = await response.json();
 
-        if (
-            !data ||
-            !Array.isArray(data.weeks)
-        ) {
+        if (!data || !Array.isArray(data.weeks)) {
             throw new Error("Fun Fact data has an invalid structure.");
         }
 
@@ -1353,7 +1270,6 @@ async function loadAccuracy() {
 }
 
 /* Darts win-loss and accuracy tracker */
-
 async function loadDartsAccuracy() {
     const tracker = document.getElementById("darts-record-tracker");
 
@@ -1425,8 +1341,10 @@ function gameHasNotStarted(game, now) {
 }
 
 function formatWinProbability(probability) {
-    if (probability.toFixed(1) === "100.0" ||
-        probability.toFixed(1) === "0.0") {
+    if (
+        probability.toFixed(1) === "100.0" ||
+        probability.toFixed(1) === "0.0"
+    ) {
         return probability.toFixed(2) + "%";
     }
 
@@ -1613,7 +1531,6 @@ function displayGames() {
 }
 
 /* Darts predictions */
-
 function formatDartsDate(dateString) {
     if (!dateString) return "Date not available";
 
@@ -1684,8 +1601,7 @@ function createDartsMatchCard(match) {
 
     const tournament = document.createElement("span");
     tournament.className = "darts-tournament";
-    tournament.textContent =
-        match.tournament || "PDC Darts";
+    tournament.textContent = match.tournament || "PDC Darts";
 
     const details = document.createElement("span");
     details.className = "darts-format";
