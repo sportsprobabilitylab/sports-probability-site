@@ -91,12 +91,34 @@
         {
           "date": "2026-12-19",
           "default": null,
-          "selected": null
+          "selected": {
+            "date": "2026-12-19",
+            "fact": "On December 19, 1917, the NHL played its first games: the Montreal Canadiens defeated the Ottawa Senators 7–4, while the Montreal Wanderers defeated the Toronto Arenas 10–9.",
+            "comment": "The NHL opened with two games and 29 goals. Apparently, defense was still a work in progress.",
+            "sourceLabel": "NHL.com",
+            "sourceUrl": "https://www.nhl.com/news/first-nhl-games-remembered-99-years-later-284802546",
+            "articleUrl": "https://www.nhl.com/news/first-nhl-games-remembered-99-years-later-284802546",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Toronto_Arenas.jpg",
+            "imageAlt": "Historical 1917–18 Toronto Arenas championship team portrait collage.",
+            "imageCredit": "Photographer unknown; public domain in Canada and the United States. Original source: Angus Carroll's Blog.",
+            "imagePageUrl": "https://commons.wikimedia.org/wiki/File:Toronto_Arenas.jpg"
+          }
         },
         {
           "date": "2026-12-20",
           "default": null,
-          "selected": null
+          "selected": {
+            "date": "2026-12-20",
+            "fact": "On December 20, 1921, Commissioner Kenesaw Mountain Landis cast the deciding vote to return the World Series to a best-of-seven format, replacing the best-of-nine format used in 1919, 1920 and 1921.",
+            "comment": "One vote changed baseball's biggest event for generations. That's a pretty productive meeting.",
+            "sourceLabel": "Society for American Baseball Research",
+            "sourceUrl": "https://sabr.org/bioproj/person/Kenesaw-Landis/",
+            "articleUrl": "https://sabr.org/journal/article/1921-winter-meetings-first-with-landis/",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/1921_New_York_Yankees.jpg",
+            "imageAlt": "The 1921 New York Yankees wearing team sweaters at the Polo Grounds.",
+            "imageCredit": "Daily News staff, photographer unidentified; public domain according to Wikimedia Commons. Original source: Heritage Auctions.",
+            "imagePageUrl": "https://commons.wikimedia.org/wiki/File:1921_New_York_Yankees.jpg"
+          }
         }
       ]
     },
