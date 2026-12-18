@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-18T14:33:25.239922+00:00",
+  "generated_at": "2026-12-18T14:41:07.824036+00:00",
   "sections": [
     {
       "sport": "NFL",
@@ -21,9 +21,9 @@
           "projected_away_score": 27.351923301538967,
           "model_version": "CFB V1",
           "home_school": "Florida Atlantic",
-          "home_nickname": null,
+          "home_nickname": "Owls",
           "away_school": "UConn",
-          "away_nickname": null,
+          "away_nickname": "Huskies",
           "home_team": "Florida Atlantic",
           "away_team": "UConn"
         },
@@ -38,9 +38,9 @@
           "projected_away_score": 13.836947153426433,
           "model_version": "CFB V1",
           "home_school": "Alabama",
-          "home_nickname": null,
+          "home_nickname": "Crimson Tide",
           "away_school": "Cincinnati",
-          "away_nickname": null,
+          "away_nickname": "Bearcats",
           "home_team": "Alabama",
           "away_team": "Cincinnati"
         },
@@ -55,9 +55,9 @@
           "projected_away_score": 21.907157515556456,
           "model_version": "CFB V1",
           "home_school": "Indiana",
-          "home_nickname": null,
+          "home_nickname": "Hoosiers",
           "away_school": "BYU",
-          "away_nickname": null,
+          "away_nickname": "Cougars",
           "home_team": "Indiana",
           "away_team": "BYU"
         }
@@ -76,12 +76,12 @@
           "projected_home_score": 73.94942916853796,
           "projected_away_score": 70.80057083146204,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "UIC Flames",
-          "home_nickname": null,
-          "away_school": "Charlotte 49ers",
-          "away_nickname": null,
-          "home_team": "UIC Flames",
-          "away_team": "Charlotte 49ers"
+          "home_school": "UIC",
+          "home_nickname": "Flames",
+          "away_school": "Charlotte",
+          "away_nickname": "49ers",
+          "home_team": "UIC",
+          "away_team": "Charlotte"
         },
         {
           "game_id": "401911235",
@@ -93,12 +93,12 @@
           "projected_home_score": 76.49162657094806,
           "projected_away_score": 75.05837342905195,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Florida Atlantic Owls",
-          "home_nickname": null,
-          "away_school": "Loyola Chicago Ramblers",
-          "away_nickname": null,
-          "home_team": "Florida Atlantic Owls",
-          "away_team": "Loyola Chicago Ramblers"
+          "home_school": "Florida Atlantic",
+          "home_nickname": "Owls",
+          "away_school": "Loyola Chicago",
+          "away_nickname": "Ramblers",
+          "home_team": "Florida Atlantic",
+          "away_team": "Loyola Chicago"
         },
         {
           "game_id": "401911463",
@@ -110,12 +110,12 @@
           "projected_home_score": 79.17316510034222,
           "projected_away_score": 73.92683489965778,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Nevada Wolf Pack",
-          "home_nickname": null,
-          "away_school": "Colorado State Rams",
-          "away_nickname": null,
-          "home_team": "Nevada Wolf Pack",
-          "away_team": "Colorado State Rams"
+          "home_school": "Nevada",
+          "home_nickname": "Wolf Pack",
+          "away_school": "Colorado State",
+          "away_nickname": "Rams",
+          "home_team": "Nevada",
+          "away_team": "Colorado State"
         },
         {
           "game_id": "401921828",
@@ -127,12 +127,12 @@
           "projected_home_score": 90.4341395129374,
           "projected_away_score": 60.56586048706259,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Vanderbilt Commodores",
-          "home_nickname": null,
-          "away_school": "Southern Indiana Screaming Eagles",
-          "away_nickname": null,
-          "home_team": "Vanderbilt Commodores",
-          "away_team": "Southern Indiana Screaming Eagles"
+          "home_school": "Vanderbilt",
+          "home_nickname": "Commodores",
+          "away_school": "Southern Indiana",
+          "away_nickname": "Screaming Eagles",
+          "home_team": "Vanderbilt",
+          "away_team": "Southern Indiana"
         },
         {
           "game_id": "401916294",
@@ -144,12 +144,12 @@
           "projected_home_score": 80.97777521691523,
           "projected_away_score": 72.07222478308478,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Indiana Hoosiers",
-          "home_nickname": null,
-          "away_school": "Missouri Tigers",
-          "away_nickname": null,
-          "home_team": "Indiana Hoosiers",
-          "away_team": "Missouri Tigers"
+          "home_school": "Indiana",
+          "home_nickname": "Hoosiers",
+          "away_school": "Missouri",
+          "away_nickname": "Tigers",
+          "home_team": "Indiana",
+          "away_team": "Missouri"
         },
         {
           "game_id": "401911353",
@@ -161,12 +161,12 @@
           "projected_home_score": 83.37826053386141,
           "projected_away_score": 69.9217394661386,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Florida Gators",
-          "home_nickname": null,
-          "away_school": "Grand Canyon Lopes",
-          "away_nickname": null,
-          "home_team": "Florida Gators",
-          "away_team": "Grand Canyon Lopes"
+          "home_school": "Florida",
+          "home_nickname": "Gators",
+          "away_school": "Grand Canyon",
+          "away_nickname": "Lopes",
+          "home_team": "Florida",
+          "away_team": "Grand Canyon"
         },
         {
           "game_id": "401926837",
@@ -178,12 +178,12 @@
           "projected_home_score": 70.76079933724583,
           "projected_away_score": 60.93920066275416,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Stony Brook Seawolves",
-          "home_nickname": null,
-          "away_school": "New Haven Chargers",
-          "away_nickname": null,
-          "home_team": "Stony Brook Seawolves",
-          "away_team": "New Haven Chargers"
+          "home_school": "Stony Brook",
+          "home_nickname": "Seawolves",
+          "away_school": "New Haven",
+          "away_nickname": "Chargers",
+          "home_team": "Stony Brook",
+          "away_team": "New Haven"
         },
         {
           "game_id": "401911284",
@@ -195,12 +195,12 @@
           "projected_home_score": 74.26177399131153,
           "projected_away_score": 72.63822600868845,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Niagara Purple Eagles",
-          "home_nickname": null,
-          "away_school": "Binghamton Bearcats",
-          "away_nickname": null,
-          "home_team": "Niagara Purple Eagles",
-          "away_team": "Binghamton Bearcats"
+          "home_school": "Niagara",
+          "home_nickname": "Purple Eagles",
+          "away_school": "Binghamton",
+          "away_nickname": "Bearcats",
+          "home_team": "Niagara",
+          "away_team": "Binghamton"
         },
         {
           "game_id": "401929388",
@@ -212,12 +212,12 @@
           "projected_home_score": 82.22238958621396,
           "projected_away_score": 78.47761041378602,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "South Dakota State Jackrabbits",
-          "home_nickname": null,
-          "away_school": "Eastern Kentucky Colonels",
-          "away_nickname": null,
-          "home_team": "South Dakota State Jackrabbits",
-          "away_team": "Eastern Kentucky Colonels"
+          "home_school": "South Dakota State",
+          "home_nickname": "Jackrabbits",
+          "away_school": "Eastern Kentucky",
+          "away_nickname": "Colonels",
+          "home_team": "South Dakota State",
+          "away_team": "Eastern Kentucky"
         },
         {
           "game_id": "401926150",
@@ -229,12 +229,12 @@
           "projected_home_score": 76.15951965012715,
           "projected_away_score": 68.54048034987284,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Valparaiso Beacons",
-          "home_nickname": null,
-          "away_school": "SIU Edwardsville Cougars",
-          "away_nickname": null,
-          "home_team": "Valparaiso Beacons",
-          "away_team": "SIU Edwardsville Cougars"
+          "home_school": "Valparaiso",
+          "home_nickname": "Beacons",
+          "away_school": "SIU Edwardsville",
+          "away_nickname": "Cougars",
+          "home_team": "Valparaiso",
+          "away_team": "SIU Edwardsville"
         },
         {
           "game_id": "401925777",
@@ -246,12 +246,12 @@
           "projected_home_score": 74.24133750684099,
           "projected_away_score": 67.208662493159,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Davidson Wildcats",
-          "home_nickname": null,
-          "away_school": "Drake Bulldogs",
-          "away_nickname": null,
-          "home_team": "Davidson Wildcats",
-          "away_team": "Drake Bulldogs"
+          "home_school": "Davidson",
+          "home_nickname": "Wildcats",
+          "away_school": "Drake",
+          "away_nickname": "Bulldogs",
+          "home_team": "Davidson",
+          "away_team": "Drake"
         },
         {
           "game_id": "401920562",
@@ -263,12 +263,12 @@
           "projected_home_score": 81.02403687479618,
           "projected_away_score": 75.62596312520382,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Charleston Cougars",
-          "home_nickname": null,
-          "away_school": "Northern Colorado Bears",
-          "away_nickname": null,
-          "home_team": "Charleston Cougars",
-          "away_team": "Northern Colorado Bears"
+          "home_school": "Charleston",
+          "home_nickname": "Cougars",
+          "away_school": "Northern Colorado",
+          "away_nickname": "Bears",
+          "home_team": "Charleston",
+          "away_team": "Northern Colorado"
         },
         {
           "game_id": "401919790",
@@ -280,12 +280,12 @@
           "projected_home_score": 69.17411468596988,
           "projected_away_score": 62.475885314030116,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Saint Peter's Peacocks",
-          "home_nickname": null,
-          "away_school": "Le Moyne Dolphins",
-          "away_nickname": null,
-          "home_team": "Saint Peter's Peacocks",
-          "away_team": "Le Moyne Dolphins"
+          "home_school": "Saint Peter's",
+          "home_nickname": "Peacocks",
+          "away_school": "Le Moyne",
+          "away_nickname": "Dolphins",
+          "home_team": "Saint Peter's",
+          "away_team": "Le Moyne"
         },
         {
           "game_id": "401919765",
@@ -297,12 +297,12 @@
           "projected_home_score": 71.40478678272002,
           "projected_away_score": 71.04521321727997,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Fairleigh Dickinson Knights",
-          "home_nickname": null,
-          "away_school": "Loyola Maryland Greyhounds",
-          "away_nickname": null,
-          "home_team": "Fairleigh Dickinson Knights",
-          "away_team": "Loyola Maryland Greyhounds"
+          "home_school": "Fairleigh Dickinson",
+          "home_nickname": "Knights",
+          "away_school": "Loyola Maryland",
+          "away_nickname": "Greyhounds",
+          "home_team": "Fairleigh Dickinson",
+          "away_team": "Loyola Maryland"
         },
         {
           "game_id": "401918984",
@@ -314,12 +314,12 @@
           "projected_home_score": 74.89152897555208,
           "projected_away_score": 73.15847102444793,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Campbell Fighting Camels",
-          "home_nickname": null,
-          "away_school": "East Carolina Pirates",
-          "away_nickname": null,
-          "home_team": "Campbell Fighting Camels",
-          "away_team": "East Carolina Pirates"
+          "home_school": "Campbell",
+          "home_nickname": "Fighting Camels",
+          "away_school": "East Carolina",
+          "away_nickname": "Pirates",
+          "home_team": "Campbell",
+          "away_team": "East Carolina"
         },
         {
           "game_id": "401911246",
@@ -331,12 +331,12 @@
           "projected_home_score": 80.45996974242094,
           "projected_away_score": 78.24003025757905,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Richmond Spiders",
-          "home_nickname": null,
-          "away_school": "William & Mary Tribe",
-          "away_nickname": null,
-          "home_team": "Richmond Spiders",
-          "away_team": "William & Mary Tribe"
+          "home_school": "Richmond",
+          "home_nickname": "Spiders",
+          "away_school": "William & Mary",
+          "away_nickname": "Tribe",
+          "home_team": "Richmond",
+          "away_team": "William & Mary"
         },
         {
           "game_id": "401909714",
@@ -348,12 +348,12 @@
           "projected_home_score": 84.4083541380374,
           "projected_away_score": 66.3416458619626,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Pittsburgh Panthers",
-          "home_nickname": null,
-          "away_school": "Georgia State Panthers",
-          "away_nickname": null,
-          "home_team": "Pittsburgh Panthers",
-          "away_team": "Georgia State Panthers"
+          "home_school": "Pittsburgh",
+          "home_nickname": "Panthers",
+          "away_school": "Georgia State",
+          "away_nickname": "Panthers",
+          "home_team": "Pittsburgh",
+          "away_team": "Georgia State"
         },
         {
           "game_id": "401919037",
@@ -365,12 +365,12 @@
           "projected_home_score": 86.437962668991,
           "projected_away_score": 63.062037331008995,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Wichita State Shockers",
-          "home_nickname": null,
-          "away_school": "South Carolina State Bulldogs",
-          "away_nickname": null,
-          "home_team": "Wichita State Shockers",
-          "away_team": "South Carolina State Bulldogs"
+          "home_school": "Wichita State",
+          "home_nickname": "Shockers",
+          "away_school": "South Carolina State",
+          "away_nickname": "Bulldogs",
+          "home_team": "Wichita State",
+          "away_team": "South Carolina State"
         },
         {
           "game_id": "401919012",
@@ -382,12 +382,12 @@
           "projected_home_score": 86.82769056465403,
           "projected_away_score": 57.27230943534599,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Tulane Green Wave",
-          "home_nickname": null,
-          "away_school": "Mississippi Valley State Delta Devils",
-          "away_nickname": null,
-          "home_team": "Tulane Green Wave",
-          "away_team": "Mississippi Valley State Delta Devils"
+          "home_school": "Tulane",
+          "home_nickname": "Green Wave",
+          "away_school": "Mississippi Valley State",
+          "away_nickname": "Delta Devils",
+          "home_team": "Tulane",
+          "away_team": "Mississippi Valley State"
         },
         {
           "game_id": "401920419",
@@ -399,12 +399,12 @@
           "projected_home_score": 77.71654625613833,
           "projected_away_score": 76.78345374386167,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "High Point Panthers",
-          "home_nickname": null,
-          "away_school": "LSU Tigers",
-          "away_nickname": null,
-          "home_team": "High Point Panthers",
-          "away_team": "LSU Tigers"
+          "home_school": "High Point",
+          "home_nickname": "Panthers",
+          "away_school": "LSU",
+          "away_nickname": "Tigers",
+          "home_team": "High Point",
+          "away_team": "LSU"
         },
         {
           "game_id": "401925946",
@@ -416,12 +416,12 @@
           "projected_home_score": 79.63297816297448,
           "projected_away_score": 76.01702183702552,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Utah Tech Trailblazers",
-          "home_nickname": null,
-          "away_school": "UC Riverside Highlanders",
-          "away_nickname": null,
-          "home_team": "Utah Tech Trailblazers",
-          "away_team": "UC Riverside Highlanders"
+          "home_school": "Utah Tech",
+          "home_nickname": "Trailblazers",
+          "away_school": "UC Riverside",
+          "away_nickname": "Highlanders",
+          "home_team": "Utah Tech",
+          "away_team": "UC Riverside"
         },
         {
           "game_id": "401922515",
@@ -433,12 +433,12 @@
           "projected_home_score": 78.39632438412241,
           "projected_away_score": 77.80367561587758,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Northern Iowa Panthers",
-          "home_nickname": null,
-          "away_school": "Southern Illinois Salukis",
-          "away_nickname": null,
-          "home_team": "Northern Iowa Panthers",
-          "away_team": "Southern Illinois Salukis"
+          "home_school": "Northern Iowa",
+          "home_nickname": "Panthers",
+          "away_school": "Southern Illinois",
+          "away_nickname": "Salukis",
+          "home_team": "Northern Iowa",
+          "away_team": "Southern Illinois"
         },
         {
           "game_id": "401922514",
@@ -450,12 +450,12 @@
           "projected_home_score": 68.51949688090811,
           "projected_away_score": 62.68050311909188,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Belmont Bruins",
-          "home_nickname": null,
-          "away_school": "Bradley Braves",
-          "away_nickname": null,
-          "home_team": "Belmont Bruins",
-          "away_team": "Bradley Braves"
+          "home_school": "Belmont",
+          "home_nickname": "Bruins",
+          "away_school": "Bradley",
+          "away_nickname": "Braves",
+          "home_team": "Belmont",
+          "away_team": "Bradley"
         },
         {
           "game_id": "401909804",
@@ -467,12 +467,12 @@
           "projected_home_score": 85.09711924770156,
           "projected_away_score": 71.15288075229844,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Kansas State Wildcats",
-          "home_nickname": null,
-          "away_school": "Little Rock Trojans",
-          "away_nickname": null,
-          "home_team": "Kansas State Wildcats",
-          "away_team": "Little Rock Trojans"
+          "home_school": "Kansas State",
+          "home_nickname": "Wildcats",
+          "away_school": "Little Rock",
+          "away_nickname": "Trojans",
+          "home_team": "Kansas State",
+          "away_team": "Little Rock"
         },
         {
           "game_id": "401911342",
@@ -484,12 +484,12 @@
           "projected_home_score": 77.17130496941951,
           "projected_away_score": 73.32869503058049,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Air Force Falcons",
-          "home_nickname": null,
-          "away_school": "Alabama State Hornets",
-          "away_nickname": null,
-          "home_team": "Air Force Falcons",
-          "away_team": "Alabama State Hornets"
+          "home_school": "Air Force",
+          "home_nickname": "Falcons",
+          "away_school": "Alabama State",
+          "away_nickname": "Hornets",
+          "home_team": "Air Force",
+          "away_team": "Alabama State"
         },
         {
           "game_id": "401925952",
@@ -501,12 +501,12 @@
           "projected_home_score": 81.1765186506862,
           "projected_away_score": 69.1234813493138,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "UC Santa Barbara Gauchos",
-          "home_nickname": null,
-          "away_school": "Weber State Wildcats",
-          "away_nickname": null,
-          "home_team": "UC Santa Barbara Gauchos",
-          "away_team": "Weber State Wildcats"
+          "home_school": "UC Santa Barbara",
+          "home_nickname": "Gauchos",
+          "away_school": "Weber State",
+          "away_nickname": "Wildcats",
+          "home_team": "UC Santa Barbara",
+          "away_team": "Weber State"
         },
         {
           "game_id": "401922035",
@@ -518,12 +518,12 @@
           "projected_home_score": 74.33516747461637,
           "projected_away_score": 69.81483252538361,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Montana Grizzlies",
-          "home_nickname": null,
-          "away_school": "Pepperdine Waves",
-          "away_nickname": null,
-          "home_team": "Montana Grizzlies",
-          "away_team": "Pepperdine Waves"
+          "home_school": "Montana",
+          "home_nickname": "Grizzlies",
+          "away_school": "Pepperdine",
+          "away_nickname": "Waves",
+          "home_team": "Montana",
+          "away_team": "Pepperdine"
         },
         {
           "game_id": "401909780",
@@ -535,12 +535,12 @@
           "projected_home_score": 78.8626525581846,
           "projected_away_score": 58.6873474418154,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Iowa State Cyclones",
-          "home_nickname": null,
-          "away_school": "Missouri State Bears",
-          "away_nickname": null,
-          "home_team": "Iowa State Cyclones",
-          "away_team": "Missouri State Bears"
+          "home_school": "Iowa State",
+          "home_nickname": "Cyclones",
+          "away_school": "Missouri State",
+          "away_nickname": "Bears",
+          "home_team": "Iowa State",
+          "away_team": "Missouri State"
         },
         {
           "game_id": "401929626",
@@ -552,12 +552,12 @@
           "projected_home_score": 79.56630512104324,
           "projected_away_score": 75.43369487895676,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "New Mexico Lobos",
-          "home_nickname": null,
-          "away_school": "UC Irvine Anteaters",
-          "away_nickname": null,
-          "home_team": "New Mexico Lobos",
-          "away_team": "UC Irvine Anteaters"
+          "home_school": "New Mexico",
+          "home_nickname": "Lobos",
+          "away_school": "UC Irvine",
+          "away_nickname": "Anteaters",
+          "home_team": "New Mexico",
+          "away_team": "UC Irvine"
         },
         {
           "game_id": "401917577",
@@ -569,12 +569,12 @@
           "projected_home_score": 84.60209999984959,
           "projected_away_score": 62.44790000015042,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Saint Mary's Gaels",
-          "home_nickname": null,
-          "away_school": "Iona Gaels",
-          "away_nickname": null,
-          "home_team": "Saint Mary's Gaels",
-          "away_team": "Iona Gaels"
+          "home_school": "Saint Mary's",
+          "home_nickname": "Gaels",
+          "away_school": "Iona",
+          "away_nickname": "Gaels",
+          "home_team": "Saint Mary's",
+          "away_team": "Iona"
         },
         {
           "game_id": "401911477",
@@ -586,12 +586,12 @@
           "projected_home_score": 79.31236984554145,
           "projected_away_score": 68.28763015445854,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Stanford Cardinal",
-          "home_nickname": null,
-          "away_school": "San Jos\u00e9 State Spartans",
-          "away_nickname": null,
-          "home_team": "Stanford Cardinal",
-          "away_team": "San Jos\u00e9 State Spartans"
+          "home_school": "Stanford",
+          "home_nickname": "Cardinal",
+          "away_school": "San Jos\u00e9 State",
+          "away_nickname": "Spartans",
+          "home_team": "Stanford",
+          "away_team": "San Jos\u00e9 State"
         },
         {
           "game_id": "401917578",
@@ -603,507 +603,16 @@
           "projected_home_score": 78.49425467660336,
           "projected_away_score": 68.55574532339665,
           "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
-          "home_school": "Pacific Tigers",
-          "home_nickname": null,
-          "away_school": "Southern Jaguars",
-          "away_nickname": null,
-          "home_team": "Pacific Tigers",
-          "away_team": "Southern Jaguars"
+          "home_school": "Pacific",
+          "home_nickname": "Tigers",
+          "away_school": "Southern",
+          "away_nickname": "Jaguars",
+          "home_team": "Pacific",
+          "away_team": "Southern"
         }
       ]
     }
   ],
   "total_games": 35,
-  "team_name_issues": [
-    {
-      "game_id": "401874405",
-      "sport": "College Football",
-      "side": "home",
-      "source_name": "Florida Atlantic",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401874405",
-      "sport": "College Football",
-      "side": "away",
-      "source_name": "UConn",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401874406",
-      "sport": "College Football",
-      "side": "home",
-      "source_name": "Alabama",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401874406",
-      "sport": "College Football",
-      "side": "away",
-      "source_name": "Cincinnati",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401874295",
-      "sport": "College Football",
-      "side": "home",
-      "source_name": "BYU",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401874295",
-      "sport": "College Football",
-      "side": "away",
-      "source_name": "Indiana",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401925825",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "UIC Flames",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401925825",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Charlotte 49ers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911235",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Loyola Chicago Ramblers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911235",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Florida Atlantic Owls",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911463",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Nevada Wolf Pack",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911463",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Colorado State Rams",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401921828",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Vanderbilt Commodores",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401921828",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Southern Indiana Screaming Eagles",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401916294",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Indiana Hoosiers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401916294",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Missouri Tigers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911353",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Florida Gators",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911353",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Grand Canyon Lopes",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401926837",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Stony Brook Seawolves",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401926837",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "New Haven Chargers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911284",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Niagara Purple Eagles",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911284",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Binghamton Bearcats",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401929388",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Eastern Kentucky Colonels",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401929388",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "South Dakota State Jackrabbits",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401926150",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Valparaiso Beacons",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401926150",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "SIU Edwardsville Cougars",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401925777",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Davidson Wildcats",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401925777",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Drake Bulldogs",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401920562",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Charleston Cougars",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401920562",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Northern Colorado Bears",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401919790",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Saint Peter's Peacocks",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401919790",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Le Moyne Dolphins",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401919765",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Loyola Maryland Greyhounds",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401919765",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Fairleigh Dickinson Knights",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401918984",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "East Carolina Pirates",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401918984",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Campbell Fighting Camels",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911246",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Richmond Spiders",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911246",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "William & Mary Tribe",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401909714",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Pittsburgh Panthers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401909714",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Georgia State Panthers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401919037",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Wichita State Shockers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401919037",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "South Carolina State Bulldogs",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401919012",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Tulane Green Wave",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401919012",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Mississippi Valley State Delta Devils",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401920419",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "LSU Tigers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401920419",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "High Point Panthers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401925946",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "UC Riverside Highlanders",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401925946",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Utah Tech Trailblazers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401922515",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Southern Illinois Salukis",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401922515",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Northern Iowa Panthers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401922514",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Bradley Braves",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401922514",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Belmont Bruins",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401909804",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Kansas State Wildcats",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401909804",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Little Rock Trojans",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911342",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Air Force Falcons",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911342",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Alabama State Hornets",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401925952",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "UC Santa Barbara Gauchos",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401925952",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Weber State Wildcats",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401922035",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Montana Grizzlies",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401922035",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Pepperdine Waves",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401909780",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Missouri State Bears",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401909780",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Iowa State Cyclones",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401929626",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "UC Irvine Anteaters",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401929626",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "New Mexico Lobos",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401917577",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Saint Mary's Gaels",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401917577",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Iona Gaels",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911477",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Stanford Cardinal",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401911477",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "San Jos\u00e9 State Spartans",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401917578",
-      "sport": "NCAAB",
-      "side": "home",
-      "source_name": "Pacific Tigers",
-      "reason": "unmatched"
-    },
-    {
-      "game_id": "401917578",
-      "sport": "NCAAB",
-      "side": "away",
-      "source_name": "Southern Jaguars",
-      "reason": "unmatched"
-    }
-  ]
+  "team_name_issues": []
 }
