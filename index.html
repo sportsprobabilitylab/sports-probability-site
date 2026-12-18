@@ -20,18 +20,34 @@
 * { box-sizing: border-box; }
 
 
-/* One random sports-object fly-by per page visit */
+/* One random sports-object fly-by per page load */
 .opening-sports-object {
     position: fixed;
     z-index: 9999;
-    top: 38vh;
+    top: 51vh;
     left: 0;
-    width: 58px;
-    height: 58px;
+    width: 66px;
+    height: 66px;
     pointer-events: none;
     opacity: 0;
-    transform: translateX(-90px) rotate(-25deg);
-    animation: sports-object-flight 2.7s cubic-bezier(0.35, 0.05, 0.65, 1) 0.2s 1 both;
+    transform: translate3d(-110px, 14px, 0) scale(0.78);
+    animation: sports-object-flight 7.8s linear 0.45s 1 both;
+    will-change: transform, opacity;
+}
+
+/* A faint speed trail gives the object some depth without looking cartoony. */
+.opening-sports-object::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 48%;
+    left: -88px;
+    width: 88px;
+    height: 5px;
+    border-radius: 50%;
+    background: linear-gradient(90deg, transparent, rgba(20, 36, 58, 0.13));
+    transform: translateY(-50%) rotate(-3deg);
+    filter: blur(2px);
 }
 
 .opening-sports-object svg {
@@ -39,29 +55,93 @@
     width: 100%;
     height: 100%;
     overflow: visible;
+    transform-box: fill-box;
+    transform-origin: center;
+    filter: drop-shadow(0 7px 5px rgba(20, 36, 58, 0.20));
+    animation: sports-object-spin 7.8s linear 0.45s 1 both;
+    will-change: transform;
 }
 
 @keyframes sports-object-flight {
     0% {
         opacity: 0;
-        top: 40vh;
-        transform: translateX(-90px) rotate(-25deg);
+        transform: translate3d(-110px, 14px, 0) scale(0.78);
     }
-    12% { opacity: 1; }
+    7% { opacity: 1; }
+    25% {
+        transform: translate3d(calc(25vw - 33px), -20px, 0) scale(0.96);
+    }
     50% {
-        top: 33vh;
-        transform: translateX(calc(50vw - 29px)) rotate(340deg);
+        transform: translate3d(calc(50vw - 33px), -58px, 0) scale(1.08);
     }
-    88% { opacity: 1; }
+    75% {
+        transform: translate3d(calc(75vw - 33px), -20px, 0) scale(0.96);
+    }
+    93% { opacity: 1; }
     100% {
         opacity: 0;
-        top: 40vh;
-        transform: translateX(calc(100vw + 90px)) rotate(705deg);
+        transform: translate3d(calc(100vw + 110px), 14px, 0) scale(0.78);
     }
+}
+
+@keyframes sports-object-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(540deg); }
+}
+
+/* Motion is tailored to the selected object rather than spinning everything alike. */
+.opening-sports-object svg[data-object="football"],
+.opening-sports-object svg[data-object="bowling-ball"] {
+    animation-name: sports-object-roll;
+}
+
+.opening-sports-object svg[data-object="hockey-puck"] {
+    animation-name: sports-object-puck;
+}
+
+.opening-sports-object svg[data-object="dart"] {
+    animation-name: sports-object-dart;
+}
+
+.opening-sports-object svg[data-object="badminton-shuttlecock"] {
+    animation-name: sports-object-shuttlecock;
+}
+
+.opening-sports-object svg[data-object="chess-king"],
+.opening-sports-object svg[data-object="chess-knight"] {
+    animation-name: sports-object-tumble;
+}
+
+@keyframes sports-object-roll {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes sports-object-puck {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(180deg); }
+}
+
+@keyframes sports-object-dart {
+    0%, 100% { transform: rotate(0deg) translateY(0); }
+    25% { transform: rotate(-5deg) translateY(-2px); }
+    50% { transform: rotate(2deg) translateY(1px); }
+    75% { transform: rotate(-2deg) translateY(-1px); }
+}
+
+@keyframes sports-object-shuttlecock {
+    from { transform: rotate(-8deg); }
+    to { transform: rotate(172deg); }
+}
+
+@keyframes sports-object-tumble {
+    from { transform: rotate(-12deg); }
+    to { transform: rotate(348deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
     .opening-sports-object { display: none; animation: none; }
+    .opening-sports-object svg { animation: none; }
 }
 
 body {
@@ -909,6 +989,20 @@ footer {
                     <circle cx="31" cy="66" r="3"/><circle cx="50" cy="68" r="3"/><circle cx="68" cy="67" r="3"/>
                 </g>
             </symbol>
+            <symbol id="fly-basketball" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="42" fill="#e87524" stroke="#9e4617" stroke-width="3"/>
+                <path d="M50 8 C32 24 32 76 50 92 M50 8 C68 24 68 76 50 92 M8 50 H92 M17 21 C38 37 62 63 83 79 M83 21 C62 37 38 63 17 79" fill="none" stroke="#242424" stroke-width="3.2"/>
+            </symbol>
+            <symbol id="fly-badminton-shuttlecock" viewBox="0 0 100 100">
+                <path d="M12 17 L67 39 L67 61 L12 83 Q29 50 12 17 Z" fill="#f7f5ec" stroke="#a9a69c" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M20 22 L69 43 M16 38 L68 47 M16 62 L68 53 M20 78 L69 57" fill="none" stroke="#c4c0b5" stroke-width="2.5"/>
+                <path d="M65 40 Q79 50 65 60 L84 58 Q95 50 84 42 Z" fill="#d9c6a1" stroke="#8d7655" stroke-width="3"/>
+            </symbol>
+            <symbol id="fly-soccer-ball" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="42" fill="#fff" stroke="#cbd0d6" stroke-width="3"/>
+                <path d="M50 29 L65 40 L59 58 L41 58 L35 40 Z" fill="#252a32"/>
+                <path d="M50 8 L65 13 L65 28 L50 29 L35 28 L35 13 Z M82 29 L91 43 L81 57 L67 58 L65 40 Z M81 72 L65 87 L59 72 L59 58 L81 57 Z M19 72 L35 87 L41 72 L41 58 L19 57 Z M18 29 L9 43 L19 57 L35 58 L35 40 Z" fill="#252a32"/>
+            </symbol>
         </defs>
         <use id="opening-sports-object-art" href="#fly-football"/>
     </svg>
@@ -919,6 +1013,8 @@ footer {
         const choices = [
             "fly-football",
             "fly-baseball",
+            "fly-basketball",
+            "fly-soccer-ball",
             "fly-hockey-puck",
             "fly-bowling-ball",
             "fly-tennis-ball",
@@ -926,11 +1022,16 @@ footer {
             "fly-dart",
             "fly-chess-king",
             "fly-chess-knight",
-            "fly-golf-ball"
+            "fly-golf-ball",
+            "fly-badminton-shuttlecock"
         ];
         const selected = choices[Math.floor(Math.random() * choices.length)];
         const artwork = document.getElementById("opening-sports-object-art");
-        if (artwork) artwork.setAttribute("href", "#" + selected);
+        if (artwork) {
+            artwork.setAttribute("href", "#" + selected);
+            const svg = artwork.ownerSVGElement;
+            if (svg) svg.dataset.object = selected.replace("fly-", "");
+        }
     })();
 </script>
 <header>
