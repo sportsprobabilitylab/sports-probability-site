@@ -949,29 +949,12 @@ footer {
     </svg>
 </div>
 <script>
-    // Pick one sports object at random for this page load; it flies by only once.
+    // Keep the original football artwork on every page visit.
+    // Its corrected seam and laces remain fixed; only the football animates.
     (function () {
-        const choices = [
-            "fly-football",
-            "fly-baseball",
-            "fly-basketball",
-            "fly-soccer-ball",
-            "fly-hockey-puck",
-            "fly-bowling-ball",
-            "fly-tennis-ball",
-            "fly-eight-ball",
-            "fly-dart",
-            "fly-chess-king",
-            "fly-chess-knight",
-            "fly-golf-ball",
-            "fly-badminton-shuttlecock"
-        ];
-        const selected = choices[Math.floor(Math.random() * choices.length)];
         const artwork = document.getElementById("opening-sports-object-art");
         if (artwork) {
-            artwork.setAttribute("href", "#" + selected);
-            const svg = artwork.ownerSVGElement;
-            if (svg) svg.dataset.object = selected.replace("fly-", "");
+            artwork.setAttribute("href", "#fly-football");
         }
     })();
 </script>
