@@ -76,15 +76,15 @@
           "default": null,
           "selected": {
             "date": "2026-12-18",
-            "fact": "On December 18, 2022, Argentina defeated France in the World Cup final, winning 4–2 on penalties after a dramatic 3–3 draw.",
-            "comment": "A 3–3 final, a penalty shootout, and a world championship. Apparently, 90 minutes wasn't enough drama.",
-            "sourceLabel": "FIFA",
-            "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/qatar2022/articles/france-argentina-lionel-messi-kylian-mbappe-fifa-world-cup-qatar-2022",
-            "articleUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/qatar2022/articles/france-argentina-lionel-messi-kylian-mbappe-fifa-world-cup-qatar-2022",
-            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n.jpg",
-            "imageAlt": "Argentina celebrates winning the 2022 FIFA World Cup.",
-            "imageCredit": "Sebas; Creative Commons Attribution 3.0 Unported (CC BY 3.0).",
-            "imagePageUrl": "https://commons.wikimedia.org/wiki/File:Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n.jpg"
+            "fact": "On December 18, 1916, Welsh boxer Jimmy Wilde defeated American Young Zulu Kid in the 11th round at Holborn, becoming the first official World Flyweight Champion. Nicknamed the “Mighty Atom,” Wilde had worked as a miner before boxing. He finished his career with just four defeats in 147 professional fights.",
+            "comment": "Dynamite really does come in small packages.",
+            "sourceLabel": "National Army Museum",
+            "sourceUrl": "https://collection.nam.ac.uk/detail.php?acc=1958-03-79-1",
+            "articleUrl": "https://welsh-sports-hall-of-fame.wales/hall-of-fame/jimmy-wilde/",
+            "imageUrl": "https://www.nam.ac.uk/sites/default/files/2022-11/1018036_full.jpg",
+            "imageAlt": "Jimmy Wilde, pictured in a National Army Museum photograph from 1919.",
+            "imageCredit": "National Army Museum; Out of Copyright.",
+            "imagePageUrl": "https://collection.nam.ac.uk/detail.php?acc=1958-03-79-1"
           }
         },
         {
