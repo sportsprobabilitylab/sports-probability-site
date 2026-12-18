@@ -19,7 +19,6 @@
 <style>
 * { box-sizing: border-box; }
 
-
 /* One-time opening football animation */
 .opening-football {
     position: fixed;
@@ -377,8 +376,10 @@ main {
     margin-bottom: 5px;
 }
 
+/* Team and nickname stay together on one line.
+   The school/team name is bold; the nickname is normal weight. */
 .team-name-line {
-    display: block;
+    display: inline;
     font: inherit;
 }
 
@@ -1488,9 +1489,15 @@ function formatWinProbability(probability) {
 }
 
 /*
- * Separate a recognized team nickname from the school/city name.
- * If a nickname is not recognized, preserve the complete team name
- * on one line rather than guessing and splitting it incorrectly.
+ * Separate a recognized college team nickname from its school name.
+ * NFL team names are not split.
+ *
+ * When a nickname is recognized:
+ * - School name is displayed in bold.
+ * - Nickname is displayed in normal weight.
+ * - Both remain on the same line.
+ *
+ * If a nickname is not recognized, the complete name is preserved.
  */
 function splitTeamName(fullName) {
     const name = String(fullName || "").trim();
@@ -1546,7 +1553,10 @@ function splitTeamName(fullName) {
             const school = name.slice(0, -suffix.length).trim();
 
             if (school) {
-                return { school, nickname: name.slice(-nickname.length) };
+                return {
+                    school,
+                    nickname: name.slice(-nickname.length)
+                };
             }
         }
     }
@@ -1554,7 +1564,7 @@ function splitTeamName(fullName) {
     return { school: name, nickname: "" };
 }
 
-function createGameCard(game) {
+function createGameCard(game, sportName) {
     const homePercent = Number(game.home_win_probability) * 100;
     const awayPercent = Number(game.away_win_probability) * 100;
 
@@ -1598,19 +1608,27 @@ function createGameCard(game) {
         const teamName = document.createElement("div");
         teamName.className = "team-name";
 
-        const teamParts = splitTeamName(name || "Team TBD");
+        /*
+         * NFL names remain complete and bold.
+         * College names use bold school + normal-weight nickname.
+         */
+        if (sportName === "NFL") {
+            teamName.textContent = name || "Team TBD";
+        } else {
+            const teamParts = splitTeamName(name || "Team TBD");
 
-        const schoolLine = document.createElement("span");
-        schoolLine.className = "team-name-line";
-        schoolLine.textContent = teamParts.school;
+            const schoolName = document.createElement("span");
+            schoolName.className = "team-name-line";
+            schoolName.textContent = teamParts.school;
 
-        teamName.appendChild(schoolLine);
+            teamName.appendChild(schoolName);
 
-        if (teamParts.nickname) {
-            const nicknameLine = document.createElement("span");
-            nicknameLine.className = "team-name-line";
-            nicknameLine.textContent = teamParts.nickname;
-            teamName.appendChild(nicknameLine);
+            if (teamParts.nickname) {
+                const nickname = document.createElement("span");
+                nickname.className = "team-name-line";
+                nickname.textContent = " " + teamParts.nickname;
+                teamName.appendChild(nickname);
+            }
         }
 
         const percent = document.createElement("div");
@@ -1739,7 +1757,9 @@ function displayGames() {
 
         for (const game of upcomingGames) {
             try {
-                sectionElement.appendChild(createGameCard(game));
+                sectionElement.appendChild(
+                    createGameCard(game, section.sport)
+                );
             } catch (error) {
                 console.error("Could not display game:", game, error);
             }
