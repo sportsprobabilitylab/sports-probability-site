@@ -20,63 +20,41 @@
 * { box-sizing: border-box; }
 
 
-/* One quick, playful sports-object fly-by per page load */
-.opening-sports-object {
+/* One-time opening football animation */
+.opening-football {
     position: fixed;
     z-index: 9999;
-    top: 49vh;
+    top: 38vh;
     left: 0;
-    width: 66px;
-    height: 66px;
+    width: 58px;
+    height: 38px;
     pointer-events: none;
     opacity: 0;
-    transform: translate3d(-100px, 0, 0) scale(0.9);
-    animation: sports-object-flight 2.7s ease-in-out 0.35s 1 both;
-    will-change: transform, opacity;
+    transform: translateX(-90px) rotate(-25deg);
+    animation: football-flight 2.7s cubic-bezier(0.35, 0.05, 0.65, 1) 0.2s 1 both;
 }
 
-.opening-sports-object svg {
-    display: block;
-    width: 100%;
-    height: 100%;
-    overflow: visible;
-    filter: drop-shadow(0 4px 3px rgba(20, 36, 58, 0.16));
-    animation: sports-object-wobble 2.7s ease-in-out 0.35s 1 both;
-    transform-origin: center;
-}
-
-@keyframes sports-object-flight {
+@keyframes football-flight {
     0% {
         opacity: 0;
-        transform: translate3d(-100px, 8px, 0) scale(0.9);
+        top: 40vh;
+        transform: translateX(-90px) rotate(-25deg);
     }
-    8% { opacity: 1; }
-    30% {
-        transform: translate3d(30vw, -12px, 0) scale(1);
+    12% { opacity: 1; }
+    50% {
+        top: 33vh;
+        transform: translateX(calc(50vw - 29px)) rotate(340deg);
     }
-    52% {
-        transform: translate3d(52vw, 5px, 0) scale(1.02);
-    }
-    75% {
-        transform: translate3d(76vw, -9px, 0) scale(0.98);
-    }
-    92% { opacity: 1; }
+    88% { opacity: 1; }
     100% {
         opacity: 0;
-        transform: translate3d(calc(100vw + 100px), 4px, 0) scale(0.9);
+        top: 40vh;
+        transform: translateX(calc(100vw + 90px)) rotate(705deg);
     }
-}
-
-@keyframes sports-object-wobble {
-    0%, 100% { transform: rotate(0deg); }
-    28% { transform: rotate(9deg); }
-    55% { transform: rotate(-7deg); }
-    78% { transform: rotate(5deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .opening-sports-object { display: none; animation: none; }
-    .opening-sports-object svg { animation: none; }
+    .opening-football { display: none; animation: none; }
 }
 
 body {
@@ -869,95 +847,13 @@ footer {
 </head>
 
 <body>
-<div class="opening-sports-object" aria-hidden="true">
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-            <symbol id="fly-football" viewBox="0 0 100 100">
-                <path d="M8 50 C18 14 77 8 92 39 C101 58 73 88 39 87 C13 86 1 69 8 50 Z" fill="#9b5b2c" stroke="#6f3d1d" stroke-width="4"/>
-                <path d="M19 56 C39 61 65 53 84 34" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
-                <path d="M42 59 L39 48 M51 57 L48 45 M60 54 L57 42 M69 50 L66 38" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-            </symbol>
-            <symbol id="fly-baseball" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="42" fill="#fff" stroke="#d7dce2" stroke-width="3"/>
-                <path d="M24 15 C44 34 44 66 24 85 M76 15 C56 34 56 66 76 85" fill="none" stroke="#c62828" stroke-width="3"/>
-                <path d="M29 22 l7 5 M24 31 l8 5 M21 41 l8 4 M21 55 l8 -2 M24 67 l8 -5 M30 78 l7 -7 M71 22 l-7 5 M76 31 l-8 5 M79 41 l-8 4 M79 55 l-8 -2 M76 67 l-8 -5 M70 78 l-7 -7" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linecap="round"/>
-            </symbol>
-            <symbol id="fly-hockey-puck" viewBox="0 0 100 100">
-                <ellipse cx="50" cy="58" rx="42" ry="23" fill="#17191d"/>
-                <path d="M8 47 V58 C8 71 27 81 50 81 S92 71 92 58 V47" fill="#292d33" stroke="#08090b" stroke-width="3"/>
-                <ellipse cx="50" cy="47" rx="42" ry="23" fill="#202329" stroke="#08090b" stroke-width="3"/>
-                <path d="M20 47 C34 37 65 37 80 47" fill="none" stroke="#555b63" stroke-width="3" opacity=".7"/>
-            </symbol>
-            <symbol id="fly-bowling-ball" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="42" fill="#263e68" stroke="#17243b" stroke-width="4"/>
-                <circle cx="37" cy="31" r="6" fill="#101c31"/>
-                <circle cx="55" cy="27" r="6" fill="#101c31"/>
-                <circle cx="48" cy="45" r="6" fill="#101c31"/>
-                <path d="M22 67 C36 82 64 86 79 67" fill="none" stroke="#6e8fbd" stroke-width="4" opacity=".7"/>
-            </symbol>
-            <symbol id="fly-tennis-ball" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="42" fill="#c9e84a" stroke="#78952c" stroke-width="3"/>
-                <path d="M12 31 C35 39 39 70 22 88 M88 69 C65 61 61 30 78 12" fill="none" stroke="#f8ffe0" stroke-width="7"/>
-            </symbol>
-            <symbol id="fly-eight-ball" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="43" fill="#15171b" stroke="#555a61" stroke-width="3"/>
-                <circle cx="50" cy="50" r="19" fill="#fff"/>
-                <text x="50" y="57" text-anchor="middle" font-size="22" font-weight="bold" fill="#111">8</text>
-                <path d="M23 25 Q37 12 52 12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".35"/>
-            </symbol>
-            <symbol id="fly-dart" viewBox="0 0 100 100">
-                <path d="M18 82 L67 33 L82 18 L77 42 L42 77 Z" fill="#b8c1cc" stroke="#596575" stroke-width="3"/>
-                <path d="M18 82 L30 51 L49 70 Z" fill="#d34b43" stroke="#842c29" stroke-width="2"/>
-                <path d="M67 33 L51 18 L82 18 Z" fill="#d34b43" stroke="#842c29" stroke-width="2"/>
-                <path d="M18 82 L8 92" stroke="#4a515a" stroke-width="4" stroke-linecap="round"/>
-            </symbol>
-            <symbol id="fly-chess-king" viewBox="0 0 100 100">
-                <path d="M25 83 H75 L70 72 H30 Z M31 68 L36 43 Q50 31 64 43 L69 68 Z" fill="#e5e1d8" stroke="#353535" stroke-width="3" stroke-linejoin="round"/>
-                <path d="M43 37 V15 M34 24 H52" stroke="#353535" stroke-width="7" stroke-linecap="round"/>
-                <path d="M39 43 Q50 35 61 43" fill="none" stroke="#fff" stroke-width="3"/>
-            </symbol>
-            <symbol id="fly-chess-knight" viewBox="0 0 100 100">
-                <path d="M24 83 H78 L72 72 H31 Z M31 70 Q27 55 34 42 L28 28 Q45 14 62 27 Q78 38 70 62 L67 72 Z" fill="#e5e1d8" stroke="#353535" stroke-width="3" stroke-linejoin="round"/>
-                <path d="M34 29 L25 17 L48 22 Q59 14 67 32 L55 39 L44 37 Z" fill="#e5e1d8" stroke="#353535" stroke-width="3" stroke-linejoin="round"/>
-                <circle cx="54" cy="29" r="2.8" fill="#252525"/>
-                <path d="M36 48 Q46 54 58 48" fill="none" stroke="#777" stroke-width="2"/>
-            </symbol>
-            <symbol id="fly-golf-ball" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="42" fill="#fff" stroke="#cbd0d6" stroke-width="3"/>
-                <g fill="#d5d9de">
-                    <circle cx="31" cy="29" r="3"/><circle cx="48" cy="24" r="3"/><circle cx="66" cy="30" r="3"/>
-                    <circle cx="23" cy="47" r="3"/><circle cx="42" cy="44" r="3"/><circle cx="61" cy="48" r="3"/><circle cx="77" cy="49" r="3"/>
-                    <circle cx="31" cy="66" r="3"/><circle cx="50" cy="68" r="3"/><circle cx="68" cy="67" r="3"/>
-                </g>
-            </symbol>
-            <symbol id="fly-basketball" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="42" fill="#e87524" stroke="#9e4617" stroke-width="3"/>
-                <path d="M50 8 C32 24 32 76 50 92 M50 8 C68 24 68 76 50 92 M8 50 H92 M17 21 C38 37 62 63 83 79 M83 21 C62 37 38 63 17 79" fill="none" stroke="#242424" stroke-width="3.2"/>
-            </symbol>
-            <symbol id="fly-badminton-shuttlecock" viewBox="0 0 100 100">
-                <path d="M12 17 L67 39 L67 61 L12 83 Q29 50 12 17 Z" fill="#f7f5ec" stroke="#a9a69c" stroke-width="3" stroke-linejoin="round"/>
-                <path d="M20 22 L69 43 M16 38 L68 47 M16 62 L68 53 M20 78 L69 57" fill="none" stroke="#c4c0b5" stroke-width="2.5"/>
-                <path d="M65 40 Q79 50 65 60 L84 58 Q95 50 84 42 Z" fill="#d9c6a1" stroke="#8d7655" stroke-width="3"/>
-            </symbol>
-            <symbol id="fly-soccer-ball" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="42" fill="#fff" stroke="#cbd0d6" stroke-width="3"/>
-                <path d="M50 29 L65 40 L59 58 L41 58 L35 40 Z" fill="#252a32"/>
-                <path d="M50 8 L65 13 L65 28 L50 29 L35 28 L35 13 Z M82 29 L91 43 L81 57 L67 58 L65 40 Z M81 72 L65 87 L59 72 L59 58 L81 57 Z M19 72 L35 87 L41 72 L41 58 L19 57 Z M18 29 L9 43 L19 57 L35 58 L35 40 Z" fill="#252a32"/>
-            </symbol>
-        </defs>
-        <use id="opening-sports-object-art" href="#fly-football"/>
+<div class="opening-football" aria-hidden="true">
+    <svg viewBox="0 0 120 76" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 38 C17 8 92 -4 111 25 C120 39 101 66 65 72 C31 78 2 60 8 38 Z" fill="#9b5b2c" stroke="#6f3d1d" stroke-width="4"/>
+        <path d="M18 43 C39 51 78 43 105 28" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M42 48 L38 38 M51 48 L47 36 M60 46 L56 34 M69 43 L65 31 M78 40 L74 28" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
     </svg>
 </div>
-<script>
-    // Keep the original football artwork on every page visit.
-    // Its corrected seam and laces remain fixed; only the football animates.
-    (function () {
-        const artwork = document.getElementById("opening-sports-object-art");
-        if (artwork) {
-            artwork.setAttribute("href", "#fly-football");
-        }
-    })();
-</script>
 <header>
     <div class="header-inner">
         <div class="header-brand">
