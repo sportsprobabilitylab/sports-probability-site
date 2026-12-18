@@ -24,31 +24,31 @@
 .opening-football {
     position: fixed;
     z-index: 9999;
-    top: 22vh;
+    top: 38vh;
     left: 0;
     width: 58px;
     height: 38px;
     pointer-events: none;
     opacity: 0;
     transform: translateX(-90px) rotate(-25deg);
-    animation: football-flight 1.9s cubic-bezier(0.35, 0.05, 0.65, 1) 0.2s 1 both;
+    animation: football-flight 2.7s cubic-bezier(0.35, 0.05, 0.65, 1) 0.2s 1 both;
 }
 
 @keyframes football-flight {
     0% {
         opacity: 0;
-        top: 24vh;
+        top: 40vh;
         transform: translateX(-90px) rotate(-25deg);
     }
     12% { opacity: 1; }
     50% {
-        top: 17vh;
+        top: 33vh;
         transform: translateX(calc(50vw - 29px)) rotate(340deg);
     }
     88% { opacity: 1; }
     100% {
         opacity: 0;
-        top: 24vh;
+        top: 40vh;
         transform: translateX(calc(100vw + 90px)) rotate(705deg);
     }
 }
