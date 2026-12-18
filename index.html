@@ -335,13 +335,17 @@ main {
 
 .team-name {
     font-size: 17px;
-    font-weight: normal;
+    font-weight: bold;
     margin-bottom: 5px;
 }
 
 .team-name-line {
     display: block;
     font: inherit;
+}
+
+.team-name-line + .team-name-line {
+    font-weight: normal;
 }
 
 .probability {
