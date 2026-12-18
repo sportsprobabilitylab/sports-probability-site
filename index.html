@@ -335,8 +335,13 @@ main {
 
 .team-name {
     font-size: 17px;
-    font-weight: bold;
+    font-weight: normal;
     margin-bottom: 5px;
+}
+
+.team-name-line {
+    display: block;
+    font: inherit;
 }
 
 .probability {
@@ -1433,6 +1438,73 @@ function formatWinProbability(probability) {
     return probability.toFixed(1) + "%";
 }
 
+/*
+ * Separate a recognized team nickname from the school/city name.
+ * If a nickname is not recognized, preserve the complete team name
+ * on one line rather than guessing and splitting it incorrectly.
+ */
+function splitTeamName(fullName) {
+    const name = String(fullName || "").trim();
+
+    const nicknames = [
+        "Fighting Illini", "Fighting Irish", "Blue Devils", "Blue Demons", "Red Raiders",
+        "Runnin' Bulldogs", "Running Bulldogs", "Golden Gophers",
+        "Golden Hurricane", "Golden Bears", "Golden Grizzlies", "Crimson Tide", "Mean Green", "Thundering Herd",
+        "Rainbow Warriors", "Black Knights", "Midshipmen", "Demon Deacons",
+        "Sun Devils", "Red Storm", "Golden Eagles", "Purple Eagles",
+        "Golden Flashes", "Scarlet Knights", "Green Wave", "Blue Hens",
+        "Billikens", "Anteaters", "Matadors", "Razorbacks", "Mountaineers", "Red Wolves", "Blue Raiders",
+        "Commodores", "Boilermakers", "Hoosiers", "Hawkeyes", "Cyclones",
+        "Jayhawks", "Wildcats", "Bulldogs", "Tigers", "Eagles", "Huskies",
+        "Cougars", "Bears", "Lions", "Wolves", "Wolverines", "Spartans",
+        "Buckeyes", "Gators", "Seminoles", "Hurricanes", "Trojans",
+        "Longhorns", "Aggies", "Sooners", "Cowboys", "Rams", "Broncos",
+        "Mustangs", "Cardinals", "Warriors", "Panthers", "Falcons",
+        "Hawks", "Bisons", "Bison", "Buffaloes", "Buffalo", "Beavers",
+        "Ducks", "Frogs", "Horned Frogs", "Owls", "Pirates", "Raiders",
+        "Rebels", "Rockets", "Bulls", "Knights", "Chargers", "Chiefs",
+        "Giants", "Jets", "Patriots", "Dolphins", "Bills", "Bengals",
+        "Ravens", "Steelers", "Browns", "Texans", "Colts", "Jaguars",
+        "Titans", "Broncos", "Packers", "Vikings", "Bears", "Lions",
+        "Saints", "Buccaneers", "Falcons", "Panthers", "49ers", "Seahawks",
+        "Cardinals", "Commanders", "Cowboys", "Eagles", "Rangers",
+        "Pioneers", "Lumberjacks", "Redhawks", "Seawolves", "Fire",
+        "Phoenix", "Flames", "Dons", "Gaels", "Toreros", "Peacocks",
+        "Friars", "Explorers", "Retrievers", "Terrapins", "Hokies",
+        "Cavaliers", "Dukes", "Jaguars", "Lobos", "Miners", "Roadrunners",
+        "Bobcats", "Grizzlies", "Jackrabbits", "Coyotes", "Ravens",
+        "Penguins", "Flames", "Stags", "Dolphins", "Musketeers",
+        "Redbirds", "Salukis", "Sycamores", "Racers", "Tartans",
+        "Paladins", "Terriers", "Bonnies", "Gaels", "Phoenix",
+        "Thunderbirds", "Vandals", "Rockets", "Zips", "Chippewas",
+        "Broncos", "Flashes", "Herd", "Hounds", "Lancers", "Bisons",
+        "Crusaders", "Mocs", "Racers", "Colonels", "Governors",
+        "Bluejays", "Dons", "Lancers", "Bantams", "Jaspers",
+        "Highlanders", "Retrievers", "Seahawks", "Sharks", "Stingrays",
+        "Tritons", "Gauchos", "Dirtbags", "Aggies", "Mustangs",
+        "Broncs", "Vaqueros", "Hokies", "Wolfpack", "Wolf Pack"
+    ];
+
+    const orderedNicknames = [...new Set(nicknames)]
+        .sort((a, b) => b.length - a.length);
+
+    const lowerName = name.toLowerCase();
+
+    for (const nickname of orderedNicknames) {
+        const suffix = " " + nickname.toLowerCase();
+
+        if (lowerName.endsWith(suffix)) {
+            const school = name.slice(0, -suffix.length).trim();
+
+            if (school) {
+                return { school, nickname: name.slice(-nickname.length) };
+            }
+        }
+    }
+
+    return { school: name, nickname: "" };
+}
+
 function createGameCard(game) {
     const homePercent = Number(game.home_win_probability) * 100;
     const awayPercent = Number(game.away_win_probability) * 100;
@@ -1476,7 +1548,21 @@ function createGameCard(game) {
 
         const teamName = document.createElement("div");
         teamName.className = "team-name";
-        teamName.textContent = name || "Team TBD";
+
+        const teamParts = splitTeamName(name || "Team TBD");
+
+        const schoolLine = document.createElement("span");
+        schoolLine.className = "team-name-line";
+        schoolLine.textContent = teamParts.school;
+
+        teamName.appendChild(schoolLine);
+
+        if (teamParts.nickname) {
+            const nicknameLine = document.createElement("span");
+            nicknameLine.className = "team-name-line";
+            nicknameLine.textContent = teamParts.nickname;
+            teamName.appendChild(nicknameLine);
+        }
 
         const percent = document.createElement("div");
         percent.className = "probability";
