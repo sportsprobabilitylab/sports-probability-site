@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-18T11:00:30.207670+00:00",
+  "generated_at": "2026-12-18T13:44:20.693320+00:00",
   "sections": [
     {
       "sport": "NFL",
@@ -45,7 +45,7 @@
           "away_team": "BYU Cougars",
           "home_win_probability": 0.6633,
           "away_win_probability": 0.3367,
-          "projected_home_score": 27.407962923033345,
+          "projected_home_score": 27.40796292303335,
           "projected_away_score": 21.907157515556456,
           "model_version": "CFB V1"
         }
