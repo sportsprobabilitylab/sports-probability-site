@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-18T14:00:44.946334+00:00",
+  "generated_at": "2026-12-18T14:33:25.239922+00:00",
   "sections": [
     {
       "sport": "NFL",
@@ -15,39 +15,51 @@
           "sport": "College Football",
           "game_date": "2026-12-18",
           "kickoff_time": "11:00 AM ET",
-          "home_team": "Florida Atlantic",
-          "away_team": "UConn",
           "home_win_probability": 0.5636,
           "away_win_probability": 0.4364,
           "projected_home_score": 31.087274138737975,
           "projected_away_score": 27.351923301538967,
-          "model_version": "CFB V1"
+          "model_version": "CFB V1",
+          "home_school": "Florida Atlantic",
+          "home_nickname": null,
+          "away_school": "UConn",
+          "away_nickname": null,
+          "home_team": "Florida Atlantic",
+          "away_team": "UConn"
         },
         {
           "game_id": "401874406",
           "sport": "College Football",
           "game_date": "2026-12-18",
           "kickoff_time": "2:30 PM ET",
-          "home_team": "Alabama",
-          "away_team": "Cincinnati",
           "home_win_probability": 0.9245,
           "away_win_probability": 0.0755,
           "projected_home_score": 36.02853022234317,
           "projected_away_score": 13.836947153426433,
-          "model_version": "CFB V1"
+          "model_version": "CFB V1",
+          "home_school": "Alabama",
+          "home_nickname": null,
+          "away_school": "Cincinnati",
+          "away_nickname": null,
+          "home_team": "Alabama",
+          "away_team": "Cincinnati"
         },
         {
           "game_id": "401874295",
           "sport": "College Football",
           "game_date": "2026-12-18",
           "kickoff_time": "8:00 PM ET",
-          "home_team": "Indiana Hoosiers",
-          "away_team": "BYU Cougars",
           "home_win_probability": 0.6633,
           "away_win_probability": 0.3367,
           "projected_home_score": 27.40796292303335,
           "projected_away_score": 21.907157515556456,
-          "model_version": "CFB V1"
+          "model_version": "CFB V1",
+          "home_school": "Indiana",
+          "home_nickname": null,
+          "away_school": "BYU",
+          "away_nickname": null,
+          "home_team": "Indiana",
+          "away_team": "BYU"
         }
       ]
     },
@@ -59,419 +71,1039 @@
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "12:00 PM ET",
-          "home_team": "UIC Flames",
-          "away_team": "Charlotte 49ers",
           "home_win_probability": 0.6188,
           "away_win_probability": 0.3812,
           "projected_home_score": 73.94942916853796,
           "projected_away_score": 70.80057083146204,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "UIC Flames",
+          "home_nickname": null,
+          "away_school": "Charlotte 49ers",
+          "away_nickname": null,
+          "home_team": "UIC Flames",
+          "away_team": "Charlotte 49ers"
         },
         {
           "game_id": "401911235",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "2:00 PM ET",
-          "home_team": "Florida Atlantic Owls",
-          "away_team": "Loyola Chicago Ramblers",
           "home_win_probability": 0.5549,
           "away_win_probability": 0.4451,
           "projected_home_score": 76.49162657094806,
           "projected_away_score": 75.05837342905195,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Florida Atlantic Owls",
+          "home_nickname": null,
+          "away_school": "Loyola Chicago Ramblers",
+          "away_nickname": null,
+          "home_team": "Florida Atlantic Owls",
+          "away_team": "Loyola Chicago Ramblers"
         },
         {
           "game_id": "401911463",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "4:30 PM ET",
-          "home_team": "Nevada Wolf Pack",
-          "away_team": "Colorado State Rams",
           "home_win_probability": 0.6915,
           "away_win_probability": 0.3085,
           "projected_home_score": 79.17316510034222,
           "projected_away_score": 73.92683489965778,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Nevada Wolf Pack",
+          "home_nickname": null,
+          "away_school": "Colorado State Rams",
+          "away_nickname": null,
+          "home_team": "Nevada Wolf Pack",
+          "away_team": "Colorado State Rams"
         },
         {
           "game_id": "401921828",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "5:00 PM ET",
-          "home_team": "Vanderbilt Commodores",
-          "away_team": "Southern Indiana Screaming Eagles",
           "home_win_probability": 0.9953,
           "away_win_probability": 0.0047,
           "projected_home_score": 90.4341395129374,
           "projected_away_score": 60.56586048706259,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Vanderbilt Commodores",
+          "home_nickname": null,
+          "away_school": "Southern Indiana Screaming Eagles",
+          "away_nickname": null,
+          "home_team": "Vanderbilt Commodores",
+          "away_team": "Southern Indiana Screaming Eagles"
         },
         {
           "game_id": "401916294",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "5:30 PM ET",
-          "home_team": "Indiana Hoosiers",
-          "away_team": "Missouri Tigers",
           "home_win_probability": 0.7974,
           "away_win_probability": 0.2026,
           "projected_home_score": 80.97777521691523,
           "projected_away_score": 72.07222478308478,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Indiana Hoosiers",
+          "home_nickname": null,
+          "away_school": "Missouri Tigers",
+          "away_nickname": null,
+          "home_team": "Indiana Hoosiers",
+          "away_team": "Missouri Tigers"
         },
         {
           "game_id": "401911353",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "6:00 PM ET",
-          "home_team": "Florida Gators",
-          "away_team": "Grand Canyon Lopes",
           "home_win_probability": 0.888,
           "away_win_probability": 0.112,
           "projected_home_score": 83.37826053386141,
           "projected_away_score": 69.9217394661386,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Florida Gators",
+          "home_nickname": null,
+          "away_school": "Grand Canyon Lopes",
+          "away_nickname": null,
+          "home_team": "Florida Gators",
+          "away_team": "Grand Canyon Lopes"
         },
         {
           "game_id": "401926837",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "6:30 PM ET",
-          "home_team": "Stony Brook Seawolves",
-          "away_team": "New Haven Chargers",
           "home_win_probability": 0.8192,
           "away_win_probability": 0.1808,
           "projected_home_score": 70.76079933724583,
           "projected_away_score": 60.93920066275416,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Stony Brook Seawolves",
+          "home_nickname": null,
+          "away_school": "New Haven Chargers",
+          "away_nickname": null,
+          "home_team": "Stony Brook Seawolves",
+          "away_team": "New Haven Chargers"
         },
         {
           "game_id": "401911284",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "6:30 PM ET",
-          "home_team": "Niagara Purple Eagles",
-          "away_team": "Binghamton Bearcats",
           "home_win_probability": 0.5621,
           "away_win_probability": 0.4379,
           "projected_home_score": 74.26177399131153,
           "projected_away_score": 72.63822600868845,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Niagara Purple Eagles",
+          "home_nickname": null,
+          "away_school": "Binghamton Bearcats",
+          "away_nickname": null,
+          "home_team": "Niagara Purple Eagles",
+          "away_team": "Binghamton Bearcats"
         },
         {
           "game_id": "401929388",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "7:00 PM ET",
-          "home_team": "South Dakota State Jackrabbits",
-          "away_team": "Eastern Kentucky Colonels",
           "home_win_probability": 0.6402,
           "away_win_probability": 0.3598,
           "projected_home_score": 82.22238958621396,
           "projected_away_score": 78.47761041378602,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "South Dakota State Jackrabbits",
+          "home_nickname": null,
+          "away_school": "Eastern Kentucky Colonels",
+          "away_nickname": null,
+          "home_team": "South Dakota State Jackrabbits",
+          "away_team": "Eastern Kentucky Colonels"
         },
         {
           "game_id": "401926150",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "7:00 PM ET",
-          "home_team": "Valparaiso Beacons",
-          "away_team": "SIU Edwardsville Cougars",
           "home_win_probability": 0.7635,
           "away_win_probability": 0.2365,
           "projected_home_score": 76.15951965012715,
           "projected_away_score": 68.54048034987284,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Valparaiso Beacons",
+          "home_nickname": null,
+          "away_school": "SIU Edwardsville Cougars",
+          "away_nickname": null,
+          "home_team": "Valparaiso Beacons",
+          "away_team": "SIU Edwardsville Cougars"
         },
         {
           "game_id": "401925777",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "7:00 PM ET",
-          "home_team": "Davidson Wildcats",
-          "away_team": "Drake Bulldogs",
           "home_win_probability": 0.7469,
           "away_win_probability": 0.2531,
           "projected_home_score": 74.24133750684099,
           "projected_away_score": 67.208662493159,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Davidson Wildcats",
+          "home_nickname": null,
+          "away_school": "Drake Bulldogs",
+          "away_nickname": null,
+          "home_team": "Davidson Wildcats",
+          "away_team": "Drake Bulldogs"
         },
         {
           "game_id": "401920562",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "7:00 PM ET",
-          "home_team": "Charleston Cougars",
-          "away_team": "Northern Colorado Bears",
           "home_win_probability": 0.6965,
           "away_win_probability": 0.3035,
           "projected_home_score": 81.02403687479618,
           "projected_away_score": 75.62596312520382,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Charleston Cougars",
+          "home_nickname": null,
+          "away_school": "Northern Colorado Bears",
+          "away_nickname": null,
+          "home_team": "Charleston Cougars",
+          "away_team": "Northern Colorado Bears"
         },
         {
           "game_id": "401919790",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "7:00 PM ET",
-          "home_team": "Saint Peter's Peacocks",
-          "away_team": "Le Moyne Dolphins",
           "home_win_probability": 0.737,
           "away_win_probability": 0.263,
           "projected_home_score": 69.17411468596988,
           "projected_away_score": 62.475885314030116,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Saint Peter's Peacocks",
+          "home_nickname": null,
+          "away_school": "Le Moyne Dolphins",
+          "away_nickname": null,
+          "home_team": "Saint Peter's Peacocks",
+          "away_team": "Le Moyne Dolphins"
         },
         {
           "game_id": "401919765",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "7:00 PM ET",
-          "home_team": "Fairleigh Dickinson Knights",
-          "away_team": "Loyola Maryland Greyhounds",
           "home_win_probability": 0.5138,
           "away_win_probability": 0.4862,
           "projected_home_score": 71.40478678272002,
           "projected_away_score": 71.04521321727997,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Fairleigh Dickinson Knights",
+          "home_nickname": null,
+          "away_school": "Loyola Maryland Greyhounds",
+          "away_nickname": null,
+          "home_team": "Fairleigh Dickinson Knights",
+          "away_team": "Loyola Maryland Greyhounds"
         },
         {
           "game_id": "401918984",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "7:00 PM ET",
-          "home_team": "Campbell Fighting Camels",
-          "away_team": "East Carolina Pirates",
           "home_win_probability": 0.5663,
           "away_win_probability": 0.4337,
           "projected_home_score": 74.89152897555208,
           "projected_away_score": 73.15847102444793,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Campbell Fighting Camels",
+          "home_nickname": null,
+          "away_school": "East Carolina Pirates",
+          "away_nickname": null,
+          "home_team": "Campbell Fighting Camels",
+          "away_team": "East Carolina Pirates"
         },
         {
           "game_id": "401911246",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "7:00 PM ET",
-          "home_team": "Richmond Spiders",
-          "away_team": "William & Mary Tribe",
           "home_win_probability": 0.5846,
           "away_win_probability": 0.4154,
           "projected_home_score": 80.45996974242094,
           "projected_away_score": 78.24003025757905,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Richmond Spiders",
+          "home_nickname": null,
+          "away_school": "William & Mary Tribe",
+          "away_nickname": null,
+          "home_team": "Richmond Spiders",
+          "away_team": "William & Mary Tribe"
         },
         {
           "game_id": "401909714",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "7:00 PM ET",
-          "home_team": "Pittsburgh Panthers",
-          "away_team": "Georgia State Panthers",
           "home_win_probability": 0.9416,
           "away_win_probability": 0.0584,
           "projected_home_score": 84.4083541380374,
           "projected_away_score": 66.3416458619626,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Pittsburgh Panthers",
+          "home_nickname": null,
+          "away_school": "Georgia State Panthers",
+          "away_nickname": null,
+          "home_team": "Pittsburgh Panthers",
+          "away_team": "Georgia State Panthers"
         },
         {
           "game_id": "401919037",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "7:30 PM ET",
-          "home_team": "Wichita State Shockers",
-          "away_team": "South Carolina State Bulldogs",
           "home_win_probability": 0.9733,
           "away_win_probability": 0.0267,
           "projected_home_score": 86.437962668991,
           "projected_away_score": 63.062037331008995,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Wichita State Shockers",
+          "home_nickname": null,
+          "away_school": "South Carolina State Bulldogs",
+          "away_nickname": null,
+          "home_team": "Wichita State Shockers",
+          "away_team": "South Carolina State Bulldogs"
         },
         {
           "game_id": "401919012",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "7:30 PM ET",
-          "home_team": "Tulane Green Wave",
-          "away_team": "Mississippi Valley State Delta Devils",
           "home_win_probability": 0.9895,
           "away_win_probability": 0.0105,
           "projected_home_score": 86.82769056465403,
           "projected_away_score": 57.27230943534599,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Tulane Green Wave",
+          "home_nickname": null,
+          "away_school": "Mississippi Valley State Delta Devils",
+          "away_nickname": null,
+          "home_team": "Tulane Green Wave",
+          "away_team": "Mississippi Valley State Delta Devils"
         },
         {
           "game_id": "401920419",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "8:00 PM ET",
-          "home_team": "High Point Panthers",
-          "away_team": "LSU Tigers",
           "home_win_probability": 0.5358,
           "away_win_probability": 0.4642,
           "projected_home_score": 77.71654625613833,
           "projected_away_score": 76.78345374386167,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "High Point Panthers",
+          "home_nickname": null,
+          "away_school": "LSU Tigers",
+          "away_nickname": null,
+          "home_team": "High Point Panthers",
+          "away_team": "LSU Tigers"
         },
         {
           "game_id": "401925946",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "8:00 PM ET",
-          "home_team": "Utah Tech Trailblazers",
-          "away_team": "UC Riverside Highlanders",
           "home_win_probability": 0.6356,
           "away_win_probability": 0.3644,
           "projected_home_score": 79.63297816297448,
           "projected_away_score": 76.01702183702552,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Utah Tech Trailblazers",
+          "home_nickname": null,
+          "away_school": "UC Riverside Highlanders",
+          "away_nickname": null,
+          "home_team": "Utah Tech Trailblazers",
+          "away_team": "UC Riverside Highlanders"
         },
         {
           "game_id": "401922515",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "8:00 PM ET",
-          "home_team": "Northern Iowa Panthers",
-          "away_team": "Southern Illinois Salukis",
           "home_win_probability": 0.5228,
           "away_win_probability": 0.4772,
           "projected_home_score": 78.39632438412241,
           "projected_away_score": 77.80367561587758,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Northern Iowa Panthers",
+          "home_nickname": null,
+          "away_school": "Southern Illinois Salukis",
+          "away_nickname": null,
+          "home_team": "Northern Iowa Panthers",
+          "away_team": "Southern Illinois Salukis"
         },
         {
           "game_id": "401922514",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "8:00 PM ET",
-          "home_team": "Belmont Bruins",
-          "away_team": "Bradley Braves",
           "home_win_probability": 0.7106,
           "away_win_probability": 0.2894,
           "projected_home_score": 68.51949688090811,
           "projected_away_score": 62.68050311909188,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Belmont Bruins",
+          "home_nickname": null,
+          "away_school": "Bradley Braves",
+          "away_nickname": null,
+          "home_team": "Belmont Bruins",
+          "away_team": "Bradley Braves"
         },
         {
           "game_id": "401909804",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "8:00 PM ET",
-          "home_team": "Kansas State Wildcats",
-          "away_team": "Little Rock Trojans",
           "home_win_probability": 0.8952,
           "away_win_probability": 0.1048,
           "projected_home_score": 85.09711924770156,
           "projected_away_score": 71.15288075229844,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Kansas State Wildcats",
+          "home_nickname": null,
+          "away_school": "Little Rock Trojans",
+          "away_nickname": null,
+          "home_team": "Kansas State Wildcats",
+          "away_team": "Little Rock Trojans"
         },
         {
           "game_id": "401911342",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "8:30 PM ET",
-          "home_team": "Air Force Falcons",
-          "away_team": "Alabama State Hornets",
           "home_win_probability": 0.6436,
           "away_win_probability": 0.3564,
           "projected_home_score": 77.17130496941951,
           "projected_away_score": 73.32869503058049,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Air Force Falcons",
+          "home_nickname": null,
+          "away_school": "Alabama State Hornets",
+          "away_nickname": null,
+          "home_team": "Air Force Falcons",
+          "away_team": "Alabama State Hornets"
         },
         {
           "game_id": "401925952",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "9:00 PM ET",
-          "home_team": "UC Santa Barbara Gauchos",
-          "away_team": "Weber State Wildcats",
           "home_win_probability": 0.8646,
           "away_win_probability": 0.1354,
           "projected_home_score": 81.1765186506862,
           "projected_away_score": 69.1234813493138,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "UC Santa Barbara Gauchos",
+          "home_nickname": null,
+          "away_school": "Weber State Wildcats",
+          "away_nickname": null,
+          "home_team": "UC Santa Barbara Gauchos",
+          "away_team": "Weber State Wildcats"
         },
         {
           "game_id": "401922035",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "9:00 PM ET",
-          "home_team": "Montana Grizzlies",
-          "away_team": "Pepperdine Waves",
           "home_win_probability": 0.6672,
           "away_win_probability": 0.3328,
           "projected_home_score": 74.33516747461637,
           "projected_away_score": 69.81483252538361,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Montana Grizzlies",
+          "home_nickname": null,
+          "away_school": "Pepperdine Waves",
+          "away_nickname": null,
+          "home_team": "Montana Grizzlies",
+          "away_team": "Pepperdine Waves"
         },
         {
           "game_id": "401909780",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "9:30 PM ET",
-          "home_team": "Iowa State Cyclones",
-          "away_team": "Missouri State Bears",
           "home_win_probability": 0.9571,
           "away_win_probability": 0.0429,
           "projected_home_score": 78.8626525581846,
           "projected_away_score": 58.6873474418154,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Iowa State Cyclones",
+          "home_nickname": null,
+          "away_school": "Missouri State Bears",
+          "away_nickname": null,
+          "home_team": "Iowa State Cyclones",
+          "away_team": "Missouri State Bears"
         },
         {
           "game_id": "401929626",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "10:00 PM ET",
-          "home_team": "New Mexico Lobos",
-          "away_team": "UC Irvine Anteaters",
           "home_win_probability": 0.6538,
           "away_win_probability": 0.3462,
           "projected_home_score": 79.56630512104324,
           "projected_away_score": 75.43369487895676,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "New Mexico Lobos",
+          "home_nickname": null,
+          "away_school": "UC Irvine Anteaters",
+          "away_nickname": null,
+          "home_team": "New Mexico Lobos",
+          "away_team": "UC Irvine Anteaters"
         },
         {
           "game_id": "401917577",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "10:00 PM ET",
-          "home_team": "Saint Mary's Gaels",
-          "away_team": "Iona Gaels",
           "home_win_probability": 0.968,
           "away_win_probability": 0.032,
           "projected_home_score": 84.60209999984959,
           "projected_away_score": 62.44790000015042,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Saint Mary's Gaels",
+          "home_nickname": null,
+          "away_school": "Iona Gaels",
+          "away_nickname": null,
+          "home_team": "Saint Mary's Gaels",
+          "away_team": "Iona Gaels"
         },
         {
           "game_id": "401911477",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "10:00 PM ET",
-          "home_team": "Stanford Cardinal",
-          "away_team": "San Jos\u00e9 State Spartans",
           "home_win_probability": 0.845,
           "away_win_probability": 0.155,
           "projected_home_score": 79.31236984554145,
           "projected_away_score": 68.28763015445854,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Stanford Cardinal",
+          "home_nickname": null,
+          "away_school": "San Jos\u00e9 State Spartans",
+          "away_nickname": null,
+          "home_team": "Stanford Cardinal",
+          "away_team": "San Jos\u00e9 State Spartans"
         },
         {
           "game_id": "401917578",
           "sport": "NCAAB",
           "game_date": "2026-12-18",
           "kickoff_time": "11:00 PM ET",
-          "home_team": "Pacific Tigers",
-          "away_team": "Southern Jaguars",
           "home_win_probability": 0.8219,
           "away_win_probability": 0.1781,
           "projected_home_score": 78.49425467660336,
           "projected_away_score": 68.55574532339665,
-          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores"
+          "model_version": "NCAAB Model V1 - Elo + Probability-Aligned Scores",
+          "home_school": "Pacific Tigers",
+          "home_nickname": null,
+          "away_school": "Southern Jaguars",
+          "away_nickname": null,
+          "home_team": "Pacific Tigers",
+          "away_team": "Southern Jaguars"
         }
       ]
     }
   ],
-  "total_games": 35
+  "total_games": 35,
+  "team_name_issues": [
+    {
+      "game_id": "401874405",
+      "sport": "College Football",
+      "side": "home",
+      "source_name": "Florida Atlantic",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401874405",
+      "sport": "College Football",
+      "side": "away",
+      "source_name": "UConn",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401874406",
+      "sport": "College Football",
+      "side": "home",
+      "source_name": "Alabama",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401874406",
+      "sport": "College Football",
+      "side": "away",
+      "source_name": "Cincinnati",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401874295",
+      "sport": "College Football",
+      "side": "home",
+      "source_name": "BYU",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401874295",
+      "sport": "College Football",
+      "side": "away",
+      "source_name": "Indiana",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401925825",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "UIC Flames",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401925825",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Charlotte 49ers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911235",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Loyola Chicago Ramblers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911235",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Florida Atlantic Owls",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911463",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Nevada Wolf Pack",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911463",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Colorado State Rams",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401921828",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Vanderbilt Commodores",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401921828",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Southern Indiana Screaming Eagles",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401916294",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Indiana Hoosiers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401916294",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Missouri Tigers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911353",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Florida Gators",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911353",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Grand Canyon Lopes",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401926837",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Stony Brook Seawolves",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401926837",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "New Haven Chargers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911284",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Niagara Purple Eagles",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911284",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Binghamton Bearcats",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401929388",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Eastern Kentucky Colonels",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401929388",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "South Dakota State Jackrabbits",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401926150",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Valparaiso Beacons",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401926150",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "SIU Edwardsville Cougars",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401925777",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Davidson Wildcats",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401925777",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Drake Bulldogs",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401920562",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Charleston Cougars",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401920562",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Northern Colorado Bears",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401919790",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Saint Peter's Peacocks",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401919790",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Le Moyne Dolphins",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401919765",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Loyola Maryland Greyhounds",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401919765",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Fairleigh Dickinson Knights",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401918984",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "East Carolina Pirates",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401918984",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Campbell Fighting Camels",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911246",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Richmond Spiders",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911246",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "William & Mary Tribe",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401909714",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Pittsburgh Panthers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401909714",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Georgia State Panthers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401919037",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Wichita State Shockers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401919037",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "South Carolina State Bulldogs",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401919012",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Tulane Green Wave",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401919012",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Mississippi Valley State Delta Devils",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401920419",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "LSU Tigers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401920419",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "High Point Panthers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401925946",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "UC Riverside Highlanders",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401925946",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Utah Tech Trailblazers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401922515",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Southern Illinois Salukis",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401922515",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Northern Iowa Panthers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401922514",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Bradley Braves",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401922514",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Belmont Bruins",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401909804",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Kansas State Wildcats",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401909804",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Little Rock Trojans",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911342",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Air Force Falcons",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911342",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Alabama State Hornets",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401925952",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "UC Santa Barbara Gauchos",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401925952",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Weber State Wildcats",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401922035",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Montana Grizzlies",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401922035",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Pepperdine Waves",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401909780",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Missouri State Bears",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401909780",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Iowa State Cyclones",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401929626",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "UC Irvine Anteaters",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401929626",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "New Mexico Lobos",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401917577",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Saint Mary's Gaels",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401917577",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Iona Gaels",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911477",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Stanford Cardinal",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401911477",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "San Jos\u00e9 State Spartans",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401917578",
+      "sport": "NCAAB",
+      "side": "home",
+      "source_name": "Pacific Tigers",
+      "reason": "unmatched"
+    },
+    {
+      "game_id": "401917578",
+      "sport": "NCAAB",
+      "side": "away",
+      "source_name": "Southern Jaguars",
+      "reason": "unmatched"
+    }
+  ]
 }
