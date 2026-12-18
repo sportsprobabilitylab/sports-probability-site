@@ -20,34 +20,19 @@
 * { box-sizing: border-box; }
 
 
-/* One random sports-object fly-by per page load */
+/* One quick, playful sports-object fly-by per page load */
 .opening-sports-object {
     position: fixed;
     z-index: 9999;
-    top: 51vh;
+    top: 49vh;
     left: 0;
     width: 66px;
     height: 66px;
     pointer-events: none;
     opacity: 0;
-    transform: translate3d(-110px, 14px, 0) scale(0.78);
-    animation: sports-object-flight 7.8s linear 0.45s 1 both;
+    transform: translate3d(-100px, 0, 0) scale(0.9);
+    animation: sports-object-flight 2.7s ease-in-out 0.35s 1 both;
     will-change: transform, opacity;
-}
-
-/* A faint speed trail gives the object some depth without looking cartoony. */
-.opening-sports-object::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    top: 48%;
-    left: -88px;
-    width: 88px;
-    height: 5px;
-    border-radius: 50%;
-    background: linear-gradient(90deg, transparent, rgba(20, 36, 58, 0.13));
-    transform: translateY(-50%) rotate(-3deg);
-    filter: blur(2px);
 }
 
 .opening-sports-object svg {
@@ -55,88 +40,38 @@
     width: 100%;
     height: 100%;
     overflow: visible;
-    transform-box: fill-box;
+    filter: drop-shadow(0 4px 3px rgba(20, 36, 58, 0.16));
+    animation: sports-object-wobble 2.7s ease-in-out 0.35s 1 both;
     transform-origin: center;
-    filter: drop-shadow(0 7px 5px rgba(20, 36, 58, 0.20));
-    animation: sports-object-spin 7.8s linear 0.45s 1 both;
-    will-change: transform;
 }
 
 @keyframes sports-object-flight {
     0% {
         opacity: 0;
-        transform: translate3d(-110px, 14px, 0) scale(0.78);
+        transform: translate3d(-100px, 8px, 0) scale(0.9);
     }
-    7% { opacity: 1; }
-    25% {
-        transform: translate3d(calc(25vw - 33px), -20px, 0) scale(0.96);
+    8% { opacity: 1; }
+    30% {
+        transform: translate3d(30vw, -12px, 0) scale(1);
     }
-    50% {
-        transform: translate3d(calc(50vw - 33px), -58px, 0) scale(1.08);
+    52% {
+        transform: translate3d(52vw, 5px, 0) scale(1.02);
     }
     75% {
-        transform: translate3d(calc(75vw - 33px), -20px, 0) scale(0.96);
+        transform: translate3d(76vw, -9px, 0) scale(0.98);
     }
-    93% { opacity: 1; }
+    92% { opacity: 1; }
     100% {
         opacity: 0;
-        transform: translate3d(calc(100vw + 110px), 14px, 0) scale(0.78);
+        transform: translate3d(calc(100vw + 100px), 4px, 0) scale(0.9);
     }
 }
 
-@keyframes sports-object-spin {
-    from { transform: rotate(0deg); }
-    to { transform: rotate(540deg); }
-}
-
-/* Motion is tailored to the selected object rather than spinning everything alike. */
-.opening-sports-object svg[data-object="football"],
-.opening-sports-object svg[data-object="bowling-ball"] {
-    animation-name: sports-object-roll;
-}
-
-.opening-sports-object svg[data-object="hockey-puck"] {
-    animation-name: sports-object-puck;
-}
-
-.opening-sports-object svg[data-object="dart"] {
-    animation-name: sports-object-dart;
-}
-
-.opening-sports-object svg[data-object="badminton-shuttlecock"] {
-    animation-name: sports-object-shuttlecock;
-}
-
-.opening-sports-object svg[data-object="chess-king"],
-.opening-sports-object svg[data-object="chess-knight"] {
-    animation-name: sports-object-tumble;
-}
-
-@keyframes sports-object-roll {
-    from { transform: rotate(0deg); }
-    to { transform: rotate(360deg); }
-}
-
-@keyframes sports-object-puck {
-    from { transform: rotate(0deg); }
-    to { transform: rotate(180deg); }
-}
-
-@keyframes sports-object-dart {
-    0%, 100% { transform: rotate(0deg) translateY(0); }
-    25% { transform: rotate(-5deg) translateY(-2px); }
-    50% { transform: rotate(2deg) translateY(1px); }
-    75% { transform: rotate(-2deg) translateY(-1px); }
-}
-
-@keyframes sports-object-shuttlecock {
-    from { transform: rotate(-8deg); }
-    to { transform: rotate(172deg); }
-}
-
-@keyframes sports-object-tumble {
-    from { transform: rotate(-12deg); }
-    to { transform: rotate(348deg); }
+@keyframes sports-object-wobble {
+    0%, 100% { transform: rotate(0deg); }
+    28% { transform: rotate(9deg); }
+    55% { transform: rotate(-7deg); }
+    78% { transform: rotate(5deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
