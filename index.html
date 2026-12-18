@@ -339,6 +339,12 @@ main {
     margin-bottom: 5px;
 }
 
+.team-nickname {
+    color: #64748b;
+    font-size: 0.86em;
+    font-weight: normal;
+}
+
 .probability {
     font-size: 23px;
     font-weight: bold;
@@ -1476,7 +1482,41 @@ function createGameCard(game) {
 
         const teamName = document.createElement("div");
         teamName.className = "team-name";
-        teamName.textContent = name || "Team TBD";
+
+        const fullName = (name || "Team TBD").trim();
+        const multiWordNicknames = [
+            "Fighting Hawks", "Blue Devils", "Blue Raiders", "Blue Hens",
+            "Red Raiders", "Red Storm", "Red Wolves", "Golden Eagles",
+            "Golden Bears", "Golden Flashes", "Golden Grizzlies",
+            "Golden Gophers", "Crimson Tide", "Demon Deacons",
+            "Tar Heels", "Wolf Pack", "Wolfpack", "Nittany Lions",
+            "Sun Devils", "Mean Green", "Rainbow Warriors",
+            "Runnin' Rebels", "Running Rebels", "Black Knights",
+            "Scarlet Knights", "Fighting Irish", "Fighting Illini",
+            "Fighting Tigers", "Fighting Camels", "Fighting Saints",
+            "Purple Eagles", "Purple Aces", "Mighty Macs", "Thundering Herd",
+            "Leathernecks", "Sycamores", "Billikens", "Peacocks",
+            "Retrievers", "Mountaineers", "Terrapins", "Dons"
+        ];
+
+        const nickname = multiWordNicknames.find(candidate =>
+            fullName.toLowerCase().endsWith(" " + candidate.toLowerCase())
+        ) || fullName.split(/\s+/).slice(-1)[0];
+
+        if (fullName.toLowerCase().endsWith(" " + nickname.toLowerCase())) {
+            const schoolOrCity = fullName.slice(0, -(nickname.length + 1));
+            if (schoolOrCity) {
+                teamName.appendChild(document.createTextNode(schoolOrCity + " "));
+                const nicknameSpan = document.createElement("span");
+                nicknameSpan.className = "team-nickname";
+                nicknameSpan.textContent = nickname;
+                teamName.appendChild(nicknameSpan);
+            } else {
+                teamName.textContent = fullName;
+            }
+        } else {
+            teamName.textContent = fullName;
+        }
 
         const percent = document.createElement("div");
         percent.className = "probability";
