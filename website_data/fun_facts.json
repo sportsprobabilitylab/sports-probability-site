@@ -161,12 +161,34 @@
         {
           "date": "2026-12-23",
           "default": null,
-          "selected": null
+          "selected": {
+            "date": "2026-12-23",
+            "fact": "On December 23, 1972, the Pittsburgh Steelers defeated the Oakland Raiders 13–7 in an AFC playoff game after Franco Harris caught a deflected Terry Bradshaw pass and scored the game-winning touchdown, a play later known as the Immaculate Reception.",
+            "comment": "Pittsburgh needed a miracle. Apparently, the football had other plans too.",
+            "sourceLabel": "Pittsburgh Steelers",
+            "sourceUrl": "https://www.steelers.com/news/an-immaculate-play-20069221",
+            "articleUrl": "https://www.steelers.com/news/an-immaculate-play-20069221",
+            "imageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/1986%20Jeno%27s%20Pizza%20-%2046%20-%20Terry%20Bradshaw%20%28Franco%20Harris%20crop%29.jpg",
+            "imageAlt": "1986 Jeno’s Pizza football card featuring Franco Harris.",
+            "imageCredit": "Jeno’s Pizza, 1986; Wikimedia Commons identifies the image as public domain in the United States. Copyright status may differ outside the United States.",
+            "imagePageUrl": "https://commons.wikimedia.org/wiki/File:1986_Jeno%27s_Pizza_-_46_-_Terry_Bradshaw_(Franco_Harris_crop).jpg"
+          }
         },
         {
           "date": "2026-12-24",
           "default": null,
-          "selected": null
+          "selected": {
+            "date": "2026-12-24",
+            "fact": "On December 24, 1944, U.S. Marines on Guadalcanal played a football game between the 4th and 29th Marine Regiments. The game became known as the Mosquito Bowl.",
+            "comment": "For a few hours on Christmas Eve, the Marines had a chance to return to a familiar game far from home.",
+            "sourceLabel": "National WWII Museum",
+            "sourceUrl": "https://www.nationalww2museum.org/war/articles/mosquito-bowl-football-western-pacific",
+            "articleUrl": "https://www.nationalww2museum.org/war/articles/mosquito-bowl-football-western-pacific",
+            "imageUrl": "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQSxapPsAawxe3pa7I0SPXI42cLXsAorCN6hhFXcPPMJUaXjSwOpzl8YImUcuH7CnwqYQUNoD7ErXLXXNxoLPjfDqd0EiYgws4npKC92MYWie1-cXCA47_KuDHAd1u8pKdFvv6wRQQG_usQWfWpBZBvaY.jpg?r=ee8",
+            "imageAlt": "Dave Schreiner and Tony Butkovich shaking hands before the Mosquito Bowl on Guadalcanal in 1944.",
+            "imageCredit": "U.S. Marine Corps (USMC), as credited by Netflix Tudum; specific reuse rights have not been independently confirmed.",
+            "imagePageUrl": "https://www.netflix.com/tudum/articles/the-mosquito-bowl-movie-true-story"
+          }
         },
         {
           "date": "2026-12-25",
