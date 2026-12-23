@@ -193,7 +193,18 @@
         {
           "date": "2026-12-25",
           "default": null,
-          "selected": null
+          "selected": {
+            "date": "2026-12-25",
+            "fact": "On Christmas Day 1862, Union soldiers from New York regiments played a baseball game on Hilton Head Island, South Carolina. The final score is unknown.",
+            "comment": "They managed to organize a baseball game during the Civil War. Nobody managed to organize a reliable box score.",
+            "sourceLabel": "Smithsonian Magazine",
+            "sourceUrl": "https://www.smithsonianmag.com/history/that-time-150-years-ago-when-thousands-of-people-watched-baseball-on-christmas-day-170368208/",
+            "articleUrl": "https://www.smithsonianmag.com/history/that-time-150-years-ago-when-thousands-of-people-watched-baseball-on-christmas-day-170368208/",
+            "imageUrl": "https://www.nps.gov/articles/000/images/Baseball_Company_G_48th_NY_Full_Image.jpg?autorotate=false&maxwidth=1300",
+            "imageAlt": "Civil War soldiers of the 48th New York Volunteer Infantry playing baseball at Fort Pulaski, 1862. This is an illustrative photograph, not the Hilton Head Christmas Day game.",
+            "imageCredit": "National Park Service. Illustrative Civil War-era baseball photograph from Fort Pulaski; not a photograph of the Hilton Head Christmas Day game.",
+            "imagePageUrl": "https://www.nps.gov/articles/000/america-s-pastime-at-fort-pulaski.htm"
+          }
         },
         {
           "date": "2026-12-26",
