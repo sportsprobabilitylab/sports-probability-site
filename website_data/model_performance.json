@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T11:30:06.813311+00:00",
+  "generated_at": "2026-12-23T10:35:21.202427+00:00",
   "overall": {
-    "evaluated_games": 748,
-    "correct_predictions": 533,
-    "incorrect_predictions": 215,
-    "accuracy": 0.7125668449197861
+    "evaluated_games": 796,
+    "correct_predictions": 568,
+    "incorrect_predictions": 228,
+    "accuracy": 0.7135678391959799
   },
   "sports": {
     "NFL": {
@@ -13,14 +13,14 @@
       "accuracy": 0.5909090909090909
     },
     "College Football": {
-      "evaluated_games": 20,
-      "correct_predictions": 14,
-      "accuracy": 0.7
+      "evaluated_games": 22,
+      "correct_predictions": 16,
+      "accuracy": 0.7272727272727273
     },
     "College Basketball": {
-      "evaluated_games": 684,
-      "correct_predictions": 493,
-      "accuracy": 0.7207602339181286
+      "evaluated_games": 730,
+      "correct_predictions": 526,
+      "accuracy": 0.7205479452054795
     }
   }
 }
