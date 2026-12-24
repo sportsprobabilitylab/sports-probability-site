@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-24T11:00:32.715003+00:00",
+  "generated_at": "2026-12-24T13:51:15.795601+00:00",
   "sections": [
     {
       "sport": "NFL",
@@ -35,7 +35,7 @@
           "kickoff_time": "2:30 PM ET",
           "home_win_probability": 0.579,
           "away_win_probability": 0.421,
-          "projected_home_score": 26.361054239889327,
+          "projected_home_score": 26.36105423988933,
           "projected_away_score": 23.847757834923655,
           "model_version": "CFB V1",
           "home_school": "Wyoming",
