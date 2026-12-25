@@ -209,7 +209,18 @@
         {
           "date": "2026-12-26",
           "default": null,
-          "selected": null
+          "selected": {
+            "date": "2026-12-26",
+            "fact": "On December 26, 1908, Jack Johnson defeated reigning heavyweight champion Tommy Burns in Sydney, Australia, becoming the first Black world heavyweight champion. Police stopped the bout in the 14th round, and the referee awarded Johnson the victory on points.",
+            "comment": "They tried to keep him out of the heavyweight championship. He went to Australia and took the title anyway.",
+            "sourceLabel": "Woollahra Municipal Council",
+            "sourceUrl": "https://www.woollahra.nsw.gov.au/Library/Woollahra-Plaque-Scheme/World-Heavyweight-Boxing-Championship-Title-Fight-1908",
+            "articleUrl": "https://aso.gov.au/titles/historical/boxing-1908-johnson-vs-burns/notes/",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Burns-Johnson_boxing_contest%2C_December_26th_1908_photographed_by_Charles_Kerry.jpg",
+            "imageAlt": "Panoramic photograph of the Jack Johnson–Tommy Burns heavyweight championship fight at Sydney Stadium on December 26, 1908, by Charles Kerry.",
+            "imageCredit": "Charles Kerry; Mitchell Library, State Library of New South Wales, item XV1/Pub/Stad/1. Public domain in Australia and the United States; acknowledgment requested.",
+            "imagePageUrl": "https://commons.wikimedia.org/wiki/File:Burns-Johnson_boxing_contest,_December_26th_1908_photographed_by_Charles_Kerry.jpg"
+          }
         },
         {
           "date": "2026-12-27",
