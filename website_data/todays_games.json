@@ -1,68 +1,67 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-24T14:00:30.716543+00:00",
+  "generated_at": "2026-12-25T11:00:29.241923+00:00",
   "sections": [
     {
       "sport": "NFL",
       "games": [
         {
-          "game_id": "2026_16_HOU_PHI",
+          "game_id": "2026_16_GB_CHI",
           "sport": "NFL",
-          "game_date": "2026-12-24",
-          "kickoff_time": "8:15 PM ET",
-          "home_win_probability": 0.5739,
-          "away_win_probability": 0.4261,
-          "projected_home_score": 22.7,
-          "projected_away_score": 20.4,
+          "game_date": "2026-12-25",
+          "kickoff_time": "1:00 PM ET",
+          "home_win_probability": 0.706,
+          "away_win_probability": 0.294,
+          "projected_home_score": 27.6,
+          "projected_away_score": 20.5,
           "model_version": "NFL-V1.0",
-          "home_school": "Houston",
-          "home_nickname": "Texans",
-          "away_school": "Philadelphia",
-          "away_nickname": "Eagles",
-          "home_team": "Houston",
-          "away_team": "Philadelphia"
+          "home_school": "Chicago",
+          "home_nickname": "Bears",
+          "away_school": "Green Bay",
+          "away_nickname": "Packers",
+          "home_team": "Chicago",
+          "away_team": "Green Bay"
+        },
+        {
+          "game_id": "2026_16_BUF_DEN",
+          "sport": "NFL",
+          "game_date": "2026-12-25",
+          "kickoff_time": "4:30 PM ET",
+          "home_win_probability": 0.5349,
+          "away_win_probability": 0.4651,
+          "projected_home_score": 24.5,
+          "projected_away_score": 23.7,
+          "model_version": "NFL-V1.0",
+          "home_school": "Buffalo",
+          "home_nickname": "Bills",
+          "away_school": "Denver",
+          "away_nickname": "Broncos",
+          "home_team": "Buffalo",
+          "away_team": "Denver"
+        },
+        {
+          "game_id": "2026_16_LA_SEA",
+          "sport": "NFL",
+          "game_date": "2026-12-25",
+          "kickoff_time": "8:15 PM ET",
+          "home_win_probability": 0.7038,
+          "away_win_probability": 0.2962,
+          "projected_home_score": 25.2,
+          "projected_away_score": 18.7,
+          "model_version": "NFL-V1.0",
+          "home_school": "Seattle",
+          "home_nickname": "Seahawks",
+          "away_school": "Los Angeles",
+          "away_nickname": "Rams",
+          "home_team": "Seattle",
+          "away_team": "Los Angeles"
         }
       ]
     },
     {
       "sport": "College Football",
-      "games": [
-        {
-          "game_id": "401874415",
-          "sport": "College Football",
-          "game_date": "2026-12-24",
-          "kickoff_time": "2:30 PM ET",
-          "home_win_probability": 0.579,
-          "away_win_probability": 0.421,
-          "projected_home_score": 26.36105423988933,
-          "projected_away_score": 23.847757834923655,
-          "model_version": "CFB V1",
-          "home_school": "Wyoming",
-          "home_nickname": "Cowboys",
-          "away_school": "Tulane",
-          "away_nickname": "Green Wave",
-          "home_team": "Wyoming",
-          "away_team": "Tulane"
-        },
-        {
-          "game_id": "401874416",
-          "sport": "College Football",
-          "game_date": "2026-12-24",
-          "kickoff_time": "7:00 PM ET",
-          "home_win_probability": 0.6962,
-          "away_win_probability": 0.3038,
-          "projected_home_score": 28.230280354127675,
-          "projected_away_score": 19.661424361276566,
-          "model_version": "CFB V1",
-          "home_school": "UNLV",
-          "home_nickname": "Rebels",
-          "away_school": "San Diego State",
-          "away_nickname": "Aztecs",
-          "home_team": "UNLV",
-          "away_team": "San Diego State"
-        }
-      ]
+      "games": []
     },
     {
       "sport": "NCAAB",
