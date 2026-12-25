@@ -225,7 +225,18 @@
         {
           "date": "2026-12-27",
           "default": null,
-          "selected": null
+          "selected": {
+            "date": "2026-12-27",
+            "fact": "On December 27, 1874, the Havana Base Ball Club defeated the Matanzas Base Ball Club 51–9 in a game at Palmar de Junco in Matanzas, Cuba. The game lasted seven innings and was called because of darkness. It was an important early milestone in Cuban baseball, though it was not part of an organized championship and should not be described as Cuba’s first official game.",
+            "comment": "Fifty-one runs in seven innings. That’s one way to make sure nobody forgets the box score.",
+            "sourceLabel": "University of Florida Digital Collections; historical account reproduced from an 1874 newspaper report",
+            "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/07/89/84/00001/AA00078984_00001.pdf#page=41",
+            "articleUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/07/89/84/00001/AA00078984_00001.pdf#page=41",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Campo_del_Palmar_de_Junco.jpg",
+            "imageAlt": "The baseball field at Palmar de Junco in Matanzas, Cuba, photographed in 2023. This is the historic ground associated with the 1874 game, not a photograph of the game itself.",
+            "imageCredit": "Cuban Boy (Wikimedia Commons user CubanoBoi), own work, 2023; dedicated to the public domain under CC0 1.0.",
+            "imagePageUrl": "https://commons.wikimedia.org/wiki/File:Campo_del_Palmar_de_Junco.jpg"
+          }
         }
       ]
     }
