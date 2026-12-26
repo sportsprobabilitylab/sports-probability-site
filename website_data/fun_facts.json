@@ -1,3 +1,4 @@
+
 {
   "version": 1,
   "timezone": "America/New_York",
@@ -236,6 +237,22 @@
             "imageAlt": "The baseball field at Palmar de Junco in Matanzas, Cuba, photographed in 2023. This is the historic ground associated with the 1874 game, not a photograph of the game itself.",
             "imageCredit": "Cuban Boy (Wikimedia Commons user CubanoBoi), own work, 2023; dedicated to the public domain under CC0 1.0.",
             "imagePageUrl": "https://commons.wikimedia.org/wiki/File:Campo_del_Palmar_de_Junco.jpg"
+          }
+        },
+        {
+          "date": "2026-12-28",
+          "default": null,
+          "selected": {
+            "date": "2026-12-28",
+            "fact": "On December 28, 1944, Montreal Canadiens forward Maurice \"Rocket\" Richard scored five goals and recorded three assists in a 9–1 victory over the Detroit Red Wings. His eight-point performance established a new NHL single-game scoring record.",
+            "comment": "Five goals and three assists. Detroit apparently spent the evening defending a very ambitious personal project.",
+            "sourceLabel": "NHL.com",
+            "sourceUrl": "https://www.nhl.com/news/this-date-in-nhl-history-december-28-285054012",
+            "articleUrl": "https://www.nhl.com/news/maurice-richard-eight-point-game-story-revised-316285544",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Maurice_Richard_and_Toe_Blake.jpg",
+            "imageAlt": "Maurice Richard (right) and Montreal Canadiens teammate Toe Blake in the locker room during an intermission, circa 1944.",
+            "imageCredit": "Lou/Nat Turofsky; public domain in Canada and the United States. Original source: Hockey Hall of Fame.",
+            "imagePageUrl": "https://commons.wikimedia.org/wiki/File:Maurice_Richard_and_Toe_Blake.jpg"
           }
         }
       ]
