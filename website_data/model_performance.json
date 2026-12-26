@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T11:29:17.554457+00:00",
+  "generated_at": "2026-12-26T11:19:48.334678+00:00",
   "overall": {
-    "evaluated_games": 806,
-    "correct_predictions": 574,
+    "evaluated_games": 809,
+    "correct_predictions": 577,
     "incorrect_predictions": 232,
-    "accuracy": 0.7121588089330024
+    "accuracy": 0.7132262051915945
   },
   "sports": {
     "NFL": {
-      "evaluated_games": 45,
-      "correct_predictions": 27,
-      "accuracy": 0.6
+      "evaluated_games": 48,
+      "correct_predictions": 30,
+      "accuracy": 0.625
     },
     "College Football": {
       "evaluated_games": 31,
