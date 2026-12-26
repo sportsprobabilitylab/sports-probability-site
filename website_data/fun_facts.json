@@ -254,7 +254,39 @@
             "imageCredit": "Lou/Nat Turofsky; public domain in Canada and the United States. Original source: Hockey Hall of Fame.",
             "imagePageUrl": "https://commons.wikimedia.org/wiki/File:Maurice_Richard_and_Toe_Blake.jpg"
           }
+        },
+        {
+  "date": "2026-12-29",
+  "default": null,
+  "selected": {
+    "date": "2026-12-29",
+    "fact": "On December 29, 1926, Montreal Maroons forward Merlyn “Bill” Phillips scored just five seconds after the opening faceoff against the Chicago Black Hawks. The goal tied the NHL record for fastest goal from the start of a game.",
+    "comment": "Five seconds. The opposing team had barely finished arranging itself into a hockey team.",
+    "sourceLabel": "NHL Records",
+    "sourceUrl": "https://records.nhl.com/records/skater-records/fastest-goals/fastest-goal-game-start",
+    "articleUrl": "https://records.nhl.com/records/skater-records/fastest-goals/fastest-goal-game-start",
+    "imageUrl": "https://i.ebayimg.com/images/g/nacAAOSwZUNfrsoq/s-l1200.jpg",
+    "imageAlt": "1929 vintage photograph of Merlyn “Bill” Phillips in his Montreal Maroons uniform, holding his hockey stick.",
+    "imageCredit": "James Rice photograph; 1929 vintage Type 1 print, via Glory Days Collectibles.",
+    "imagePageUrl": "https://www.ebay.com/itm/334043801991"
         }
+     },
+     {
+  "date": "2026-12-30",
+  "default": null,
+  "selected": {
+    "date": "2026-12-30",
+    "fact": "On December 30, 1978, retired NHL referee Frank Udvari was supervising an Islanders–Atlanta Flames game when referee Dave Newell was injured. Udvari borrowed skates from Islanders star Bryan Trottier, put on a referee's sweater and finished the game. He even disallowed a goal by Trottier, the player who had lent him the skates.",
+    "comment": "Imagine lending someone your skates and having them repay you by taking away your goal.",
+    "sourceLabel": "NHL.com",
+    "sourceUrl": "https://www.nhl.com/news/hall-of-fame-referee-frank-udvari-remembered-281388098",
+    "articleUrl": "https://www.nhl.com/news/hall-of-fame-referee-frank-udvari-remembered-281388098",
+    "imageUrl": "https://imagerenderer.com/images/rendered/default/print/8/6/break/images/artworkimages/medium/2/gordie-howe-checking-gordie-hannigan-bettmann.jpg",
+    "imageAlt": "Referee Frank Udvari in a striped uniform reacting to a Gordie Howe check during an NHL game. This is a historical photograph, not the December 30, 1978 game.",
+    "imageCredit": "Bettmann/Getty Images, via Photos.com.",
+    "imagePageUrl": "https://photos.com/featured/gordie-howe-checking-gordie-hannigan-bettmann.html"
+  }
+}      
       ]
     }
   ]
