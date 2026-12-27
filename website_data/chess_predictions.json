@@ -1,0 +1,46 @@
+{
+  "tournament": "2026 FIDE World Rapid Championship",
+  "date": "2026-12-27",
+  "last_updated": "2026-12-27T02:43:30Z",
+  "model": "Open Rapid V5",
+  "model_status": "Experimental research candidate",
+  "games": [
+    {
+      "round": 6,
+      "board": 1,
+      "white": "Aldiyar Ansat",
+      "black": "Magnus Carlsen",
+      "white_win": 15.81,
+      "draw": 19.11,
+      "black_win": 65.08,
+      "probable_winner": "Magnus Carlsen"
+    },
+    {
+      "round": 6,
+      "board": 2,
+      "white": "Alexey Sarana",
+      "black": "Leon Livaic",
+      "white_win": 55.48,
+      "draw": 27.53,
+      "black_win": 16.99,
+      "probable_winner": "Alexey Sarana"
+    }
+  ],
+  "tournament_outlook": {
+    "basis": "Standings after five rounds, not calculated championship probabilities",
+    "leaders": [
+      {
+        "player": "Alexey Sarana",
+        "points": 5.0
+      },
+      {
+        "player": "Aldiyar Ansat",
+        "points": 4.5
+      },
+      {
+        "player": "Leon Livaic",
+        "points": 4.5
+      }
+    ]
+  }
+}
