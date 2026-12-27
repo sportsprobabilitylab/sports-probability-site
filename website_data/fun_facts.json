@@ -228,15 +228,15 @@
           "default": null,
           "selected": {
             "date": "2026-12-27",
-            "fact": "On December 27, 1874, the Havana Base Ball Club defeated the Matanzas Base Ball Club 51–9 in a game at Palmar de Junco in Matanzas, Cuba. The game lasted seven innings and was called because of darkness. It was an important early milestone in Cuban baseball, though it was not part of an organized championship and should not be described as Cuba’s first official game.",
-            "comment": "Fifty-one runs in seven innings. That’s one way to make sure nobody forgets the box score.",
-            "sourceLabel": "University of Florida Digital Collections; historical account reproduced from an 1874 newspaper report",
-            "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/07/89/84/00001/AA00078984_00001.pdf#page=41",
-            "articleUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/07/89/84/00001/AA00078984_00001.pdf#page=41",
-            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Campo_del_Palmar_de_Junco.jpg",
-            "imageAlt": "The baseball field at Palmar de Junco in Matanzas, Cuba, photographed in 2023. This is the historic ground associated with the 1874 game, not a photograph of the game itself.",
-            "imageCredit": "Cuban Boy (Wikimedia Commons user CubanoBoi), own work, 2023; dedicated to the public domain under CC0 1.0.",
-            "imagePageUrl": "https://commons.wikimedia.org/wiki/File:Campo_del_Palmar_de_Junco.jpg"
+            "fact": "On December 27, 1979, the Detroit Red Wings played their first game at Joe Louis Arena against the St. Louis Blues. The Blues spoiled the occasion with a 3–2 victory. St. Louis forward Brian Sutter scored the first NHL goal in the building.",
+            "comment": "New arena, fresh start, same old problem: the visitors won.",
+            "sourceLabel": "St. Louis Blues; Detroit Historical Society",
+            "sourceUrl": "https://www.nhl.com/blues/news/blues-make-final-visit-to-joe-louis-arena-286765308",
+            "articleUrl": "https://www.cbsnews.com/detroit/news/this-day-in-history-red-wings-play-first-game-at-joe-louis-arena/",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Joe-Louis-Arena.jpg",
+            "imageAlt": "Joe Louis Arena in Detroit, photographed before a December 2005 hockey game.",
+            "imageCredit": "Mrmiscellanious, via Wikimedia Commons; Creative Commons Attribution 2.5.",
+            "imagePageUrl": "https://commons.wikimedia.org/wiki/File:Joe-Louis-Arena.jpg"
           }
         },
         {
@@ -256,37 +256,37 @@
           }
         },
         {
-  "date": "2026-12-29",
-  "default": null,
-  "selected": {
-    "date": "2026-12-29",
-    "fact": "On December 29, 1926, Montreal Maroons forward Merlyn “Bill” Phillips scored just five seconds after the opening faceoff against the Chicago Black Hawks. The goal tied the NHL record for fastest goal from the start of a game.",
-    "comment": "Five seconds. The opposing team had barely finished arranging itself into a hockey team.",
-    "sourceLabel": "NHL Records",
-    "sourceUrl": "https://records.nhl.com/records/skater-records/fastest-goals/fastest-goal-game-start",
-    "articleUrl": "https://records.nhl.com/records/skater-records/fastest-goals/fastest-goal-game-start",
-    "imageUrl": "https://i.ebayimg.com/images/g/nacAAOSwZUNfrsoq/s-l1200.jpg",
-    "imageAlt": "1929 vintage photograph of Merlyn “Bill” Phillips in his Montreal Maroons uniform, holding his hockey stick.",
-    "imageCredit": "James Rice photograph; 1929 vintage Type 1 print, via Glory Days Collectibles.",
-    "imagePageUrl": "https://www.ebay.com/itm/334043801991"
+          "date": "2026-12-29",
+          "default": null,
+          "selected": {
+            "date": "2026-12-29",
+            "fact": "On December 29, 1926, Montreal Maroons forward Merlyn “Bill” Phillips scored just five seconds after the opening faceoff against the Chicago Black Hawks. The goal tied the NHL record for fastest goal from the start of a game.",
+            "comment": "Five seconds. The opposing team had barely finished arranging itself into a hockey team.",
+            "sourceLabel": "NHL Records",
+            "sourceUrl": "https://records.nhl.com/records/skater-records/fastest-goals/fastest-goal-game-start",
+            "articleUrl": "https://records.nhl.com/records/skater-records/fastest-goals/fastest-goal-game-start",
+            "imageUrl": "https://i.ebayimg.com/images/g/nacAAOSwZUNfrsoq/s-l1200.jpg",
+            "imageAlt": "1929 vintage photograph of Merlyn “Bill” Phillips in his Montreal Maroons uniform, holding his hockey stick.",
+            "imageCredit": "James Rice photograph; 1929 vintage Type 1 print, via Glory Days Collectibles.",
+            "imagePageUrl": "https://www.ebay.com/itm/334043801991"
+          }
+        },
+        {
+          "date": "2026-12-30",
+          "default": null,
+          "selected": {
+            "date": "2026-12-30",
+            "fact": "On December 30, 1978, retired NHL referee Frank Udvari was supervising an Islanders–Atlanta Flames game when referee Dave Newell was injured. Udvari borrowed skates from Islanders star Bryan Trottier, put on a referee's sweater and finished the game. He even disallowed a goal by Trottier, the player who had lent him the skates.",
+            "comment": "Imagine lending someone your skates and having them repay you by taking away your goal.",
+            "sourceLabel": "NHL.com",
+            "sourceUrl": "https://www.nhl.com/news/hall-of-fame-referee-frank-udvari-remembered-281388098",
+            "articleUrl": "https://www.nhl.com/news/hall-of-fame-referee-frank-udvari-remembered-281388098",
+            "imageUrl": "https://imagerenderer.com/images/rendered/default/print/8/6/break/images/artworkimages/medium/2/gordie-howe-checking-gordie-hannigan-bettmann.jpg",
+            "imageAlt": "Referee Frank Udvari in a striped uniform reacting to a Gordie Howe check during an NHL game. This is a historical photograph, not the December 30, 1978 game.",
+            "imageCredit": "Bettmann/Getty Images, via Photos.com.",
+            "imagePageUrl": "https://photos.com/featured/gordie-howe-checking-gordie-hannigan-bettmann.html"
+          }
         }
-     },
-     {
-  "date": "2026-12-30",
-  "default": null,
-  "selected": {
-    "date": "2026-12-30",
-    "fact": "On December 30, 1978, retired NHL referee Frank Udvari was supervising an Islanders–Atlanta Flames game when referee Dave Newell was injured. Udvari borrowed skates from Islanders star Bryan Trottier, put on a referee's sweater and finished the game. He even disallowed a goal by Trottier, the player who had lent him the skates.",
-    "comment": "Imagine lending someone your skates and having them repay you by taking away your goal.",
-    "sourceLabel": "NHL.com",
-    "sourceUrl": "https://www.nhl.com/news/hall-of-fame-referee-frank-udvari-remembered-281388098",
-    "articleUrl": "https://www.nhl.com/news/hall-of-fame-referee-frank-udvari-remembered-281388098",
-    "imageUrl": "https://imagerenderer.com/images/rendered/default/print/8/6/break/images/artworkimages/medium/2/gordie-howe-checking-gordie-hannigan-bettmann.jpg",
-    "imageAlt": "Referee Frank Udvari in a striped uniform reacting to a Gordie Howe check during an NHL game. This is a historical photograph, not the December 30, 1978 game.",
-    "imageCredit": "Bettmann/Getty Images, via Photos.com.",
-    "imagePageUrl": "https://photos.com/featured/gordie-howe-checking-gordie-hannigan-bettmann.html"
-  }
-}      
       ]
     }
   ]
