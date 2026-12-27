@@ -1979,8 +1979,15 @@ async function loadGames() {
 
     const now = easternNow();
 
-    dateHeading.textContent = formatDate(now.date);
-
+    dateHeading.textContent = formatDate(now.date) + " · " +
+        new Intl.DateTimeFormat("en-US", {
+            timeZone: "America/New_York",
+            hour: "numeric",
+            minute: "2-digit",
+            second: "2-digit",
+            timeZoneName: "short"
+        }).format(new Date());
+    
     if (now.minutes < DAILY_POSTING_HOUR * 60) {
         showDailySportPlaceholders();
         return;
@@ -2026,6 +2033,20 @@ setInterval(loadAccuracy, ACCURACY_REFRESH_INTERVAL);
 
 loadGames();
 setInterval(loadGames, REFRESH_INTERVAL);
+
+setInterval(() => {
+    const dateHeading = document.getElementById("game-date");
+    const now = easternNow();
+
+    dateHeading.textContent = formatDate(now.date) + " · " +
+        new Intl.DateTimeFormat("en-US", {
+            timeZone: "America/New_York",
+            hour: "numeric",
+            minute: "2-digit",
+            second: "2-digit",
+            timeZoneName: "short"
+        }).format(new Date());
+}, 1000);
 
 loadDartsAccuracy();
 loadDartsPredictions();
