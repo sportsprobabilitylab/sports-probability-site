@@ -1,10 +1,10 @@
 {
   "model": "NBA Elo + Recent Efficiency V2",
-  "updated_at_utc": "2026-12-27T13:44:05.671788+00:00",
+  "updated_at_utc": "2026-12-28T08:27:49.735670+00:00",
   "games_projected": 835,
-  "games_graded": 70,
-  "correct": 42,
-  "incorrect": 28,
-  "pending": 765,
-  "accuracy_pct": 60.0
+  "games_graded": 82,
+  "correct": 50,
+  "incorrect": 32,
+  "pending": 753,
+  "accuracy_pct": 60.98
 }
