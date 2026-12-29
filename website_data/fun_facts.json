@@ -292,6 +292,22 @@
             "imageCredit": "Bettmann/Getty Images, via Photos.com.",
             "imagePageUrl": "https://photos.com/featured/gordie-howe-checking-gordie-hannigan-bettmann.html"
           }
+        },
+        {
+          "date": "2026-12-31",
+          "default": null,
+          "selected": {
+            "date": "2026-12-31",
+            "fact": "On December 31, 1954, the Fort Wayne Pistons and Minneapolis Lakers combined to attempt 127 free throws, the most in a regulation NBA game. Minneapolis won 103–91.",
+            "comment": "Apparently, neither team was particularly interested in allowing the other to play basketball.",
+            "sourceLabel": "NBA.com",
+            "sourceUrl": "https://www.nba.com/news/history-this-date-in-nba-dec",
+            "articleUrl": "https://www.nba.com/news/history-this-date-in-nba-dec",
+            "imageUrl": "https://media.gettyimages.com/id/1171172970/photo/fort-wayne-pistons-v-minneapolis-lakers.jpg?c=y4K3U5AZVFvvRfYem8Cjk_11QZAMbahhJqdScxjguI4%3D&k=20&s=594x594&w=gi",
+            "imageAlt": "Vern Mikkelsen of the Minneapolis Lakers shoots a free throw as teammates and Fort Wayne Pistons players look on during a 1954 game at Minneapolis Auditorium.",
+            "imageCredit": "Hy Peskin/Getty Images. Getty Images editorial photograph; use requires prior approval and a license. Licensing to be handled by TheStatsPage owner.",
+            "imagePageUrl": "https://www.gettyimages.com.au/detail/news-photo/vern-mikkelsen-of-the-minneapolis-lakers-shoots-the-free-news-photo/1171172970"
+          }
         }
       ]
     }
