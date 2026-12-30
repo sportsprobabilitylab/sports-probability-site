@@ -308,6 +308,22 @@
             "imageCredit": "Hy Peskin/Getty Images. Getty Images editorial photograph; use requires prior approval and a license. Licensing to be handled by TheStatsPage owner.",
             "imagePageUrl": "https://www.gettyimages.com.au/detail/news-photo/vern-mikkelsen-of-the-minneapolis-lakers-shoots-the-free-news-photo/1171172970"
           }
+        },
+        {
+          "date": "2027-01-01",
+          "default": null,
+          "selected": {
+            "date": "2027-01-01",
+            "fact": "On January 1, 1954, during the Cotton Bowl, Alabama's Tommy Lewis ran off the bench and tackled Rice's Dicky Maegle as Maegle appeared headed for a 95-yard touchdown. Officials awarded Maegle the touchdown anyway. Rice defeated Alabama 28–6.",
+            "comment": "Alabama's sideline apparently decided to become part of the defensive unit.",
+            "sourceLabel": "Rice University Athletics",
+            "sourceUrl": "https://riceowls.com/sports/2018/7/17/sports-m-footbl-spec-rel-1954-cotton-bowl-html",
+            "articleUrl": "https://www.cottonbowl.com/sports/hof/roster/dicky-maegle/175",
+            "imageUrl": "https://s.hdnux.com/photos/01/64/42/22/30549147/3/rawImage.jpg",
+            "imageAlt": "Black-and-white action photograph of Rice's Dicky Maegle being tackled near the 40-yard line by Alabama's Tommy Lewis, who had come off the sideline during the 1954 Cotton Bowl.",
+            "imageCredit": "Dallas Morning News; historical photograph of Tommy Lewis tackling Dicky Maegle during the 1954 Cotton Bowl. Photographer credit was not identified in the available page metadata. Licensing to be handled by TheStatsPage owner.",
+            "imagePageUrl": "https://www.dallasnews.com/sports/other-sports/2014/01/01/cotton-bowl-benchmark-moment-won-t-rest/"
+          }
         }
       ]
     }
