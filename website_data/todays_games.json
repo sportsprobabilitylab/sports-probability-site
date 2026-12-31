@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-31T11:00:26.773205+00:00",
+  "generated_at": "2026-12-31T13:52:36.197642+00:00",
   "sections": [
     {
       "sport": "NFL",
@@ -86,7 +86,7 @@
           "kickoff_time": "7:30 PM ET",
           "home_win_probability": 0.6331,
           "away_win_probability": 0.3669,
-          "projected_home_score": 27.995750760969393,
+          "projected_home_score": 27.995750760969397,
           "projected_away_score": 22.65308914797491,
           "model_version": "CFB V1",
           "home_school": "Missouri",
