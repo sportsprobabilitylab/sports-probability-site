@@ -1,7 +1,7 @@
 {
   "model": "NBA Elo + Recent Efficiency V2",
   "model_version": "V2 Original",
-  "generated_at_utc": "2027-01-01T08:10:10.191396+00:00",
+  "generated_at_utc": "2027-01-01T20:45:12.747090+00:00",
   "games": 725,
   "predictions": [
     {
