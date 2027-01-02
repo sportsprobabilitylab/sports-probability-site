@@ -324,6 +324,38 @@
             "imageCredit": "Dallas Morning News; historical photograph of Tommy Lewis tackling Dicky Maegle during the 1954 Cotton Bowl. Photographer credit was not identified in the available page metadata. Licensing to be handled by TheStatsPage owner.",
             "imagePageUrl": "https://www.dallasnews.com/sports/other-sports/2014/01/01/cotton-bowl-benchmark-moment-won-t-rest/"
           }
+        },
+        {
+          "date": "2027-01-02",
+          "default": null,
+          "selected": {
+            "date": "2027-01-02",
+            "fact": "On January 2, 1879, Australia and England began a Test match at the Melbourne Cricket Ground. During the match, Australian fast bowler Fred “The Demon” Spofforth took the first hat-trick in Test cricket, dismissing three England batsmen with consecutive deliveries.",
+            "comment": "The Demon lived up to his nickname, turning three deliveries into cricket history.",
+            "sourceLabel": "ESPNcricinfo",
+            "sourceUrl": "https://img.cricinfo.com/db/ARCHIVE/1870S/1878-79/ENG_IN_AUS/ENG_AUS_T_02-04JAN1879.html",
+            "articleUrl": "https://img.cricinfo.com/db/ARCHIVE/1870S/1878-79/ENG_IN_AUS/ENG_AUS_T_02-04JAN1879.html",
+            "imageUrl": "https://collectionimages.npg.org.uk/large/mw256660/Frederick-Robert-Spofforth-Men-of-the-Day-No-183.jpg",
+            "imageAlt": "A 1878 Vanity Fair color caricature of Australian cricketer Frederick Robert Spofforth, known as “The Demon.”",
+            "imageCredit": "Sir Leslie Ward (Spy), published in Vanity Fair on July 13, 1878; National Portrait Gallery, London, NPG D43858. Image copyright © National Portrait Gallery; licensing to be handled by TheStatsPage owner.",
+            "imagePageUrl": "https://www.npg.org.uk/collections/search/portrait/mw256660/Frederick-Robert-Spofforth-Men-of-the-Day-No-183"
+          }
+        },
+        {
+          "date": "2027-01-03",
+          "default": null,
+          "selected": {
+            "date": "2027-01-03",
+            "fact": "On January 3, 1983, Dallas Cowboys running back Tony Dorsett ran 99 yards for a touchdown against the Minnesota Vikings, setting the NFL record for the longest run from scrimmage. The Cowboys had only 10 players on the field because fullback Ron Springs had mistakenly left before the snap. Dallas lost the game 31–27.",
+            "comment": "The Cowboys had only 10 players on the field—and still made NFL history.",
+            "sourceLabel": "Pro Football Hall of Fame",
+            "sourceUrl": "https://www.profootballhof.com/news/fact-or-fiction-the-longest-run-in-nfl-history-came-on-a-broken-play",
+            "articleUrl": "https://www.profootballhof.com/news/fact-or-fiction-the-longest-run-in-nfl-history-came-on-a-broken-play",
+            "imageUrl": "https://static.clubs.nfl.com/image/upload/w_624%2Cc_limit%2Cf_webp/hof/axm10ud0pm438epzbsmi",
+            "imageAlt": "Tony Dorsett carrying the football in a Dallas Cowboys uniform during an NFL game.",
+            "imageCredit": "Pro Football Hall of Fame; historical Dallas Cowboys photograph. Photographer not identified in the available page metadata. Licensing to be handled by TheStatsPage owner.",
+            "imagePageUrl": "https://www.profootballhof.com/news/fact-or-fiction-the-longest-run-in-nfl-history-came-on-a-broken-play"
+          }
         }
       ]
     }
